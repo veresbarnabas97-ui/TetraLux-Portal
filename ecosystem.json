@@ -1,6 +1,7 @@
 {
-  "version": "2027.3.0-LIVE",
+  "version": "2027.0",
   "updated_at": "2026-11-29",
+  "frozen_until": "2027-04-20",
   "token": {
     "name": "TetraLux",
     "symbol": "TLX",
@@ -29,6 +30,26 @@
       "name": "Lock #3 (Token Reserve)",
       "amount": "2,000,000 TLX",
       "url": "https://stakepoint.app/locks/cmw6gvtej0000jx08bpj4h9pw"
+    }
+  ],
+  "locks_2027": [
+    {
+      "id": "sol_pool_2027",
+      "pair": "SOL / TLX Pool",
+      "allocation": "1,000,000 TLX - 200 USDC in SOL",
+      "lock_duration": "1 month"
+    },
+    {
+      "id": "usdc_pool_2027",
+      "pair": "USDC / TLX Pool",
+      "allocation": "1,000,000 TLX - 200 USDC",
+      "lock_duration": "1 month"
+    },
+    {
+      "id": "reserve_2027",
+      "pair": "Strategic TLX Reserve",
+      "allocation": "2,000,000 TLX",
+      "lock_duration": "3 months"
     }
   ],
   "nft": {
