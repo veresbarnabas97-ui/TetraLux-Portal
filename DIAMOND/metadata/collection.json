@@ -1,0 +1,23 @@
+{
+  "name": "TetraDiamond NFT Collection (#001 - #100)",
+  "symbol": "TDMD",
+  "description": "Hivatalos 100 darabos sorszámozott TetraDiamond NFT kollekció a Solana Mainneten (2027 TetraLux $TLX). Minden NFT $10 in SOL áron mintelhető, és 90 napos listázásmentes tartás után garantált +10% ($1 in TLX) hozamot biztosít a tulajdonosnak.",
+  "seller_fee_basis_points": 500,
+  "image": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png",
+  "external_url": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/#nft",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z",
+        "share": 100
+      }
+    ]
+  }
+}
