@@ -1,6 +1,6 @@
 {
   "version": "2027.3.0-LIVE",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29",
   "token": {
     "name": "TetraLux",
     "symbol": "TLX",
@@ -42,12 +42,14 @@
     "solscan_collection": "https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw"
   },
   "comics": {
-    "status": "in_production",
-    "progress_percent": 75,
+    "status": "live",
+    "progress_percent": 100,
     "price_usd": 5.0,
     "chapters": 4,
-    "note_hu": "A 4 részes képregény illusztrációi és szövegezése aktív gyártás alatt áll (75%). Hamarosan elérhető $5 értékű TLX-ért!",
-    "note_en": "Artwork and lettering for the 4-part comic series are actively in production (75%). Launching soon for $5 in TLX!"
+    "total_pages": 29,
+    "reader_url": "https://tetracomics.veres-barnabas97.workers.dev/",
+    "note_hu": "A 4 részes TetraComics (29 oldal) ÉLES! Olvasd el az 1. részt ingyen, vagy oldd fel a teljes kiadást $5 értékű TLX-ért!",
+    "note_en": "The 4-part TetraComics (29 pages) is LIVE! Read Part 1 for free or unlock the full edition for $5 in TLX!"
   },
   "socials": {
     "portal": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/",
