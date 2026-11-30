@@ -118,7 +118,7 @@
     <div class="fixed bottom-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-purple-600/10 blur-[140px] pointer-events-none z-0"></div>
 
     <!-- Top Live Ticker Bar -->
-    <div class="relative z-50 bg-slate-950/90 border-b border-slate-800/80 text-xs py-2 px-4">
+    <div class="relative z-30 bg-slate-950/90 border-b border-slate-800/80 text-xs py-2 px-4">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center space-x-4 overflow-x-auto no-scrollbar">
                 <span class="inline-flex items-center space-x-1.5 text-emerald-400 font-semibold shrink-0">
@@ -168,7 +168,7 @@
     </div>
 
     <!-- Header / Navbar -->
-    <header class="sticky top-0 z-40 backdrop-blur-xl bg-slate-950/75 border-b border-slate-800/80">
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/90 border-b border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <!-- Brand Logo -->
             <a href="#" class="flex items-center space-x-3 group">
@@ -1151,7 +1151,13 @@
                     displayMode: "integrated",
                     integratedTargetId: "integrated-jupiter-terminal",
                     endpoint: SOLANA_RPC,
-                    formProps: { initialInputMint: SOL_MINT, initialOutputMint: TLX_CA, fixedOutputMint: false }
+                    strictTokenList: false,
+                    defaultExplorer: "Solscan",
+                    formProps: {
+                        initialInputMint: SOL_MINT,
+                        initialOutputMint: TLX_CA,
+                        fixedOutputMint: false
+                    }
                 });
             }
         }
