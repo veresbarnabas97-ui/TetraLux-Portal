@@ -1,6 +1,6 @@
 {
-  "version": "2027.0",
-  "updated_at": "2026-11-29",
+  "version": "2027.1",
+  "updated_at": "2026-12-14",
   "frozen_until": "2027-04-20",
   "token": {
     "name": "TetraLux",
@@ -11,6 +11,18 @@
     "raydium_sol": "https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "raydium_usdc": "https://raydium.io/swap/?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "add_liquidity": "https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3"
+  },
+  "pools": {
+    "wsol_tlx": {
+      "address": "FRcF71hAoizin9dsUmZEN3UEzKMJqB3FcwYTkP52hcxZ",
+      "dex": "Raydium CPMM",
+      "primary": true
+    },
+    "tlx_usdc": {
+      "address": "5aP8Cr13pjASoCN5YnwoJotWanNd55DNeZZ8vNGpJoae",
+      "dex": "Raydium CPMM",
+      "primary": false
+    }
   },
   "locks": [
     {
@@ -65,12 +77,19 @@
   "comics": {
     "status": "live",
     "progress_percent": 100,
-    "price_usd": 5.0,
     "chapters": 4,
-    "total_pages": 29,
+    "total_pages": 49,
+    "has_animation": true,
+    "pricing_usd": {
+      "part_1": 0,
+      "part_2": 5,
+      "part_3": 3,
+      "part_4": 3,
+      "diamond_nft_vip": 0
+    },
     "reader_url": "https://tetracomics.veres-barnabas97.workers.dev/",
-    "note_hu": "A 4 részes TetraComics (29 oldal) ÉLES! Olvasd el az 1. részt ingyen, vagy oldd fel a teljes kiadást $5 értékű TLX-ért!",
-    "note_en": "The 4-part TetraComics (29 pages) is LIVE! Read Part 1 for free or unlock the full edition for $5 in TLX!"
+    "note_hu": "A 4 részes TetraComics (49 oldal + 10 mp HD animáció) ÉLES! Az 1. rész (1–11. oldal) ingyenes, TetraDiamond NFT tulajdonosoknak pedig az összes fejezet VIP ingyenes!",
+    "note_en": "The 4-part TetraComics (49 pages + 10s HD animation) is LIVE! Part 1 (Pages 1–11) is free, and TetraDiamond NFT holders get free VIP access to all chapters!"
   },
   "socials": {
     "portal": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/",
