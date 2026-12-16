@@ -3,7 +3,7 @@
 [![Solana Mainnet](https://img.shields.io/badge/Solana-Mainnet-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3)
 [![Mint Authority](https://img.shields.io/badge/Mint_Authority-Revoked-10B981?style=for-the-badge)](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3)
 [![StakePoint Locks](https://img.shields.io/badge/Liquidity-3x_StakePoint_Locked-06B6D4?style=for-the-badge)](https://stakepoint.app/locks/cmw62o5iy0000l608kgfr77xs?t=1794058570)
-[![TetraDiamond NFT](https://img.shields.io/badge/TetraDiamond_NFT-LIVE_(97%2F100)-A855F7?style=for-the-badge)](https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw)
+[![TetraDiamond NFT](https://img.shields.io/badge/TetraDiamond_NFT-LIVE_(100_Max_Supply)-A855F7?style=for-the-badge)](https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw)
 
 > **Official Web3 Portal:** https://veresbarnabas97-ui.github.io/TetraLux-Portal/  
 > **Official TetraComics Reader:** https://tetracomics.veres-barnabas97.workers.dev/  
@@ -19,7 +19,7 @@
 **TetraLux (`$TLX`) 2027** is a transparent, fixed-supply Solana Web3 ecosystem combining:
 1. **Zero-Inflation SPL Token (`$TLX`)** with permanently revoked `Mint Authority` and dual Raydium AMM liquidity pools (`SOL/TLX` & `USDC/TLX`).
 2. **100x TetraDiamond NFT Collection (`#001 – #100`)** powered by **Metaplex Core** and an **Anchor 90-Day Yield Vault** (`$10 USD` in SOL entry -> `90-day` hold -> `+10%` / `$1 USD` in `$TLX` guaranteed yield).
-3. **TetraComics 4-Part Digital Lore Series (LIVE — 29 Pages):** Read Part 1 for free, or unlock the full 4-chapter edition and HD PDF for `$5 USD` worth of `$TLX`.
+3. **TetraComics 4-Part Digital Lore Series (LIVE — 49 Pages + 10s HD Animation):** Read Part 1 (`Pages 1–11`) for free, unlock Chapters 2–4 (`$5` / `$3` / `$3` in `$TLX`), or connect a `TetraDiamond NFT` wallet for instant **FREE VIP** access to all chapters, animation, and HD PDF.
 4. **2027 Liquidity & Lock Architecture (`4,000,000 TLX`):**
    - `1,000,000 TLX - 200 USDC in SOL` **[Lock 1 month]**
    - `1,000,000 TLX - 200 USDC` **[Lock 1 month]**
@@ -77,6 +77,6 @@ TetraLux Ecosystem (2027 Edition)
 │   └── scripts/              # Metaplex Core collection/mint scripts & Vault initializer
 │
 └── TetraComics (Cloudflare Workers — LIVE)
-    ├── index.html            # Token-gated 4-part Web3 comic reader ($5 USD in $TLX)
-    ├── story.json            # Bilingual chapter metadata (29 pages total)
-    └── assets/               # HD PDF & page-001.png – page-029.png artwork
+    ├── index.html            # Token-gated 4-part Web3 comic reader ($5 / $3 / $3 in $TLX + NFT VIP)
+    ├── story.json            # Bilingual chapter metadata (49 pages + 10s HD animation)
+    └── assets/               # HD PDF, Part3_animation.mp4 & page-001.png – page-049.jpg
