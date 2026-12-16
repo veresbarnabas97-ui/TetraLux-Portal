@@ -947,6 +947,7 @@
         const COLLECTION_MINT = "4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw";
         const WSOL_POOL_ADDR = "FRcF71hAoizin9dsUmZEN3UEzKMJqB3FcwYTkP52hcxZ";
         const USDC_POOL_ADDR = "5aP8Cr13pjASoCN5YnwoJotWanNd55DNeZZ8vNGpJoae";
+        const DEFAULT_COMIC_URL = "https://tetracomics.veres-barnabas97.workers.dev/";
 
         const SOLANA_RPCS = [
             "https://solana-rpc.publicnode.com",
@@ -1053,6 +1054,19 @@
             }
         };
 
+        function updateComicReaderLink() {
+            const base = syncedEcosystem?.comics?.reader_url || DEFAULT_COMIC_URL;
+            const linkEl = document.getElementById("comicReaderLink");
+            if (!linkEl) return;
+            if (connectedWalletAddress) {
+                const u = new URL(base);
+                u.searchParams.set("wallet", connectedWalletAddress);
+                linkEl.href = u.toString();
+            } else {
+                linkEl.href = base;
+            }
+        }
+
         function applyPortalLanguage(lang) {
             currentPortalLang = lang;
             localStorage.setItem("tlx_portal_lang", lang);
@@ -1086,9 +1100,7 @@
                     const pct = typeof data.comics.progress_percent === "number" ? data.comics.progress_percent : 100;
                     document.getElementById("comicProgressBar").style.width = pct + "%";
                     document.getElementById("comicProgressText").innerText = pct + "%";
-                    if (data.comics.reader_url) {
-                        document.getElementById("comicReaderLink").href = data.comics.reader_url;
-                    }
+                    updateComicReaderLink();
                 }
                 applyPortalLanguage(currentPortalLang);
             } catch (_) {}
@@ -1156,6 +1168,7 @@
                     btnText.innerText = shortKey;
                     document.getElementById("connectedWalletBar").classList.remove("hidden");
                     document.getElementById("barWalletAddress").innerText = shortKey;
+                    updateComicReaderLink();
                     showToast((currentPortalLang === "hu" ? "Solana tárca csatlakoztatva: " : "Solana wallet connected: ") + shortKey);
                     fetchOnChainBalances(pubKey);
                 } else {
@@ -1253,6 +1266,17 @@
                 };
                 tryNext();
             });
+        }
+
+        async function getWorkingSolanaConnection(web3) {
+            for (const rpcUrl of SOLANA_RPCS) {
+                try {
+                    const conn = new web3.Connection(rpcUrl, "confirmed");
+                    await conn.getLatestBlockhash("confirmed");
+                    return conn;
+                } catch (_) {}
+            }
+            return new web3.Connection(SOLANA_RPCS[0], "confirmed");
         }
 
         function decodeBase64ToBytes(b64) {
@@ -1404,7 +1428,6 @@
             const serialNum = parseInt(currentNftSerial, 10) || 1;
             const cert = certAccountsMap[serialNum];
 
-            // Ha nincs csatlakoztatva tárca vagy nincs on-chain adat a kártyához, a Telegram botra irányítjuk
             if (!connectedWalletAddress || !connectedProvider || !cert) {
                 window.open(`https://t.me/TetraLuxBot?start=claim_${currentNftSerial}`, "_blank", "noopener,noreferrer");
                 return;
@@ -1431,7 +1454,7 @@
             btn.disabled = true;
             try {
                 const web3 = await loadSolanaWeb3Script();
-                const connection = new web3.Connection(SOLANA_RPCS[0], "confirmed");
+                const connection = await getWorkingSolanaConnection(web3);
                 const programId = new web3.PublicKey(VAULT_PROGRAM_ID);
                 const holderPubkey = new web3.PublicKey(connectedWalletAddress);
                 const coreAssetPubkey = new web3.PublicKey(cert.nftMint);
@@ -1463,7 +1486,6 @@
                 );
 
                 const tx = new web3.Transaction();
-                // Idempotent ATA létrehozás a tulajdonos TLX tárcájához
                 tx.add(new web3.TransactionInstruction({
                     programId: ATOKEN_PROGRAM_ID,
                     keys: [
@@ -1668,17 +1690,23 @@
                 const res = await fetch(`https://api.dexscreener.com/latest/dex/tokens/${TLX_CA}`);
                 const data = await res.json();
                 if (data?.pairs?.length > 0) {
-                    const primaryPair = data.pairs[0];
-                    if (primaryPair.priceUsd) {
+                    const solPair = data.pairs.find(p => p.pairAddress === WSOL_POOL_ADDR) ||
+                                    data.pairs.find(p =>
+                                        (p.quoteToken?.address === SOL_MINT && p.baseToken?.address === TLX_CA) ||
+                                        (p.baseToken?.address === SOL_MINT && p.quoteToken?.address === TLX_CA)
+                                    );
+                    const usdcPair = data.pairs.find(p => p.pairAddress === USDC_POOL_ADDR) ||
+                                     data.pairs.find(p =>
+                                        (p.quoteToken?.address === USDC_MINT && p.baseToken?.address === TLX_CA) ||
+                                        (p.baseToken?.address === USDC_MINT && p.quoteToken?.address === TLX_CA)
+                                     );
+
+                    const primaryPair = solPair || usdcPair || data.pairs[0];
+                    if (primaryPair?.priceUsd) {
                         currentTlxPriceUsd = parseFloat(primaryPair.priceUsd);
                         document.getElementById("tickerPrice").innerText = `$${primaryPair.priceUsd}`;
                         document.getElementById("heroPrice").innerText = `$${primaryPair.priceUsd}`;
                     }
-
-                    const solPair = data.pairs.find(p => p.pairAddress === WSOL_POOL_ADDR) ||
-                                    data.pairs.find(p => p.quoteToken?.symbol === "SOL" || p.baseToken?.symbol === "SOL");
-                    const usdcPair = data.pairs.find(p => p.pairAddress === USDC_POOL_ADDR) ||
-                                     data.pairs.find(p => p.quoteToken?.symbol === "USDC" || p.baseToken?.symbol === "USDC");
 
                     if (solPair && solPair.priceNative && solPair.priceUsd) {
                         const derivedSolPrice = parseFloat(solPair.priceUsd) / parseFloat(solPair.priceNative);
@@ -1693,8 +1721,9 @@
                         const tvl = Number(solPair.liquidity.usd);
                         totalTvl += tvl;
                         document.getElementById("solPoolTvlBadge").innerText = `TVL: $${tvl.toFixed(2)}`;
-                        const solAmt = solPair.quoteToken?.symbol === "SOL" ? solPair.liquidity.quote : solPair.liquidity.base;
-                        const tlxAmt = solPair.quoteToken?.symbol === "SOL" ? solPair.liquidity.base : solPair.liquidity.quote;
+                        const isQuoteSol = solPair.quoteToken?.address === SOL_MINT;
+                        const solAmt = isQuoteSol ? solPair.liquidity.quote : solPair.liquidity.base;
+                        const tlxAmt = isQuoteSol ? solPair.liquidity.base : solPair.liquidity.quote;
                         if (solAmt) {
                             liveSolPoolBase = Number(solAmt);
                             document.getElementById("solPoolBaseVal").innerText = `${Number(solAmt).toFixed(2)} WSOL ($${(Number(solAmt) * solPriceUsd).toFixed(2)})`;
@@ -1708,8 +1737,9 @@
                         const tvl = Number(usdcPair.liquidity.usd);
                         totalTvl += tvl;
                         document.getElementById("usdcPoolTvlBadge").innerText = `TVL: $${tvl.toFixed(2)}`;
-                        const usdcAmt = usdcPair.quoteToken?.symbol === "USDC" ? usdcPair.liquidity.quote : usdcPair.liquidity.base;
-                        const tlxAmt = usdcPair.quoteToken?.symbol === "USDC" ? usdcPair.liquidity.base : usdcPair.liquidity.quote;
+                        const isQuoteUsdc = usdcPair.quoteToken?.address === USDC_MINT;
+                        const usdcAmt = isQuoteUsdc ? usdcPair.liquidity.quote : usdcPair.liquidity.base;
+                        const tlxAmt = isQuoteUsdc ? usdcPair.liquidity.base : usdcPair.liquidity.quote;
                         if (usdcAmt) {
                             liveUsdcPoolBase = Number(usdcAmt);
                             document.getElementById("usdcPoolBaseVal").innerText = `${Number(usdcAmt).toFixed(2)} USDC ($${Number(usdcAmt).toFixed(2)})`;
