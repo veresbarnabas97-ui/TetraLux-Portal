@@ -17,7 +17,7 @@
 - **On-Chain StakePoint Zárolások:** Az alap likviditási (`USDC–TLX LP`, `SOL–TLX LP`) és stratégiai tartalék (`2,000,000 TLX`) tanúsítványok rögzítése.
 - **Web3 Portál (`TetraLux-Portal`):** Kétnyelvű (HU/EN) felület élő DexScreener árfolyam-szinkronnal, beépített Swap kalkulátorral és Jupiter Terminállal.
 - **TetraDiamond NFT Kollekció (`#001–#100`):** 100 darabos egyedi sorszámozott Metaplex Core kollekció és 90 napos (`7,776,000 mp`) +10% hozamú okosszerződés élesítése.
-- **TetraComics Web3 Olvasó:** Mind a 4 fejezet (29 oldal + HD PDF) élesítése (`1–11. oldal` ingyenes előnézet, `12–29. oldal` `$5` értékű `$TLX` feloldással).
+- **TetraComics Web3 Olvasó:** Mind a 4 fejezet (49 oldal + 10 mp HD animáció + letölthető HD PDF) élesítése (`1–11. oldal` ingyenes előnézet, `2–4. rész` `$5 / $3 / $3` értékű `$TLX` feloldással, valamint **ingyenes VIP hozzáférés** a `TetraDiamond NFT` tulajdonosoknak).
 - **`@TetraLuxBot` Telegram Asszisztens:** Élő árfolyamfigyelő, on-chain tranzakció-ellenőrző és automatikus csatornajelentő indítása.
 
 ### 🔒 3. Fázis (2026. december – 2027. április 20.) — Stabil Ciklus & Teljes Automatizáció [AKTÍV]
@@ -38,11 +38,11 @@
    - A Node.js alfolyamat kiváltása tisztán Python (`solders`) alapú on-chain tranzakció-beküldéssel (< 60 MB RAM-használat a Railway szerveren).
    - Heti automatikus `/data/bot_state.json` biztonsági mentés küldése az adminisztrátori Telegram fiókba.
 4. **Szigorú Hot-Wallet & Cold-Treasury Szétválasztás:**
-   - Elkülönített **Minter Hot-Wallet** üzemeltetése kizárólag a hálózati tranzakciós díjak (`0.15–0.2 SOL`) fedezésére, miközben minden `$10 SOL` és `$5 TLX` bevétel közvetlenül az érintetlen **Cold Treasury** tárcára (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) érkezik.
+   - Elkülönített **Minter Hot-Wallet** üzemeltetése kizárólag a hálózati tranzakciós díjak (`0.15–0.2 SOL`) fedezésére, miközben minden `$10 SOL` és `$5 / $3 TLX` bevétel közvetlenül az érintetlen **Cold Treasury** tárcára (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) érkezik.
 
 ### 🚀 4. Fázis (2027. április 20.) — Ciklusnyitás, NFT Hozamok & FIAT On-Ramp
 - **Stabilitási Ciklus Lezárása (`2027.04.20`):** Megnyílik az ökoszisztéma következő fejlesztési és bővítési szakasza.
-- **90 Napos TetraDiamond NFT Hozamkifizetések:** A 90 napon (`7,776,000 mp`) keresztül listázás és átruházás nélkül tartott NFT-k tulajdonosai számára megnyílik a garantált **+10% (`$1.00 USD` értékű `$TLX`)** hozam lehívása (`claim_90d_tlx_reward`).
+- **90 Napos TetraDiamond NFT Hozamkifizetések:** A 90 napon (`7,776,000 mp`) keresztül listázás és átruházás nélkül tartott NFT-k tulajdonosai számára megnyílik a **+10% (`$1.00 USD` értékű `$TLX`)** hozam lehívása (`claim_90d_tlx_reward`).
 - **Közvetlen FIAT (Bankkártyás) `$TLX` Vásárlás a Weboldalon:**
   - Engedélymentes **FIAT on-ramp** modul (Jupiter Terminal natív MoonPay / Ramp / Transak vagy Helio / Sphere integráció) élesítése a `TetraLux-Portal` felületén.
   - Bankkártyás, Apple Pay és Google Pay vásárlási lehetőség (`EUR`, `USD`, `HUF`), amely a háttérben közvetlenül a Raydium likviditási poolokból vásárol `$TLX`-et a felhasználó tárcájába.
@@ -60,7 +60,7 @@
 - **On-Chain StakePoint Locks:** Locking of initial liquidity (`USDC–TLX LP`, `SOL–TLX LP`) and strategic reserve (`2,000,000 TLX`) certificates.
 - **Web3 Portal (`TetraLux-Portal`):** Bilingual (HU/EN) interface featuring live DexScreener price sync, a built-in Swap calculator, and Jupiter Terminal.
 - **TetraDiamond NFT Collection (`#001–#100`):** Launch of 100 uniquely numbered Metaplex Core NFTs backed by the 90-day (`7,776,000s`) +10% yield smart contract.
-- **TetraComics Web3 Reader:** Full release of all 4 parts (29 pages + HD PDF) with free preview (`Pages 1–11`) and `$5` in `$TLX` unlock (`Pages 12–29`).
+- **TetraComics Web3 Reader:** Full release of all 4 parts (49 pages + 10s HD animation + downloadable HD PDF) with free preview (`Pages 1–11`), per-chapter `$TLX` unlocks (`$5 / $3 / $3` in `$TLX`), and **free VIP access** for `TetraDiamond NFT` holders.
 - **`@TetraLuxBot` Telegram Assistant:** Live market tracker, on-chain payment verifier, and automated channel broadcaster.
 
 ### 🔒 Phase 3 (December 2026 – April 20, 2027) — Stability Cycle & Full Automation [ACTIVE]
@@ -81,11 +81,11 @@
    - Replacing the Node.js subprocess with pure Python (`solders`) on-chain transaction submission (< 60 MB RAM footprint on Railway).
    - Weekly automated `/data/bot_state.json` state backups sent directly to the admin Telegram account.
 4. **Strict Hot-Wallet & Cold-Treasury Separation:**
-   - Dedicated **Minter Hot-Wallet** holding only network gas fees (`0.15–0.2 SOL`), while all `$10 SOL` and `$5 TLX` revenues route directly to the untouched **Cold Treasury** wallet (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`).
+   - Dedicated **Minter Hot-Wallet** holding only network gas fees (`0.15–0.2 SOL`), while all `$10 SOL` and `$5 / $3 TLX` revenues route directly to the untouched **Cold Treasury** wallet (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`).
 
 ### 🚀 Phase 4 (April 20, 2027) — Cycle Unlock, NFT Yields & FIAT On-Ramp
 - **Stability Cycle Completion (`2027-04-20`):** Opens the next expansion and feature rollout window of the ecosystem.
-- **90-Day TetraDiamond NFT Yield Payouts:** Holders who kept their NFTs unlisted and untransferred for 90 days (`7,776,000s`) can claim their guaranteed **+10% (`$1.00 USD` in `$TLX`)** reward (`claim_90d_tlx_reward`).
+- **90-Day TetraDiamond NFT Yield Payouts:** Holders who kept their NFTs unlisted and untransferred for 90 days (`7,776,000s`) can claim their **+10% (`$1.00 USD` in `$TLX`)** reward (`claim_90d_tlx_reward`).
 - **Direct FIAT (Credit/Debit Card) `$TLX` Purchase on Website:**
   - Permissionless **FIAT on-ramp** module (Jupiter Terminal native MoonPay / Ramp / Transak or Helio / Sphere widget) activated on `TetraLux-Portal`.
   - Card, Apple Pay, and Google Pay purchases (`EUR`, `USD`, `HUF`) routing directly through Raydium pools into the buyer's Solana wallet.
