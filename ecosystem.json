@@ -1,13 +1,30 @@
 {
-  "version": "2027.1",
-  "updated_at": "2026-12-14",
-  "frozen_until": "2027-04-20",
+  "version": "2027.2",
+  "updated_at": "2026-12-25",
+  "timezone": "CET",
+  "frozen_until": "2027-12-20",
   "token": {
     "name": "TetraLux",
     "symbol": "TLX",
+    "network": "Solana",
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
     "ca": "5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
+    "decimals": 9,
+    "supply_nominal": 100000000,
+    "supply_exported": 99999980.06,
+    "holders_solscan": 34,
+    "unique_wallets": 33,
+    "token_accounts": 34,
     "treasury_wallet": "4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z",
+    "mint_authority_revoked": true,
+    "freeze_authority_revoked": true,
+    "program_upgradeable": false,
+    "is_mutable": true,
+    "metadata_uri": "https://ipfs.io/ipfs/bafkreihlom2ssvzwyfz6ylk73wbdu4ycwjaxypcilcekqmy3e6fkkje3sq",
+    "gecko_terminal_score": 38,
     "solscan": "https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
+    "solana_compass": "https://solanacompass.com/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
+    "rugcheck": "https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "raydium_sol": "https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "raydium_usdc": "https://raydium.io/swap/?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "add_liquidity": "https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3"
@@ -15,53 +32,63 @@
   "pools": {
     "wsol_tlx": {
       "address": "FRcF71hAoizin9dsUmZEN3UEzKMJqB3FcwYTkP52hcxZ",
+      "creator": "AgwAVqtaxGy2B2PbGnPSKtjLYQecV5hEfMMcC4ditv77",
       "dex": "Raydium CPMM",
+      "tlx_balance": 609190.96,
+      "quote_token": "WSOL",
+      "quote_balance": 1.96,
+      "tvl_usd": 241.51,
+      "volume_24h_usd": 2.51,
       "primary": true
     },
     "tlx_usdc": {
       "address": "5aP8Cr13pjASoCN5YnwoJotWanNd55DNeZZ8vNGpJoae",
+      "creator": "8BoMXwdVRLszBQgT3st2y1M87Mr4peXArSPVa9yzEj2F",
       "dex": "Raydium CPMM",
+      "tlx_balance": 604578.47,
+      "quote_token": "USDC",
+      "quote_balance": 119.88,
+      "tvl_usd": 239.66,
+      "volume_24h_usd": 2.71,
       "primary": false
     }
   },
+  "tokenomics_pillars": {
+    "strategic_reserve": { "tlx": 50001245.00, "percent": 50.00 },
+    "liquidity_and_dex_infra": { "tlx": 40893636.41, "percent": 40.89 },
+    "community_and_individual": { "tlx": 7145098.65, "percent": 7.15 },
+    "stakepoint_locks": { "tlx": 1960000.00, "percent": 1.96 }
+  },
   "locks": [
     {
-      "id": "lock_1",
-      "name": "Lock #1 (USDC-TLX LP)",
-      "amount": "112.29 TLX-USDC LP",
-      "url": "https://stakepoint.app/locks/cmw62o5iy0000l608kgfr77xs?t=1794058570"
+      "id": "lock_1002",
+      "pool_id": "#1002",
+      "lock_id": "767844",
+      "name": "Lock #1002 (1-Year Token Lock)",
+      "nominal_tlx": 1500000,
+      "net_tlx": 1470000,
+      "fee_percent": 2,
+      "start_date": "2026-12-20T19:02:00+01:00",
+      "unlock_date": "2027-12-20T19:02:00+01:00",
+      "creator_wallet": "6HXGpuDNhHmhu4Y26XLysL52pcPBZtuwYzpU91eC4jZJ",
+      "pda_address": "DcsH9aiMsXx3iMNypSWvw5REeFkmmoKDtbkXrZyB1EvK",
+      "amount": "1,470,000 TLX net (1.5M nominal)",
+      "url": "https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826"
     },
     {
-      "id": "lock_2",
-      "name": "Lock #2 (TLX-WSOL LP)",
-      "amount": "750 TLX-WSOL LP",
-      "url": "https://stakepoint.app/locks/cmw6g1zur0000lf08y2zt7tdr"
-    },
-    {
-      "id": "lock_3",
-      "name": "Lock #3 (Token Reserve)",
-      "amount": "2,000,000 TLX",
-      "url": "https://stakepoint.app/locks/cmw6gvtej0000jx08bpj4h9pw"
-    }
-  ],
-  "locks_2027": [
-    {
-      "id": "sol_pool_2027",
-      "pair": "SOL / TLX Pool",
-      "allocation": "1,000,000 TLX - 200 USDC in SOL",
-      "lock_duration": "1 month"
-    },
-    {
-      "id": "usdc_pool_2027",
-      "pair": "USDC / TLX Pool",
-      "allocation": "1,000,000 TLX - 200 USDC",
-      "lock_duration": "1 month"
-    },
-    {
-      "id": "reserve_2027",
-      "pair": "Strategic TLX Reserve",
-      "allocation": "2,000,000 TLX",
-      "lock_duration": "3 months"
+      "id": "lock_1004",
+      "pool_id": "#1004",
+      "lock_id": "742337",
+      "name": "Lock #1004 (1-Year Token Lock)",
+      "nominal_tlx": 500000,
+      "net_tlx": 490000,
+      "fee_percent": 2,
+      "start_date": "2026-12-20T19:19:00+01:00",
+      "unlock_date": "2027-12-20T19:19:00+01:00",
+      "creator_wallet": "AgwAVqtaxGy2B2PbGnPSKtjLYQecV5hEfMMcC4ditv77",
+      "pda_address": "GPD9XsNyem8NGwKy3ECJAaaFyb7qLCddZKB16BvGrhcE",
+      "amount": "490,000 TLX net (500K nominal)",
+      "url": "https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400"
     }
   ],
   "nft": {
@@ -91,10 +118,19 @@
     "note_hu": "A 4 részes TetraComics (49 oldal + 10 mp HD animáció) ÉLES! Az 1. rész (1–11. oldal) ingyenes, TetraDiamond NFT tulajdonosoknak pedig az összes fejezet VIP ingyenes!",
     "note_en": "The 4-part TetraComics (49 pages + 10s HD animation) is LIVE! Part 1 (Pages 1–11) is free, and TetraDiamond NFT holders get free VIP access to all chapters!"
   },
+  "trackers": {
+    "dex_screener": "https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz",
+    "live_coin_watch": "https://www.livecoinwatch.com/price/TetraLux-_TLX",
+    "blockspot": "https://blockspot.io/coin/tetralux-tlx/",
+    "top100_token": "https://top100token.com/solana/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
+    "coin_catapult": "https://www.coincatapult.com/coin/tetralux-tlx-5vxfqn",
+    "jupiter_swap": "https://jup.ag/swap",
+    "jupiter_guide": "https://docs.jup.ag/user-docs/guides/swap/swap-on-jupiter"
+  },
   "socials": {
     "portal": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/",
     "telegram_channel": "https://t.me/TetraLux00",
-    "telegram_group": "https://t.me/+iWnFqlxTK6Y5ZTQ8",
+    "telegram_group": "https://t.me/TetraLuxGroup",
     "telegram_bot": "https://t.me/TetraLuxBot",
     "twitter": "https://x.com/TetraL4212"
   }
