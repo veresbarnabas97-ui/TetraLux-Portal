@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSP: inline handlers/scripts remain in this single-file portal, so script-src keeps 'unsafe-inline' until they are externalized. frame-ancestors cannot be enforced via meta on GitHub Pages. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://unpkg.com https://terminal.jup.ag; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' data: https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.dexscreener.com https://solana-rpc.publicnode.com https://api.mainnet-beta.solana.com https://terminal.jup.ag https://*.jup.ag; frame-src https://terminal.jup.ag https://jup.ag; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>TetraLux (TLX) v2027.2 | Official Solana Web3 DeFi Portal</title>
     <meta name="description" content="TetraLux (TLX) v2027.2 Official Solana Web3 DeFi Portal. Live Swap, Embedded Jupiter DEX, Raydium CPMM Pools, 2x 1-Year StakePoint Locks (2M TLX nominal / 1.96M TLX net locked), 100x TetraDiamond NFTs & TetraComics (10 Parts / 109 Pages). Dec 25, 2026 snapshot.">
     
@@ -17,12 +19,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TetraL4212">
 
-    <!-- Tailwind CSS v4 CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- FontAwesome 6 Free Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Jupiter Terminal v3 Official Embed Script -->
-    <script src="https://terminal.jup.ag/main-v3.js" data-preload></script>
+    <!-- Tailwind CSS v4 browser build, exact version pinned. No SRI: jsDelivr serves this package entry as a dynamically generated file. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <!-- FontAwesome 6.4.0, exact version + SRI -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Jupiter Terminal is loaded lazily only when the Jupiter tab is opened. -->
     
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap');
@@ -429,6 +430,8 @@
                                 </div>
                             </div>
 
+                            <p class="text-[11px] leading-relaxed text-amber-300/90 bg-amber-500/10 border border-amber-500/25 rounded-xl px-3 py-2" data-i18n="sw_warn">Aláírás előtt ellenőrizd a tárcádban a token mint címét és az összeget. A hivatalos TLX mint: 5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3.</p>
+
                             <div class="space-y-2.5 pt-1">
                                 <a id="raydiumDynamicBuyLink" href="https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-slate-950 font-extrabold text-sm sm:text-base text-center block shadow-lg shadow-cyan-500/25 transition-all">
                                     <i class="fa-solid fa-bolt mr-1.5"></i> <span id="primarySwapCtaText" data-i18n="sw_cta">TLX Vásárlás Raydiumon (SOL/USDC)</span>
@@ -451,10 +454,15 @@
                                 <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-mono-code font-bold">jup.ag ↗</a>
                             </div>
                             <div id="integrated-jupiter-terminal" class="w-full min-h-[420px] rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 flex flex-col items-center justify-center p-6 text-center">
-                                <p class="text-xs text-slate-400 mb-3" data-i18n="jup_init">Jupiter Terminal inicializálása...</p>
-                                <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 text-xs font-bold hover:bg-cyan-500/30 transition-all">
-                                    <span data-i18n="jup_open">Jupiter Swap Megnyitása Új Lapon ↗</span>
-                                </a>
+                                <p class="text-xs text-slate-400 mb-3" data-i18n="jup_init">Jupiter vásárlási felület betöltése kattintásra… Output token rögzítve: TLX.</p>
+                                <div class="flex flex-wrap justify-center gap-2">
+                                    <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 text-xs font-bold hover:bg-cyan-500/30 transition-all">
+                                        <span data-i18n="jup_open">Jupiter Swap Megnyitása Új Lapon ↗</span>
+                                    </a>
+                                    <a href="https://raydium.io/swap/?inputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3&outputMint=sol" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs font-bold hover:border-amber-400 transition-all">
+                                        <span data-i18n="jup_sell">TLX eladás külön linken ↗</span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
 
@@ -975,7 +983,7 @@
                 sw_head: "Valós Idejű Raydium Vétel & Eladás", sw_pay: "Fizetsz (Vásárlás)", sw_pay_sell: "Eladsz (TLX)",
                 sw_recv: "Kapott mennyiség (Becsült)",
                 sw_pool: "Kiválasztott Pool:", sw_cta: "TLX Vásárlás Raydiumon (SOL/USDC)", sw_cta_sell: "TLX Eladás Raydiumon (SOL/USDC)", sw_jup: "Helyi Jupiter Swap",
-                jup_init: "Jupiter Terminal inicializálása...", jup_open: "Jupiter Swap Megnyitása Új Lapon ↗",
+                jup_init: "Jupiter vásárlási felület betöltése kattintásra… Output token rögzítve: TLX.", jup_open: "Jupiter Swap Megnyitása Új Lapon ↗", jup_sell: "TLX eladás külön linken ↗", sw_warn: "Aláírás előtt ellenőrizd a tárcádban a token mint címét és az összeget. A hivatalos TLX mint: 5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3.",
                 liq_req: "Szükséges TLX (50/50 Arány)", liq_share: "Becsült Pool Részesedés:", liq_cta: "Likviditás Hozzáadása a Raydiumon",
                 lock_2027_lbl: "Összes Nettó Zárolva (365 nap)",
                 lock_2027_desc: "Mindkét zárolás 2026. december 20-tól 2027. december 20-ig él (StakePoint standard 2% lock díj levonása után).",
@@ -1021,7 +1029,7 @@
                 sw_head: "Real-Time Raydium Buy & Sell", sw_pay: "You Pay (Buy)", sw_pay_sell: "You Sell (TLX)",
                 sw_recv: "Estimated Receive",
                 sw_pool: "Selected Pool:", sw_cta: "Buy TLX on Raydium (SOL/USDC)", sw_cta_sell: "Sell TLX on Raydium (SOL/USDC)", sw_jup: "Embedded Jupiter Swap",
-                jup_init: "Initializing Jupiter Terminal...", jup_open: "Open Jupiter Swap in New Tab ↗",
+                jup_init: "Loading the Jupiter buy interface on click… Output token fixed to TLX.", jup_open: "Open Jupiter Swap in New Tab ↗", jup_sell: "Sell TLX via separate link ↗", sw_warn: "Before signing, verify the token mint address and amount in your wallet. Official TLX mint: 5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3.",
                 liq_req: "Required TLX (50/50 Ratio)", liq_share: "Estimated Pool Share:", liq_cta: "Add Liquidity on Raydium",
                 lock_2027_lbl: "Total Net Locked (365 Days)",
                 lock_2027_desc: "Both locks remain active from Dec 20, 2026 through Dec 20, 2027 (after StakePoint's standard 2% lock fee).",
@@ -1213,6 +1221,25 @@
             if (!connectedWalletAddress) await connectSolanaWallet();
         }
 
+        let jupiterScriptPromise = null;
+        function loadJupiterTerminalScript() {
+            if (window.Jupiter) return Promise.resolve(window.Jupiter);
+            if (jupiterScriptPromise) return jupiterScriptPromise;
+            jupiterScriptPromise = new Promise((resolve, reject) => {
+                const s = document.createElement("script");
+                s.src = "https://terminal.jup.ag/main-v3.js";
+                s.async = true;
+                s.onload = () => window.Jupiter ? resolve(window.Jupiter) : reject(new Error("Jupiter Terminal unavailable"));
+                s.onerror = () => {
+                    jupiterScriptPromise = null;
+                    s.remove();
+                    reject(new Error("Jupiter Terminal load failed"));
+                };
+                document.head.appendChild(s);
+            });
+            return jupiterScriptPromise;
+        }
+
         function switchTerminalTab(tab) {
             ['swap', 'jupwidget', 'liquidity', 'stake'].forEach(t => {
                 const content = document.getElementById(`tabContent-${t}`);
@@ -1225,41 +1252,68 @@
                     btn.className = "py-2 px-1.5 rounded-xl text-[11px] sm:text-xs font-bold text-slate-400 hover:text-white transition-all cursor-pointer";
                 }
             });
-            if (tab === 'jupwidget' && !jupiterInitialized && window.Jupiter) {
+            if (tab === 'jupwidget' && !jupiterInitialized) {
                 jupiterInitialized = true;
-                window.Jupiter.init({
-                    displayMode: "integrated",
-                    integratedTargetId: "integrated-jupiter-terminal",
-                    endpoint: SOLANA_RPCS[0],
-                    strictTokenList: false,
-                    defaultExplorer: "Solscan",
-                    formProps: {
-                        initialInputMint: SOL_MINT,
-                        initialOutputMint: TLX_CA,
-                        fixedOutputMint: false
-                    }
-                });
+                loadJupiterTerminalScript()
+                    .then(() => {
+                        window.Jupiter.init({
+                            displayMode: "integrated",
+                            integratedTargetId: "integrated-jupiter-terminal",
+                            endpoint: SOLANA_RPCS[0],
+                            strictTokenList: true,
+                            defaultExplorer: "Solscan",
+                            formProps: {
+                                initialInputMint: SOL_MINT,
+                                initialOutputMint: TLX_CA,
+                                fixedOutputMint: true
+                            }
+                        });
+                    })
+                    .catch(() => {
+                        jupiterInitialized = false;
+                        const target = document.getElementById("integrated-jupiter-terminal");
+                        if (target) {
+                            const note = target.querySelector("[data-i18n='jup_init']");
+                            if (note) note.innerText = currentPortalLang === "hu"
+                                ? "A Jupiter felület nem töltődött be. Használd a külön swap linket, és aláírás előtt ellenőrizd a TLX mint címet."
+                                : "The Jupiter interface failed to load. Use the separate swap link and verify the TLX mint before signing.";
+                        }
+                    });
             }
         }
 
+        let solanaWeb3ScriptPromise = null;
         function loadSolanaWeb3Script() {
             if (window.solanaWeb3) return Promise.resolve(window.solanaWeb3);
+            if (solanaWeb3ScriptPromise) return solanaWeb3ScriptPromise;
             const cdns = [
                 "https://unpkg.com/@solana/web3.js@1.95.8/lib/index.iife.min.js",
                 "https://cdn.jsdelivr.net/npm/@solana/web3.js@1.95.8/lib/index.iife.min.js"
             ];
-            return new Promise((resolve, reject) => {
+            // SHA-256 SRI for the exact @solana/web3.js@1.95.8 index.iife.min.js bytes.
+            const integrity = "sha256-p1neyhtl3xQOjdpa2GRcGVeVNr+CLlwMfkrbd5OlvQg=";
+            solanaWeb3ScriptPromise = new Promise((resolve, reject) => {
                 let idx = 0;
                 const tryNext = () => {
-                    if (idx >= cdns.length) return reject(new Error("Solana Web3 SDK load failed"));
+                    if (idx >= cdns.length) {
+                        solanaWeb3ScriptPromise = null;
+                        return reject(new Error("Solana Web3 SDK load failed"));
+                    }
                     const s = document.createElement("script");
                     s.src = cdns[idx++];
-                    s.onload = () => window.solanaWeb3 ? resolve(window.solanaWeb3) : tryNext();
-                    s.onerror = tryNext;
+                    s.integrity = integrity;
+                    s.crossOrigin = "anonymous";
+                    s.referrerPolicy = "no-referrer";
+                    s.onload = () => {
+                        if (window.solanaWeb3) resolve(window.solanaWeb3);
+                        else { s.remove(); tryNext(); }
+                    };
+                    s.onerror = () => { s.remove(); tryNext(); };
                     document.head.appendChild(s);
                 };
                 tryNext();
             });
+            return solanaWeb3ScriptPromise;
         }
 
         async function getWorkingSolanaConnection(web3) {
