@@ -1,8 +1,14 @@
 {
   "version": "2027.2",
-  "updated_at": "2026-12-25",
-  "timezone": "CET",
-  "frozen_until": "2027-12-20",
+  "snapshot_at": "2026-12-25",
+  "snapshot_timezone": "CET",
+  "snapshot_sources": [
+    "Solscan",
+    "DexScreener",
+    "StakePoint"
+  ],
+  "stability_freeze_until": "2027-04-20",
+  "stake_point_unlock_at": "2027-12-20",
   "token": {
     "name": "TetraLux",
     "symbol": "TLX",
@@ -11,10 +17,10 @@
     "ca": "5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3",
     "decimals": 9,
     "supply_nominal": 100000000,
-    "supply_exported": 99999980.06,
-    "holders_solscan": 34,
-    "unique_wallets": 33,
-    "token_accounts": 34,
+    "supply_snapshot_tlx": 99999980.06,
+    "holders_snapshot": 34,
+    "unique_wallets_snapshot": 33,
+    "token_accounts_snapshot": 34,
     "treasury_wallet": "4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z",
     "mint_authority_revoked": true,
     "freeze_authority_revoked": true,
@@ -54,10 +60,25 @@
     }
   },
   "tokenomics_pillars": {
-    "strategic_reserve": { "tlx": 50001245.00, "percent": 50.00 },
-    "liquidity_and_dex_infra": { "tlx": 40893636.41, "percent": 40.89 },
-    "community_and_individual": { "tlx": 7145098.65, "percent": 7.15 },
-    "stakepoint_locks": { "tlx": 1960000.00, "percent": 1.96 }
+    "strategic_reserve": {
+      "tlx": 50001245.0,
+      "percent": 50.0
+    },
+    "liquidity_and_dex_infra": {
+      "tlx": 40893636.41,
+      "percent": 40.89
+    },
+    "community_and_individual": {
+      "tlx": 7145098.65,
+      "percent": 7.15
+    },
+    "stakepoint_locks": {
+      "nominal_tlx": 2000000,
+      "net_locked_tlx": 1960000,
+      "fee_percent": 2,
+      "percent_net": 1.96,
+      "unlock_at": "2027-12-20"
+    }
   },
   "locks": [
     {
@@ -99,24 +120,52 @@
     "reward_bonus_pct": 10,
     "vault_program_id": "8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB",
     "collection_mint": "4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw",
-    "solscan_collection": "https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw"
+    "solscan_collection": "https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw",
+    "reward_terms": "Contract-defined +10% ($1 in TLX) holding reward after 90 days, subject to conditions and vault funding; not risk-free or assured profit.",
+    "vault_program_status": "devnet_only_not_deployed_on_mainnet",
+    "collection_config_status": "not_initialized_on_mainnet",
+    "reward_vault_status": "exists_with_0_tlx_verify_config_before_funding"
   },
   "comics": {
     "status": "live",
     "progress_percent": 100,
-    "chapters": 4,
-    "total_pages": 49,
-    "has_animation": true,
+    "chapters": 10,
+    "total_pages": 109,
+    "free_chapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "free_pages": "1-49",
+    "paid_chapters": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "paid_pages": "50-109",
+    "has_animation": false,
+    "animation_status": "coming_soon",
     "pricing_usd": {
       "part_1": 0,
-      "part_2": 5,
-      "part_3": 3,
-      "part_4": 3,
-      "diamond_nft_vip": 0
+      "part_2": 0,
+      "part_3": 0,
+      "part_4": 0,
+      "part_5": 1,
+      "part_6": 1,
+      "part_7": 1,
+      "part_8": 1,
+      "part_9": 1,
+      "part_10": 1,
+      "paid_total": 6,
+      "diamond_nft_vip_current_chapters": 0
     },
     "reader_url": "https://tetracomics.veres-barnabas97.workers.dev/",
-    "note_hu": "A 4 részes TetraComics (49 oldal + 10 mp HD animáció) ÉLES! Az 1. rész (1–11. oldal) ingyenes, TetraDiamond NFT tulajdonosoknak pedig az összes fejezet VIP ingyenes!",
-    "note_en": "The 4-part TetraComics (49 pages + 10s HD animation) is LIVE! Part 1 (Pages 1–11) is free, and TetraDiamond NFT holders get free VIP access to all chapters!"
+    "note_hu": "A TetraComics teljes sorozata 10 fejezet és 109 oldal. Az 1–4. fejezet (1–49. oldal) ingyenes, az 5–10. fejezet egyenként $1 értékű TLX-szel oldható fel. TetraDiamond NFT tulajdonosoknak a jelenlegi 1–10. fejezet VIP hozzáféréssel ingyenes.",
+    "note_en": "The complete TetraComics series has 10 chapters and 109 pages. Chapters 1–4 (Pages 1–49) are free, and Chapters 5–10 can be unlocked individually for $1 in TLX. TetraDiamond NFT holders receive free VIP access to the current Chapters 1–10."
   },
   "trackers": {
     "dex_screener": "https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz",
@@ -129,9 +178,10 @@
   },
   "socials": {
     "portal": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/",
+    "instagram": "https://www.instagram.com/tetralux1",
+    "x": "https://x.com/TetraL4212",
     "telegram_channel": "https://t.me/TetraLux00",
     "telegram_group": "https://t.me/TetraLuxGroup",
-    "telegram_bot": "https://t.me/TetraLuxBot",
-    "twitter": "https://x.com/TetraL4212"
+    "telegram_bot": "https://t.me/TetraLuxBot"
   }
 }
