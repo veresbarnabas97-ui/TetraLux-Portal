@@ -1,0 +1,43 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: HTML sanity + inline JS syntax
+        run: |
+          python3 - <<'PY'
+          import re,sys
+          html=open('index.html',encoding='utf-8').read()
+          assert html.lstrip().lower().startswith('<!doctype html'), 'missing doctype'
+          for tag in ('html','head','body'):
+              assert f'</{tag}>' in html, f'missing </{tag}>'
+          scripts=[s for s in re.findall(r'<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>',html,re.S|re.I) if s.strip()]
+          open('/tmp/inline.js','w',encoding='utf-8').write('\n;\n'.join(scripts))
+          print(f'inline scripts: {len(scripts)}')
+          PY
+          node --check /tmp/inline.js
+      - name: JSON validity (ecosystem + metadata)
+        run: |
+          python3 - <<'PY'
+          import json,glob,sys
+          files=['ecosystem.json']+sorted(glob.glob('DIAMOND/metadata/*.json'))
+          for f in files:
+              json.load(open(f,encoding='utf-8'))
+          print(f'valid JSON files: {len(files)}')
+          PY
+      - name: Consistency check
+        run: node scripts/check-consistency.mjs
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

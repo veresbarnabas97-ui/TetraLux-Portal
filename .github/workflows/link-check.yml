@@ -1,0 +1,28 @@
+name: Link check
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check official external links (scheduled, non-blocking for commits)
+        run: |
+          fail=0
+          for url in \
+            "https://www.instagram.com/tetralux1" \
+            "https://x.com/TetraL4212" \
+            "https://t.me/TetraLuxGroup" \
+            "https://t.me/TetraLux00" \
+            "https://t.me/TetraLuxBot" \
+            "https://tetracomics.veres-barnabas97.workers.dev/" \
+            "https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3"; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -A 'Mozilla/5.0 TetraLuxLinkCheck' "$url" || echo 000)
+            echo "$code $url"
+            case "$code" in 2*|3*|403|429) ;; *) fail=1;; esac
+          done
+          exit $fail

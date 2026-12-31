@@ -1,0 +1,27 @@
+name: Uptime
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check portal, reader and health endpoint
+        run: |
+          fail=0
+          check() {
+            name="$1"; url="$2"; expect="$3"
+            body=$(curl -fsS --max-time 20 "$url") || { echo "::error::$name unreachable: $url"; fail=1; return; }
+            if [ -n "$expect" ] && ! printf '%s' "$body" | grep -q "$expect"; then
+              echo "::error::$name unexpected body from $url"; fail=1; return
+            fi
+            echo "OK $name"
+          }
+          check "Portal" "https://veresbarnabas97-ui.github.io/TetraLux-Portal/" "TetraLux"
+          check "Reader" "https://tetracomics.veres-barnabas97.workers.dev/" ""
+          check "Health" "https://tetracomics.veres-barnabas97.workers.dev/api/health" '"ok":true'
+          check "DexScreener" "https://api.dexscreener.com/latest/dex/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" "pairs"
+          exit $fail
