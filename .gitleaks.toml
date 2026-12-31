@@ -11,3 +11,8 @@ paths = [
   '''ecosystem\.json$''',
   '''index\.html$''',
 ]
+regexes = [
+  '''5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3''',
+  '''4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z''',
+  '''4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw''',
+]
