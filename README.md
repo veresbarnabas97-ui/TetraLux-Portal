@@ -17,6 +17,12 @@ Nincs build lépés és **nincs build-time secret**; `.env` fájl nem szüksége
 node scripts/check-consistency.mjs
 ```
 
+A Tailwind osztályok előre le vannak fordítva a `css/portal.css` fájlba. Ha új utility osztály kerül a HTML-be:
+
+```bash
+npx --yes @tailwindcss/cli@4.1.11 -i css/input.css -o css/portal.css --minify
+```
+
 CI minden push/PR esetén fut: HTML, inline JS szintaxis, JSON validálás,
 konzisztencia-ellenőrzés és secret scan. Uptime ellenőrzés 5 percenként,
 külső linkellenőrzés hetente ütemezve fut.

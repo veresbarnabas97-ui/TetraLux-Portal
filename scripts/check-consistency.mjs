@@ -109,6 +109,11 @@ else {
       errors.push(`index.html:${lineOf(index, m.index)}: target=_blank without noopener noreferrer`);
   }
   forbidIn("index.html", index);
+  requireIn("index.html", index, 'href="css/portal.css"', "compiled portal CSS");
+  if (index.includes("@tailwindcss/browser"))
+    errors.push("index.html: Tailwind browser runtime must not be loaded; use css/portal.css");
+  if (!existsSync(join(root, "css", "portal.css")))
+    errors.push("css/portal.css: missing compiled stylesheet");
 }
 
 // --- docs that exist ---
