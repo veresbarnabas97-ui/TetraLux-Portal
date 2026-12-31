@@ -1,10 +1,12 @@
 title = "TetraLux Portal gitleaks config"
-
 [extend]
 useDefault = true
-
 [[allowlists]]
-description = "Public Solana addresses (base58) in public portal/docs"
-regexes = [
-  '''[1-9A-HJ-NP-Za-km-z]{32,44}''',
+description = "Public Raydium pool links in public docs and portal"
+targetRules = ["generic-api-key"]
+paths = [
+  '''BRAND-KIT\.md''',
+  '''Whitepaper''',
+  '''ecosystem\.json''',
+  '''index\.html''',
 ]
