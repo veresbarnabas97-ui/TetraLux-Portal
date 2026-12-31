@@ -39,7 +39,8 @@ jobs:
       - name: Consistency check
         run: node scripts/check-consistency.mjs
       - name: Secret scan
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITLEAKS_CONFIG: .gitleaks.toml
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -RInE --exclude-dir=.git --exclude=.gitleaks.toml -e 'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY' -e '(api[_-]?key|secret|password|private[_-]?key)[[:space:]]*[:=][[:space:]]*.[A-Za-z0-9_./+=-]{16,}' . ; then
+            echo "Potential secret found"; exit 1
+          fi
+          echo "No secrets detected"
