@@ -15,6 +15,8 @@
     <link rel="icon" type="image/png" sizes="32x32" href="Logo/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="Logo/favicon-180.png">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="hu_HU">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:title" content="TetraLux (TLX) v2027.2 | Official Solana Web3 DeFi Portal">
     <meta property="og:description" content="Official Solana portal: swap, 100 TetraDiamond NFTs, TetraComics (10 parts, 109 pages) and TetraMusic. Built by Barnabás.">
     <meta property="og:image" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/og-image.jpg">
@@ -25,20 +27,21 @@
     <meta property="og:url" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TetraL4212">
+    <meta name="twitter:creator" content="@TetraL4212">
     <meta name="twitter:title" content="TetraLux (TLX) | Official Solana Web3 Portal">
     <meta name="twitter:description" content="Swap, 100 TetraDiamond NFTs, TetraComics and TetraMusic on Solana.">
     <meta name="twitter:image" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/og-image.jpg">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","logo":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/Token.webp","founder":{"@type":"Person","name":"Barnabás"},"sameAs":["https://x.com/TetraL4212","https://www.instagram.com/tetralux1","https://t.me/TetraLuxGroup","https://t.me/TetraLux00","https://github.com/veresbarnabas97-ui"]},{"@type":"WebSite","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/"}]}</script>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","logo":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/Token.webp","founder":{"@type":"Person","name":"Barnabás"},"sameAs":["https://x.com/TetraL4212","https://www.instagram.com/tetralux1","https://t.me/TetraLuxGroup","https://t.me/TetraLux00","https://github.com/veresbarnabas97-ui"]},{"@type":"WebSite","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","inLanguage":["hu","en"]}]}</script>
+    <link rel="preload" href="css/portal.css" as="style">
+    <link rel="preload" href="Logo/Token-88.webp" as="image" type="image/webp">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/portal.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap">
-
-    <!-- Tailwind CSS v4 browser build, exact version pinned. No SRI: jsDelivr serves this package entry as a dynamically generated file. -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
     <!-- FontAwesome 6.4.0, exact version + SRI -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <!-- Jupiter Terminal is loaded lazily only when the Jupiter tab is opened. -->
     
     <style>
@@ -50,6 +53,7 @@
         }
         
         .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+        i.fa-solid, i.fa-brands, i.fa-regular { display:inline-block; width:1.05em; min-width:1.05em; text-align:center; }
 
         .bg-grid-pattern {
             background-size: 40px 40px;
@@ -1921,7 +1925,9 @@
             calculateDeFiSwap();
             calculateLiquidityShare();
             fetchLiveDexData();
-            syncOnChainNftSupply();
+            const startNftSync = () => { syncOnChainNftSupply(); };
+            if ("requestIdleCallback" in window) requestIdleCallback(startNftSync, { timeout: 2500 });
+            else setTimeout(startNftSync, 1);
             setInterval(() => { if (!document.hidden) fetchLiveDexData(); }, 30000);
         });
     </script>
