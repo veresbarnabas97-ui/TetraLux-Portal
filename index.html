@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- CSP: inline handlers/scripts remain in this single-file portal, so script-src keeps 'unsafe-inline' until they are externalized. frame-ancestors cannot be enforced via meta on GitHub Pages. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://unpkg.com https://terminal.jup.ag; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://api.dexscreener.com https://solana-rpc.publicnode.com https://api.mainnet-beta.solana.com https://terminal.jup.ag https://*.jup.ag; frame-src https://terminal.jup.ag https://jup.ag; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://unpkg.com https://terminal.jup.ag; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://api.dexscreener.com https://solana-rpc.publicnode.com https://api.mainnet-beta.solana.com https://terminal.jup.ag https://*.jup.ag; frame-src https://terminal.jup.ag https://jup.ag https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>TetraLux (TLX) v2027.2 | Official Solana Web3 DeFi Portal</title>
     <meta name="description" content="TetraLux (TLX) official Solana portal by Barnabás: swap, Raydium pools, 100 TetraDiamond NFTs, TetraComics (10 parts, 109 pages) and TetraMusic.">
     <link rel="canonical" href="https://veresbarnabas97-ui.github.io/TetraLux-Portal/">
@@ -204,6 +204,9 @@
                 <a href="#comic" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
                     <svg aria-hidden="true" class="icon text-amber-400 text-xs" focusable="false"><use href="#i-book-journal-whills"></use></svg> <span data-i18n="nav_comic">Képregény</span>
                 </a>
+                <a href="#music" class="hover:text-pink-400 transition-colors flex items-center gap-1.5">
+                    <svg aria-hidden="true" class="icon text-pink-400 text-xs" focusable="false"><use href="#i-music"></use></svg> <span data-i18n="nav_music">Zene</span>
+                </a>
                 <a href="#security" class="hover:text-cyan-400 transition-colors">2x Lock</a>
                 <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-cyan-400 text-cyan-400 text-xs font-bold transition-all flex items-center gap-1.5">
                     <svg aria-hidden="true" class="icon" focusable="false"><use href="#i-book-open"></use></svg> Whitepaper
@@ -260,6 +263,7 @@
             <a href="#pools" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-cyan-400"><svg aria-hidden="true" class="icon text-purple-400 w-6" focusable="false"><use href="#i-water"></use></svg> <span data-i18n="mob_pools">Poolok & Tokenomika (v2027.2)</span></a>
             <a href="#nft" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-emerald-400"><svg aria-hidden="true" class="icon text-emerald-400 w-6" focusable="false"><use href="#i-gem"></use></svg> <span data-i18n="mob_nft">100x TetraDiamond NFT (+10% Jutalom)</span></a>
             <a href="#comic" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-amber-400"><svg aria-hidden="true" class="icon text-amber-400 w-6" focusable="false"><use href="#i-book-journal-whills"></use></svg> <span data-i18n="mob_comic">TetraLux 10 Részes Képregény (109 Oldal)</span></a>
+            <a href="#music" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-pink-400"><svg aria-hidden="true" class="icon text-pink-400 w-6" focusable="false"><use href="#i-music"></use></svg> <span data-i18n="mob_music">TetraMusic</span></a>
             <a href="#security" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-emerald-400"><svg aria-hidden="true" class="icon text-emerald-400 w-6" focusable="false"><use href="#i-shield-halved"></use></svg> <span data-i18n="mob_sec">Biztonság & 2x 1-Éves Lock</span></a>
             <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="block py-3 min-h-[44px] text-cyan-400 font-bold"><svg aria-hidden="true" class="icon w-6" focusable="false"><use href="#i-book-open"></use></svg> Whitepaper (v2027.2)</a>
         </div>
@@ -868,6 +872,155 @@
         </div>
     </section>
 
+
+    <section id="music" class="py-20 bg-slate-900/25 border-t border-slate-800/80 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="mus_title">TetraMusic</h2>
+                <p class="text-slate-400 mt-3" data-i18n="mus_desc">Barnabás YouTube-csatornájának 13 megjelent száma. A lejátszó csak kattintásra töltődik be.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <article class="glass-card rounded-2xl p-4 border border-pink-400/50">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-pink-300" data-i18n="mus_fav">Kiemelt</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Crystal Eclipse (Obsidian Finale)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="0CPLFOYcB-k" data-title="Crystal Eclipse (Obsidian Finale)" aria-label="Lejátszás / Play: Crystal Eclipse (Obsidian Finale)">
+                            <img src="https://i.ytimg.com/vi/0CPLFOYcB-k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=0CPLFOYcB-k" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-pink-400/50">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-pink-300" data-i18n="mus_fav">Kiemelt</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Sakura Breeze (Day)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="1dQmO4WfaWA" data-title="Sakura Breeze (Day)" aria-label="Lejátszás / Play: Sakura Breeze (Day)">
+                            <img src="https://i.ytimg.com/vi/1dQmO4WfaWA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=1dQmO4WfaWA" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. I · 3:03</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Crystal Grid (Day)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="3SucvftQ0HA" data-title="Crystal Grid (Day)" aria-label="Lejátszás / Play: Crystal Grid (Day)">
+                            <img src="https://i.ytimg.com/vi/3SucvftQ0HA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=3SucvftQ0HA" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. I · 1:07</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Obsidian Ledger (Night)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="IeUUU7ZNgc4" data-title="Obsidian Ledger (Night)" aria-label="Lejátszás / Play: Obsidian Ledger (Night)">
+                            <img src="https://i.ytimg.com/vi/IeUUU7ZNgc4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=IeUUU7ZNgc4" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. I · 3:01</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Void Horizon (Night)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="KDQ5JEz_KYg" data-title="Void Horizon (Night)" aria-label="Lejátszás / Play: Void Horizon (Night)">
+                            <img src="https://i.ytimg.com/vi/KDQ5JEz_KYg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=KDQ5JEz_KYg" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. II · 2:57</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Mirage Gate (Day)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="ceoXVQ98WtA" data-title="Mirage Gate (Day)" aria-label="Lejátszás / Play: Mirage Gate (Day)">
+                            <img src="https://i.ytimg.com/vi/ceoXVQ98WtA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=ceoXVQ98WtA" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. II · 2:49</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Sultan's Ledger (Night)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="41WG0mSqqgo" data-title="Sultan's Ledger (Night)" aria-label="Lejátszás / Play: Sultan's Ledger (Night)">
+                            <img src="https://i.ytimg.com/vi/41WG0mSqqgo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=41WG0mSqqgo" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. II · 1:02</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Bosphorus Mist (Day)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="ULj6XaveBq8" data-title="Bosphorus Mist (Day)" aria-label="Lejátszás / Play: Bosphorus Mist (Day)">
+                            <img src="https://i.ytimg.com/vi/ULj6XaveBq8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=ULj6XaveBq8" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. II · 2:51</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Obsidian Oasis (Night)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="Iz8sEM-9Na8" data-title="Obsidian Oasis (Night)" aria-label="Lejátszás / Play: Obsidian Oasis (Night)">
+                            <img src="https://i.ytimg.com/vi/Iz8sEM-9Na8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=Iz8sEM-9Na8" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. III · 2:58</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Asphalt Mirage (Day Cruise)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="MYNMwMzlMYw" data-title="Asphalt Mirage (Day Cruise)" aria-label="Lejátszás / Play: Asphalt Mirage (Day Cruise)">
+                            <img src="https://i.ytimg.com/vi/MYNMwMzlMYw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=MYNMwMzlMYw" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. III · 2:59</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Bosphorus Highway (Sunset Drive)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="T77SVXPH-ZE" data-title="Bosphorus Highway (Sunset Drive)" aria-label="Lejátszás / Play: Bosphorus Highway (Sunset Drive)">
+                            <img src="https://i.ytimg.com/vi/T77SVXPH-ZE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=T77SVXPH-ZE" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. III · 2:57</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Midnight Dunes (Night Cruise)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="Kb5GapNzZwo" data-title="Midnight Dunes (Night Cruise)" aria-label="Lejátszás / Play: Midnight Dunes (Night Cruise)">
+                            <img src="https://i.ytimg.com/vi/Kb5GapNzZwo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=Kb5GapNzZwo" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+                    <article class="glass-card rounded-2xl p-4 border border-slate-800">
+                        <span class="text-[10px] font-mono-code text-slate-500">Vol. III · 3:00</span>
+                        <h3 class="text-base font-bold text-white mt-1 mb-3">Neon Caravan (Twilight Drive)</h3>
+                        <button type="button" class="yt-facade relative block w-full overflow-hidden rounded-xl bg-slate-950 aspect-video" data-yt="Q3wgVPx1ip0" data-title="Neon Caravan (Twilight Drive)" aria-label="Lejátszás / Play: Neon Caravan (Twilight Drive)">
+                            <img src="https://i.ytimg.com/vi/Q3wgVPx1ip0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-90">
+                            <span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-pink-500 text-slate-950 flex items-center justify-center font-extrabold" aria-hidden="true">▶</span></span>
+                        </button>
+                        <a href="https://www.youtube.com/watch?v=Q3wgVPx1ip0" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex text-xs text-cyan-400 hover:underline">YouTube</a>
+                    </article>
+            </div>
+            <h3 class="text-xl font-bold text-white mt-10 mb-4" data-i18n="mus_soon_title">Hamarosan</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <article class="rounded-2xl p-4 border border-dashed border-slate-700 bg-slate-950/60">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300" data-i18n="mus_soon">Hamarosan</span>
+                        <h3 class="text-base font-bold text-slate-200 mt-1">Velvet Crescent (Oasis Drift)</h3>
+                        <p class="text-xs text-slate-500 mt-2">Vol. III</p>
+                    </article>
+                    <article class="rounded-2xl p-4 border border-dashed border-slate-700 bg-slate-950/60">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300" data-i18n="mus_soon">Hamarosan</span>
+                        <h3 class="text-base font-bold text-slate-200 mt-1">Balkan Overdrive (Midnight Run)</h3>
+                        <p class="text-xs text-slate-500 mt-2">Vol. III</p>
+                    </article>
+                    <article class="rounded-2xl p-4 border border-dashed border-slate-700 bg-slate-950/60">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300" data-i18n="mus_soon">Hamarosan</span>
+                        <h3 class="text-base font-bold text-slate-200 mt-1">Sakura Phonk (Crystal Drift)</h3>
+                        <p class="text-xs text-slate-500 mt-2">Vol. III</p>
+                    </article>
+            </div>
+        </div>
+    </section>
+
     <!-- SECURITY & 2 VERIFIED 1-YEAR STAKEPOINT LOCKS (v2027.2) -->
     <section id="security" class="py-20 border-t border-slate-800/80 relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -984,6 +1137,27 @@
         let selectedLiquidityPool = "SOL";
         let isBuyingTLX = true;
         let connectedWalletAddress = null;
+
+        function playLiteYoutube(btn) {
+            const id = btn.getAttribute("data-yt");
+            const title = btn.getAttribute("data-title") || "TetraMusic";
+            if (!id) return;
+            const iframe = document.createElement("iframe");
+            iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+            iframe.title = title;
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+            iframe.allowFullscreen = true;
+            iframe.loading = "lazy";
+            iframe.className = "w-full aspect-video rounded-xl border-0";
+            iframe.width = 480;
+            iframe.height = 270;
+            btn.replaceWith(iframe);
+        }
+        document.addEventListener("click", (event) => {
+            const btn = event.target.closest(".yt-facade");
+            if (btn) playLiteYoutube(btn);
+        });
+
         let connectedProvider = null;
         let jupiterInitialized = false;
         let currentNftSerial = "001";
@@ -995,7 +1169,8 @@
         const I18N = {
             hu: {
                 tk_tlx: "TLX Ár:", tk_sol: "SOL Ár:", tk_mint: "Kikapcsolva", tk_goal: "1-Éves Lock:",
-                nav_term: "Terminál", nav_pools: "Poolok & Tokenomika", nav_comic: "Képregény",
+                nav_term: "Terminál", nav_pools: "Poolok & Tokenomika", nav_comic: "Képregény", nav_music: "Zene", mob_music: "TetraMusic",
+                mus_title: "TetraMusic", mus_desc: "Barnabás YouTube-csatornájának 13 megjelent száma. A lejátszó csak kattintásra töltődik be.", mus_fav: "Kiemelt", mus_soon: "Hamarosan", mus_soon_title: "Hamarosan",
                 btn_wallet: "Tárca Csatlakoztatása", btn_add_tlx: "+TLX Tárcába",
                 bar_active: "Web3 Tárca Aktív:", bar_show_tlx: "TLX Megjelenítése a Tárcában",
                 mob_term: "DeFi Terminál, Swap & Pool", mob_pools: "Poolok & Tokenomika (v2027.2)",
@@ -1041,7 +1216,8 @@
             },
             en: {
                 tk_tlx: "TLX Price:", tk_sol: "SOL Price:", tk_mint: "Revoked", tk_goal: "1-Year Lock:",
-                nav_term: "Terminal", nav_pools: "Pools & Tokenomics", nav_comic: "Comics",
+                nav_term: "Terminal", nav_pools: "Pools & Tokenomics", nav_comic: "Comics", nav_music: "Music", mob_music: "TetraMusic",
+                mus_title: "TetraMusic", mus_desc: "13 released tracks from Barnabás on YouTube. The player loads only after a click.", mus_fav: "Featured", mus_soon: "Coming soon", mus_soon_title: "Coming soon",
                 btn_wallet: "Connect Wallet", btn_add_tlx: "+TLX to Wallet",
                 bar_active: "Web3 Wallet Active:", bar_show_tlx: "Display TLX in Wallet",
                 mob_term: "DeFi Terminal, Swap & Pool", mob_pools: "Pools & Tokenomics (v2027.2)",
@@ -1966,6 +2142,7 @@
 <symbol id="i-instagram" viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol>
 <symbol id="i-layer-group" viewBox="0 0 576 512"><path d="M264.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 149.8C37.4 145.8 32 137.3 32 128s5.4-17.9 13.9-21.8L264.5 5.2zM476.9 209.6l53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 277.8C37.4 273.8 32 265.3 32 256s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0l152-70.2zm-152 198.2l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 405.8C37.4 401.8 32 393.3 32 384s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0z"/></symbol>
 <symbol id="i-lock" viewBox="0 0 448 512"><path d="M144 144v48H304V144c0-44.2-35.8-80-80-80s-80 35.8-80 80zM80 192V144C80 64.5 144.5 0 224 0s144 64.5 144 144v48h16c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V256c0-35.3 28.7-64 64-64H80z"/></symbol>
+<symbol id="i-music" viewBox="0 0 512 512"><path d="M499.1 6.3c8.1 6 12.9 15.6 12.9 25.7v72V368c0 44.2-43 80-96 80s-96-35.8-96-80s43-80 96-80c11.2 0 22 1.6 32 4.6V147L192 223.8V432c0 44.2-43 80-96 80s-96-35.8-96-80s43-80 96-80c11.2 0 22 1.6 32 4.6V200 128c0-14.1 9.3-26.6 22.8-30.7l320-96c9.7-2.9 20.2-1.1 28.3 5z"/></symbol>
 <symbol id="i-plus-circle" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM232 344V280H168c-13.3 0-24-10.7-24-24s10.7-24 24-24h64V168c0-13.3 10.7-24 24-24s24 10.7 24 24v64h64c13.3 0 24 10.7 24 24s-10.7 24-24 24H280v64c0 13.3-10.7 24-24 24s-24-10.7-24-24z"/></symbol>
 <symbol id="i-right-left" viewBox="0 0 512 512"><path d="M32 96l320 0V32c0-12.9 7.8-24.6 19.8-29.6s25.7-2.2 34.9 6.9l96 96c6 6 9.4 14.1 9.4 22.6s-3.4 16.6-9.4 22.6l-96 96c-9.2 9.2-22.9 11.9-34.9 6.9s-19.8-16.6-19.8-29.6V160L32 160c-17.7 0-32-14.3-32-32s14.3-32 32-32zM480 352c17.7 0 32 14.3 32 32s-14.3 32-32 32H160v64c0 12.9-7.8 24.6-19.8 29.6s-25.7 2.2-34.9-6.9l-96-96c-6-6-9.4-14.1-9.4-22.6s3.4-16.6 9.4-22.6l96-96c9.2-9.2 22.9-11.9 34.9-6.9s19.8 16.6 19.8 29.6l0 64H480z"/></symbol>
 <symbol id="i-robot" viewBox="0 0 640 512"><path d="M320 0c17.7 0 32 14.3 32 32V96H472c39.8 0 72 32.2 72 72V440c0 39.8-32.2 72-72 72H168c-39.8 0-72-32.2-72-72V168c0-39.8 32.2-72 72-72H288V32c0-17.7 14.3-32 32-32zM208 384c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16H208zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16H304zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16H400zM264 256a40 40 0 1 0 -80 0 40 40 0 1 0 80 0zm152 40a40 40 0 1 0 0-80 40 40 0 1 0 0 80zM48 224H64V416H48c-26.5 0-48-21.5-48-48V272c0-26.5 21.5-48 48-48zm544 0c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H576V224h16z"/></symbol>
