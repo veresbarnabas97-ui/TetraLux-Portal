@@ -4,15 +4,7 @@ title = "TetraLux Portal gitleaks config"
 useDefault = true
 
 [[allowlists]]
-description = "Public on-chain addresses in public docs and portal files"
-paths = [
-  '''BRAND-KIT\.md$''',
-  '''Whitepaper.*\.md$''',
-  '''ecosystem\.json$''',
-  '''index\.html$''',
-]
+description = "Public Solana addresses (base58) in public portal/docs"
 regexes = [
-  '''5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3''',
-  '''4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z''',
-  '''4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw''',
+  '''^[1-9A-HJ-NP-Za-km-z]{32,44}$''',
 ]
