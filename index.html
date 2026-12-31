@@ -15,8 +15,6 @@
     <link rel="icon" type="image/png" sizes="32x32" href="Logo/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="Logo/favicon-180.png">
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="hu_HU">
-    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:title" content="TetraLux (TLX) v2027.2 | Official Solana Web3 DeFi Portal">
     <meta property="og:description" content="Official Solana portal: swap, 100 TetraDiamond NFTs, TetraComics (10 parts, 109 pages) and TetraMusic. Built by Barnabás.">
     <meta property="og:image" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/og-image.jpg">
@@ -27,21 +25,20 @@
     <meta property="og:url" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TetraL4212">
-    <meta name="twitter:creator" content="@TetraL4212">
     <meta name="twitter:title" content="TetraLux (TLX) | Official Solana Web3 Portal">
     <meta name="twitter:description" content="Swap, 100 TetraDiamond NFTs, TetraComics and TetraMusic on Solana.">
     <meta name="twitter:image" content="https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/og-image.jpg">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","logo":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/Token.webp","founder":{"@type":"Person","name":"Barnabás"},"sameAs":["https://x.com/TetraL4212","https://www.instagram.com/tetralux1","https://t.me/TetraLuxGroup","https://t.me/TetraLux00","https://github.com/veresbarnabas97-ui"]},{"@type":"WebSite","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","inLanguage":["hu","en"]}]}</script>
-    <link rel="preload" href="css/portal.css" as="style">
-    <link rel="preload" href="Logo/Token-88.webp" as="image" type="image/webp">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/","logo":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/Token.webp","founder":{"@type":"Person","name":"Barnabás"},"sameAs":["https://x.com/TetraL4212","https://www.instagram.com/tetralux1","https://t.me/TetraLuxGroup","https://t.me/TetraLux00","https://github.com/veresbarnabas97-ui"]},{"@type":"WebSite","name":"TetraLux","url":"https://veresbarnabas97-ui.github.io/TetraLux-Portal/"}]}</script>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/portal.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap">
+
+    <!-- Tailwind CSS v4 browser build, exact version pinned. No SRI: jsDelivr serves this package entry as a dynamically generated file. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
     <!-- FontAwesome 6.4.0, exact version + SRI -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- Jupiter Terminal is loaded lazily only when the Jupiter tab is opened. -->
     
     <style>
@@ -53,7 +50,6 @@
         }
         
         .font-mono-code { font-family: 'JetBrains Mono', monospace; }
-        i.fa-solid, i.fa-brands, i.fa-regular { display:inline-block; width:1.05em; min-width:1.05em; text-align:center; }
 
         .bg-grid-pattern {
             background-size: 40px 40px;
@@ -146,29 +142,29 @@
             <div class="flex items-center space-x-3 shrink-0">
                 <div class="flex items-center space-x-2">
                     <span class="text-slate-400 hidden xl:inline text-xs">StakePoint Locks:</span>
-                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="px-2 py-2 min-h-[40px] rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition-colors flex items-center space-x-1 text-xs font-semibold">
+                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="px-2 py-2 min-h-[40px] rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition-colors flex items-center space-x-1 text-xs font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                         <i aria-hidden="true" class="fa-solid fa-lock text-[9px]"></i>
                         <span>#1002</span>
                     </a>
-                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="px-2 py-2 min-h-[40px] rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 transition-colors flex items-center space-x-1 text-xs font-semibold">
+                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="px-2 py-2 min-h-[40px] rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 transition-colors flex items-center space-x-1 text-xs font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                         <i aria-hidden="true" class="fa-solid fa-lock text-[9px]"></i>
                         <span>#1004</span>
                     </a>
                 </div>
                 <span class="text-slate-700">•</span>
-                <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white flex items-center space-x-1 font-semibold" aria-label="@TetraL4212">
+                <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white flex items-center space-x-1 font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <i aria-hidden="true" class="fa-brands fa-x-twitter"></i>
                     <span class="hidden sm:inline">@TetraL4212</span>
                 </a>
-                <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:underline flex items-center space-x-1 font-semibold" aria-label="@tetralux1">
+                <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:underline flex items-center space-x-1 font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <i aria-hidden="true" class="fa-brands fa-instagram"></i>
                     <span class="hidden sm:inline">@tetralux1</span>
                 </a>
-                <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline flex items-center space-x-1 font-semibold" aria-label="Telegram">
+                <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline flex items-center space-x-1 font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <i aria-hidden="true" class="fa-brands fa-telegram"></i>
                     <span>Telegram</span>
                 </a>
-                <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex text-purple-400 hover:underline items-center space-x-1 font-semibold" aria-label="Bot">
+                <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex text-purple-400 hover:underline items-center space-x-1 font-semibold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <i aria-hidden="true" class="fa-solid fa-robot"></i>
                     <span>Bot</span>
                 </a>
@@ -180,8 +176,8 @@
     <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/90 border-b border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <!-- Brand Logo -->
-            <a href="./" class="flex items-center space-x-3 group min-h-[44px]">
-                <img src="Logo/Token-88.webp" srcset="Logo/Token-88.webp 88w, Logo/Token.webp 256w" sizes="44px" alt="TetraLux Logo" width="44" height="44" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" class="w-11 h-11 rounded-full object-cover border border-cyan-400/50 shadow-lg shadow-cyan-500/25 group-hover:scale-105 transition-transform">
+            <a href="./" class="flex items-center space-x-3 group min-h-[44px]" aria-label="TetraLux — főoldal / home">
+                <img src="Logo/Token.webp" alt="TetraLux Logo" width="44" height="44" decoding="async" fetchpriority="high" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" class="w-11 h-11 rounded-full object-cover border border-cyan-400/50 shadow-lg shadow-cyan-500/25 group-hover:scale-105 transition-transform">
                 <div style="display:none;" class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-cyan-500 via-blue-600 to-purple-600 items-center justify-center shadow-lg shadow-cyan-500/25 group-hover:scale-105 transition-transform">
                     <i aria-hidden="true" class="fa-solid fa-gem text-white text-xl"></i>
                 </div>
@@ -208,14 +204,14 @@
                     <i aria-hidden="true" class="fa-solid fa-book-journal-whills text-amber-400 text-xs"></i> <span data-i18n="nav_comic">Képregény</span>
                 </a>
                 <a href="#security" class="hover:text-cyan-400 transition-colors">2x Lock</a>
-                <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-cyan-400 text-cyan-400 text-xs font-bold transition-all flex items-center gap-1.5">
+                <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-cyan-400 text-cyan-400 text-xs font-bold transition-all flex items-center gap-1.5" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <i aria-hidden="true" class="fa-solid fa-book-open"></i> Whitepaper
                 </a>
             </nav>
 
             <!-- Action Buttons + Language Toggle -->
             <div class="flex items-center space-x-2">
-                <button id="langSwitchBtn" onclick="togglePortalLanguage()" aria-label="EN — Switch language to English / Nyelvváltás angolra" class="px-3 py-2.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 font-extrabold text-xs transition-all cursor-pointer">
+                <button id="langSwitchBtn" onclick="togglePortalLanguage()" aria-label="Switch language to English / Nyelvváltás angolra" class="px-3 py-2.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 font-extrabold text-xs transition-all cursor-pointer">
                     🇬🇧 EN
                 </button>
 
@@ -264,7 +260,7 @@
             <a href="#nft" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-emerald-400"><i aria-hidden="true" class="fa-solid fa-gem text-emerald-400 w-6"></i> <span data-i18n="mob_nft">100x TetraDiamond NFT (+10% Jutalom)</span></a>
             <a href="#comic" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-amber-400"><i aria-hidden="true" class="fa-solid fa-book-journal-whills text-amber-400 w-6"></i> <span data-i18n="mob_comic">TetraLux 10 Részes Képregény (109 Oldal)</span></a>
             <a href="#security" onclick="toggleMobileMenu()" class="block py-3 min-h-[44px] text-slate-200 font-semibold hover:text-emerald-400"><i aria-hidden="true" class="fa-solid fa-shield-halved text-emerald-400 w-6"></i> <span data-i18n="mob_sec">Biztonság & 2x 1-Éves Lock</span></a>
-            <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="block py-3 min-h-[44px] text-cyan-400 font-bold"><i aria-hidden="true" class="fa-solid fa-book-open w-6"></i> Whitepaper (v2027.2)</a>
+            <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="block py-3 min-h-[44px] text-cyan-400 font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-solid fa-book-open w-6"></i> Whitepaper (v2027.2)</a>
         </div>
     </header>
 
@@ -307,10 +303,10 @@
                                     <i id="copyIcon" class="fa-regular fa-copy"></i>
                                     <span id="copyText" data-i18n="btn_copy">Másolás</span>
                                 </button>
-                                <button onclick="addTlxToWalletHelper()" title="Automatikus megjelenítés a tárcában" aria-label="TLX hozzáadása a tárcához / Add TLX to wallet" class="px-3 py-2 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 text-xs font-bold transition-all cursor-pointer">
+                                <button onclick="addTlxToWalletHelper()" title="Automatikus megjelenítés a tárcában" class="px-3 py-2 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 text-xs font-bold transition-all cursor-pointer">
                                     <i aria-hidden="true" class="fa-solid fa-wallet mr-1"></i>+TLX
                                 </button>
-                                <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" title="Solscan" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 border border-slate-800 transition-colors" aria-label="TLX megnyitása Solscanon, új lapon / Open TLX on Solscan in a new tab">
+                                <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" title="Solscan" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 border border-slate-800 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                     <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                                 </a>
                             </div>
@@ -343,23 +339,23 @@
 
                     <!-- Official Ecosystem Links -->
                     <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
-                        <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-cyan-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-cyan-400">
+                        <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-cyan-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-cyan-400" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                             <i aria-hidden="true" class="fa-brands fa-telegram text-base"></i>
                             <span data-i18n="link_group">Telegram Csoport</span>
                         </a>
-                        <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-purple-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-purple-400">
+                        <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-purple-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-purple-400" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                             <i aria-hidden="true" class="fa-solid fa-robot text-sm"></i>
                             <span>@TetraLuxBot</span>
                         </a>
-                        <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-slate-500 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-slate-200">
+                        <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-slate-500 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-slate-200" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                             <i aria-hidden="true" class="fa-brands fa-x-twitter text-sm"></i>
                             <span>@TetraL4212</span>
                         </a>
-                        <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-pink-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-pink-400">
+                        <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-pink-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-pink-400" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                             <i aria-hidden="true" class="fa-brands fa-instagram text-sm"></i>
                             <span>@tetralux1</span>
                         </a>
-                        <a href="https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-emerald-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-emerald-400">
+                        <a href="https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-emerald-500/50 font-bold text-xs sm:text-sm flex items-center space-x-2 transition-all text-emerald-400" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                             <i aria-hidden="true" class="fa-solid fa-shield-halved text-sm"></i>
                             <span>RugCheck</span>
                         </a>
@@ -420,7 +416,7 @@
                             </div>
 
                             <div class="flex justify-center -my-2 relative z-10">
-                                <button onclick="toggleSwapDirection()" title="Flip Buy/Sell" aria-label="Vétel és eladás felcserélése / Flip buy and sell" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-400 flex items-center justify-center text-cyan-400 shadow-lg transition-all cursor-pointer group">
+                                <button onclick="toggleSwapDirection()" title="Flip Buy/Sell" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-400 flex items-center justify-center text-cyan-400 shadow-lg transition-all cursor-pointer group">
                                     <i id="swapDirectionIcon" class="fa-solid fa-arrows-up-down group-hover:rotate-180 transition-transform duration-300"></i>
                                 </button>
                             </div>
@@ -461,14 +457,14 @@
                             <p class="text-xs leading-relaxed text-amber-300/90 bg-amber-500/10 border border-amber-500/25 rounded-xl px-3 py-2" data-i18n="sw_warn">Aláírás előtt ellenőrizd a tárcádban a token mint címét és az összeget. A hivatalos TLX mint: 5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3.</p>
 
                             <div class="space-y-2.5 pt-1">
-                                <a id="raydiumDynamicBuyLink" href="https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-slate-950 font-extrabold text-sm sm:text-base text-center block shadow-lg shadow-cyan-500/25 transition-all">
+                                <a id="raydiumDynamicBuyLink" href="https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-slate-950 font-extrabold text-sm sm:text-base text-center block shadow-lg shadow-cyan-500/25 transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                     <i aria-hidden="true" class="fa-solid fa-bolt mr-1.5"></i> <span id="primarySwapCtaText" data-i18n="sw_cta">TLX Vásárlás Raydiumon (SOL/USDC)</span>
                                 </a>
                                 <div class="grid grid-cols-2 gap-2">
                                     <button onclick="switchTerminalTab('jupwidget')" class="py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-cyan-500/40 text-cyan-400 font-bold text-xs text-center block transition-all cursor-pointer">
                                         <i aria-hidden="true" class="fa-solid fa-shuttle-space mr-1"></i> <span data-i18n="sw_jup">Helyi Jupiter Swap</span>
                                     </button>
-                                    <a href="https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-purple-400 font-bold text-xs text-center block transition-all">
+                                    <a href="https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-purple-400 font-bold text-xs text-center block transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                         <i aria-hidden="true" class="fa-solid fa-chart-line mr-1 text-purple-400"></i> DEX Screener
                                     </a>
                                 </div>
@@ -479,15 +475,15 @@
                         <div role="tabpanel" aria-labelledby="tabBtn-jupwidget" id="tabContent-jupwidget" class="hidden space-y-3">
                             <div class="flex items-center justify-between text-xs text-slate-400 px-1">
                                 <span><i aria-hidden="true" class="fa-solid fa-shuttle-space text-cyan-400 mr-1"></i> Embedded Jupiter & Raydium DEX</span>
-                                <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-mono-code font-bold">jup.ag ↗</a>
+                                <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-mono-code font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">jup.ag ↗</a>
                             </div>
                             <div id="integrated-jupiter-terminal" class="w-full min-h-[420px] rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 flex flex-col items-center justify-center p-6 text-center">
                                 <p class="text-xs text-slate-400 mb-3" data-i18n="jup_init">Jupiter vásárlási felület betöltése kattintásra… Output token rögzítve: TLX.</p>
                                 <div class="flex flex-wrap justify-center gap-2">
-                                    <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 text-xs font-bold hover:bg-cyan-500/30 transition-all">
+                                    <a href="https://jup.ag/swap" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 text-xs font-bold hover:bg-cyan-500/30 transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                         <span data-i18n="jup_open">Jupiter Swap Megnyitása Új Lapon ↗</span>
                                     </a>
-                                    <a href="https://raydium.io/swap/?inputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3&outputMint=sol" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs font-bold hover:border-amber-400 transition-all">
+                                    <a href="https://raydium.io/swap/?inputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3&outputMint=sol" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs font-bold hover:border-amber-400 transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                         <span data-i18n="jup_sell">TLX eladás külön linken ↗</span>
                                     </a>
                                 </div>
@@ -523,7 +519,7 @@
                                 <span id="liqPoolShare" class="font-bold text-emerald-400 font-mono-code">~20.33%</span>
                             </div>
 
-                            <a href="https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 font-extrabold text-sm text-center block shadow-lg transition-all">
+                            <a href="https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 font-extrabold text-sm text-center block shadow-lg transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                 <i aria-hidden="true" class="fa-solid fa-plus-circle mr-1.5"></i> <span data-i18n="liq_cta">Likviditás Hozzáadása a Raydiumon</span>
                             </a>
                         </div>
@@ -539,14 +535,14 @@
                                 </div>
 
                                 <div class="space-y-2 text-xs">
-                                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition-all">
+                                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                         <div>
                                             <div class="font-bold text-white">Lock #1002 (767844)</div>
                                             <div class="text-xs text-slate-400 font-mono-code">1.5M nom. • Dec 20, 2027</div>
                                         </div>
                                         <span class="text-emerald-400 font-mono-code font-bold text-xs">1,470,000 TLX ↗</span>
                                     </a>
-                                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/50 transition-all">
+                                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/50 transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                         <div>
                                             <div class="font-bold text-white">Lock #1004 (742337)</div>
                                             <div class="text-xs text-slate-400 font-mono-code">500K nom. • Dec 20, 2027</div>
@@ -566,7 +562,7 @@
                                 </p>
                             </div>
 
-                            <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-400 font-extrabold text-xs text-center block transition-all">
+                            <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-400 font-extrabold text-xs text-center block transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                 <i aria-hidden="true" class="fa-solid fa-shield-check mr-1.5"></i> <span data-i18n="lock_solscan_cta">On-Chain Ellenőrzés Solscanen ↗</span>
                             </a>
                         </div>
@@ -619,11 +615,11 @@
                         <div class="space-y-3 text-sm mb-6 font-mono-code">
                             <div class="flex justify-between py-2 border-b border-slate-800/80"><span class="text-slate-400 font-sans">Pool WSOL:</span><span id="solPoolBaseVal" class="font-bold text-white">1.96 WSOL ($120.82)</span></div>
                             <div class="flex justify-between py-2 border-b border-slate-800/80"><span class="text-slate-400 font-sans">Pool TLX:</span><span id="solPoolTlxVal" class="font-bold text-cyan-400">609,191 TLX ($120.69)</span></div>
-                            <div class="flex justify-between py-2"><span class="text-slate-400 font-sans">Solscan / DEX:</span><div class="flex gap-3"><a href="https://solscan.io/account/FRcF71hAoizin9dsUmZEN3UEzKMJqB3FcwYTkP52hcxZ" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">Solscan ↗</a><a href="https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:underline font-bold">DEX Screener ↗</a></div></div>
+                            <div class="flex justify-between py-2"><span class="text-slate-400 font-sans">Solscan / DEX:</span><div class="flex gap-3"><a href="https://solscan.io/account/FRcF71hAoizin9dsUmZEN3UEzKMJqB3FcwYTkP52hcxZ" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Solscan ↗</a><a href="https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:underline font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">DEX Screener ↗</a></div></div>
                         </div>
                         <div class="grid grid-cols-2 gap-3">
-                            <a href="https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs text-center transition-all">SOL → TLX Swap</a>
-                            <a href="https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs text-center transition-all">+ Add Liquidity</a>
+                            <a href="https://raydium.io/swap/?inputMint=sol&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs text-center transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">SOL → TLX Swap</a>
+                            <a href="https://raydium.io/liquidity-pools/?token=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs text-center transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">+ Add Liquidity</a>
                         </div>
                     </div>
 
@@ -641,11 +637,11 @@
                         <div class="space-y-3 text-sm mb-6 font-mono-code">
                             <div class="flex justify-between py-2 border-b border-slate-800/80"><span class="text-slate-400 font-sans">Pool USDC:</span><span id="usdcPoolBaseVal" class="font-bold text-white">119.88 USDC ($119.88)</span></div>
                             <div class="flex justify-between py-2 border-b border-slate-800/80"><span class="text-slate-400 font-sans">Pool TLX:</span><span id="usdcPoolTlxVal" class="font-bold text-cyan-400">604,578 TLX ($119.77)</span></div>
-                            <div class="flex justify-between py-2"><span class="text-slate-400 font-sans">Solscan / Lock:</span><div class="flex gap-3"><a href="https://solscan.io/account/5aP8Cr13pjASoCN5YnwoJotWanNd55DNeZZ8vNGpJoae" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">Solscan ↗</a><a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-bold">Lock #1002 ↗</a></div></div>
+                            <div class="flex justify-between py-2"><span class="text-slate-400 font-sans">Solscan / Lock:</span><div class="flex gap-3"><a href="https://solscan.io/account/5aP8Cr13pjASoCN5YnwoJotWanNd55DNeZZ8vNGpJoae" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Solscan ↗</a><a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-bold" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Lock #1002 ↗</a></div></div>
                         </div>
                         <div class="grid grid-cols-2 gap-3">
-                            <a href="https://raydium.io/swap/?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-xs text-center transition-all">USDC → TLX Swap</a>
-                            <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-400 font-bold text-xs text-center transition-all">Verify Lock #1004 ↗</a>
+                            <a href="https://raydium.io/swap/?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-xs text-center transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">USDC → TLX Swap</a>
+                            <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-400 font-bold text-xs text-center transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Verify Lock #1004 ↗</a>
                         </div>
                     </div>
                 </div>
@@ -767,7 +763,7 @@
                                     <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-400"><span data-i18n="nft_chosen">Kiválasztott Kártya:</span> <span id="mintBoxSerialTitle" class="text-white font-mono-code">DIAMOND #001</span></div>
                                     <div id="nftCertChainInfo" class="text-xs text-slate-400" data-i18n="nft_sync">Vault program mainnet aktiválása folyamatban • @TetraLuxBot nyilvántartás</div>
                                 </div>
-                                <a id="nftMetadataJsonLink" href="DIAMOND/metadata/001.json" target="_blank" rel="noopener noreferrer" class="text-xs font-mono-code text-cyan-400 hover:underline shrink-0">
+                                <a id="nftMetadataJsonLink" href="DIAMOND/metadata/001.json" target="_blank" rel="noopener noreferrer" class="text-xs font-mono-code text-cyan-400 hover:underline shrink-0" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                     <i aria-hidden="true" class="fa-solid fa-file-code mr-1"></i>metadata/001.json ↗
                                 </a>
                             </div>
@@ -779,7 +775,7 @@
                                 <button id="directClaimBtn" onclick="claim90dNftReward()" class="py-3.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-300 font-bold text-xs sm:text-sm text-center transition-all cursor-pointer">
                                     <i aria-hidden="true" class="fa-solid fa-unlock-keyhole mr-1.5"></i> <span data-i18n="nft_claim">90 Napos Jutalom Claim</span>
                                 </button>
-                                <a href="https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw" target="_blank" rel="noopener noreferrer" class="py-3.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-400 font-bold text-xs sm:text-sm text-center transition-all flex items-center justify-center">
+                                <a href="https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw" target="_blank" rel="noopener noreferrer" class="py-3.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-400 font-bold text-xs sm:text-sm text-center transition-all flex items-center justify-center" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                     <i aria-hidden="true" class="fa-solid fa-cube mr-1.5"></i> Collection Solscan ↗
                                 </a>
                             </div>
@@ -858,10 +854,10 @@
                             </div>
                         </div>
                         <div class="space-y-2.5">
-                            <a id="comicReaderLink" href="https://tetracomics.veres-barnabas97.workers.dev/" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-extrabold text-sm text-center block shadow-lg transition-all">
+                            <a id="comicReaderLink" href="https://tetracomics.veres-barnabas97.workers.dev/" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-extrabold text-sm text-center block shadow-lg transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                 <i aria-hidden="true" class="fa-solid fa-book-open mr-1.5"></i> <span data-i18n="com_cta">TetraComics Olvasó Megnyitása</span>
                             </a>
-                            <a href="https://t.me/TetraLuxBot?start=buy_comic" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-400 font-bold text-xs text-center block transition-all">
+                            <a href="https://t.me/TetraLuxBot?start=buy_comic" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-400 font-bold text-xs text-center block transition-all" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                                 <i aria-hidden="true" class="fa-solid fa-robot mr-1"></i> <span data-i18n="com_bot_cta">Feloldás @TetraLuxBot Segítségével</span>
                             </a>
                         </div>
@@ -877,16 +873,16 @@
             <div class="glass-card rounded-3xl p-6 sm:p-8 border border-emerald-500/30">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
                     <div>
-                        <h2 data-i18n="sec_title" class="text-lg font-extrabold text-white flex items-center gap-2">
+                        <h3 data-i18n="sec_title" class="text-lg font-extrabold text-white flex items-center gap-2">
                             <i aria-hidden="true" class="fa-solid fa-file-shield text-emerald-400"></i> Hivatalos 1-Éves StakePoint Zárolások (2027.12.20-ig)
-                        </h2>
+                        </h3>
                         <p class="text-xs text-slate-400">Mint & Freeze Authority Revoked • Non-upgradeable SPL Token • 1,960,000 TLX Net Locked / 2,000,000 TLX Nominal</p>
                     </div>
                     <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold">● 2x Active (365 Days)</span>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition-all group">
+                    <a href="https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9?t=1797789826" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition-all group" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                         <div class="flex items-center justify-between mb-2">
                             <span class="text-xs font-extrabold text-emerald-400 uppercase tracking-wider">Lock #1002 • 1-Year Token</span>
                             <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-emerald-400"></i>
@@ -896,7 +892,7 @@
                         <div class="text-xs text-slate-400 mt-1">1.5M nominal (-2% fee) • Dec 20, 2027</div>
                     </a>
 
-                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/50 transition-all group">
+                    <a href="https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq?t=1797866400" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/50 transition-all group" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                         <div class="flex items-center justify-between mb-2">
                             <span class="text-xs font-extrabold text-cyan-400 uppercase tracking-wider">Lock #1004 • 1-Year Token</span>
                             <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-cyan-400"></i>
@@ -906,7 +902,7 @@
                         <div class="text-xs text-slate-400 mt-1">500K nominal (-2% fee) • Dec 20, 2027</div>
                     </a>
 
-                    <a href="https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-purple-500/50 transition-all group">
+                    <a href="https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-purple-500/50 transition-all group" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                         <div class="flex items-center justify-between mb-2">
                             <span class="text-xs font-extrabold text-purple-400 uppercase tracking-wider">Security & Audit Tools</span>
                             <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-purple-400"></i>
@@ -930,24 +926,24 @@
                 </div>
 
                 <div class="flex flex-wrap items-center justify-center gap-4 text-slate-400 font-medium text-xs sm:text-sm">
-                    <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors"><i aria-hidden="true" class="fa-solid fa-book mr-1"></i>Whitepaper</a>
-                    <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors"><i aria-hidden="true" class="fa-brands fa-x-twitter mr-1"></i>@TetraL4212</a>
-                    <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors"><i aria-hidden="true" class="fa-brands fa-instagram mr-1"></i>@tetralux1</a>
-                    <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors"><i aria-hidden="true" class="fa-brands fa-telegram mr-1"></i>TG Group</a>
-                    <a href="https://t.me/TetraLux00" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors"><i aria-hidden="true" class="fa-solid fa-bullhorn mr-1"></i>@TetraLux00</a>
-                    <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors"><i aria-hidden="true" class="fa-solid fa-robot mr-1"></i>@TetraLuxBot</a>
-                    <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-purple-300 transition-colors">Solscan</a>
-                    <a href="https://solanacompass.com/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">Solana Compass</a>
-                    <a href="https://www.livecoinwatch.com/price/TetraLux-_TLX" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">LiveCoinWatch</a>
-                    <a href="https://top100token.com/solana/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">Top100Token</a>
-                    <a href="https://www.coincatapult.com/coin/tetralux-tlx-5vxfqn" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">CoinCatapult</a>
+                    <a href="https://github.com/veresbarnabas97-ui/TetraLux-Portal/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-solid fa-book mr-1"></i>Whitepaper</a>
+                    <a href="https://x.com/TetraL4212" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-brands fa-x-twitter mr-1"></i>@TetraL4212</a>
+                    <a href="https://www.instagram.com/tetralux1" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-brands fa-instagram mr-1"></i>@tetralux1</a>
+                    <a href="https://t.me/TetraLuxGroup" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-brands fa-telegram mr-1"></i>TG Group</a>
+                    <a href="https://t.me/TetraLux00" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-solid fa-bullhorn mr-1"></i>@TetraLux00</a>
+                    <a href="https://t.me/TetraLuxBot" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab"><i aria-hidden="true" class="fa-solid fa-robot mr-1"></i>@TetraLuxBot</a>
+                    <a href="https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-purple-300 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Solscan</a>
+                    <a href="https://solanacompass.com/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Solana Compass</a>
+                    <a href="https://www.livecoinwatch.com/price/TetraLux-_TLX" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">LiveCoinWatch</a>
+                    <a href="https://top100token.com/solana/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">Top100Token</a>
+                    <a href="https://www.coincatapult.com/coin/tetralux-tlx-5vxfqn" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">CoinCatapult</a>
                 </div>
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
                 <p>&copy; 2026–2027 TetraLux Token (TLX) — Official Web3 DeFi Portal (v2027.2)</p>
                 
-                <a href="https://blockspot.io/coin/tetralux-tlx/" target="_blank" rel="noopener noreferrer" title="TetraLux ($TLX) — Verified Listing on Blockspot.io" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white border border-slate-300/30 opacity-85 hover:opacity-100 transition-all shrink-0">
+                <a href="https://blockspot.io/coin/tetralux-tlx/" target="_blank" rel="noopener noreferrer" title="TetraLux ($TLX) — Verified Listing on Blockspot.io" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white border border-slate-300/30 opacity-85 hover:opacity-100 transition-all shrink-0" aria-label="Külső link, új lapon nyílik / External link, opens in new tab">
                     <span class="text-xs font-extrabold uppercase tracking-wider text-slate-900">Listed on</span>
                     <img src="Logo/BlockSpot.webp" alt="Blockspot.io" width="96" height="20" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none';" class="h-4 sm:h-5 w-auto block">
                 </a>
@@ -1048,7 +1044,7 @@
                 btn_wallet: "Connect Wallet", btn_add_tlx: "+TLX to Wallet",
                 bar_active: "Web3 Wallet Active:", bar_show_tlx: "Display TLX in Wallet",
                 mob_term: "DeFi Terminal, Swap & Pool", mob_pools: "Pools & Tokenomics (v2027.2)",
-                mob_nft: "100x TetraDiamond NFT (+10% Reward)", mob_comic: "TetraLux 10-Part Comic (109 Pages)",
+                mob_nft: "100x TetraDiamond NFT (+10% Yield)", mob_comic: "TetraLux 10-Part Comic (109 Pages)",
                 mob_sec: "Security & 2x 1-Year Locks",
                 hero_badge: "TetraLux v2027.2 • Mint & Freeze Revoked • 1.96M TLX Net Locked / 2M Nominal (2027)",
                 hero_title: 'Next-Generation <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">Solana DeFi</span> Liquidity Ecosystem.',
@@ -1112,11 +1108,7 @@
                 const key = el.getAttribute("data-i18n");
                 if (dict[key]) el.innerHTML = dict[key];
             });
-            const langBtn = document.getElementById("langSwitchBtn");
-            langBtn.innerText = lang === "hu" ? "🇬🇧 EN" : "🇭🇺 HU";
-            langBtn.setAttribute("aria-label", lang === "hu"
-                ? "EN — Switch language to English / Nyelvváltás angolra"
-                : "HU — Váltás magyar nyelvre / Switch language to Hungarian");
+            document.getElementById("langSwitchBtn").innerText = lang === "hu" ? "🇬🇧 EN" : "🇭🇺 HU";
             document.getElementById("swapModeLabel").innerText = isBuyingTLX ? dict.sw_pay : dict.sw_pay_sell;
             document.getElementById("primarySwapCtaText").innerText = isBuyingTLX ? dict.sw_cta : dict.sw_cta_sell;
             if (syncedEcosystem && syncedEcosystem.comics) {
@@ -1245,23 +1237,40 @@
                     if (json && json.result !== undefined) return json;
                 } catch (_) {}
             }
+            await new Promise(r => setTimeout(r, 1200));
+            for (const rpcUrl of SOLANA_RPCS) {
+                try {
+                    const res = await fetch(rpcUrl, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!res.ok) continue;
+                    const json = await res.json();
+                    if (json && json.result !== undefined) return json;
+                } catch (_) {}
+            }
             return null;
         }
 
         async function fetchOnChainBalances(walletPubkey) {
-            const solJson = await solanaRpcCall({ jsonrpc: "2.0", id: 1, method: "getBalance", params: [walletPubkey] });
+            document.getElementById("barTlxBalance").innerText = currentPortalLang === "hu" ? "lekérdezés..." : "loading...";
+            const [solJson, tlxJson] = await Promise.all([
+                solanaRpcCall({ jsonrpc: "2.0", id: 1, method: "getBalance", params: [walletPubkey] }),
+                solanaRpcCall({
+                    jsonrpc: "2.0", id: 2, method: "getTokenAccountsByOwner",
+                    params: [walletPubkey, { mint: TLX_CA }, { encoding: "jsonParsed" }]
+                })
+            ]);
             if (solJson?.result && typeof solJson.result.value === "number") {
                 document.getElementById("barSolBalance").innerText = `${(solJson.result.value / 1e9).toFixed(4)} SOL`;
             }
-
-            const tlxJson = await solanaRpcCall({
-                jsonrpc: "2.0", id: 2, method: "getTokenAccountsByOwner",
-                params: [walletPubkey, { mint: TLX_CA }, { encoding: "jsonParsed" }]
-            });
-            const accounts = tlxJson?.result?.value || [];
-            if (accounts.length > 0) {
-                const uiAmount = accounts[0].account.data.parsed.info.tokenAmount.uiAmount || 0;
-                document.getElementById("barTlxBalance").innerText = `${Number(uiAmount).toLocaleString()} TLX`;
+            if (tlxJson?.result) {
+                const accounts = tlxJson.result.value || [];
+                const total = accounts.reduce((sum, a) => sum + (a.account?.data?.parsed?.info?.tokenAmount?.uiAmount || 0), 0);
+                document.getElementById("barTlxBalance").innerText = `${Number(total).toLocaleString()} TLX`;
+            } else {
+                document.getElementById("barTlxBalance").innerText = currentPortalLang === "hu" ? "nem elérhető" : "unavailable";
             }
         }
 
@@ -1461,8 +1470,8 @@
                 statusPill.innerText = currentPortalLang === "hu" ? "🟢 SZABAD" : "🟢 AVAILABLE";
                 if (chainInfo) {
                     chainInfo.innerText = currentPortalLang === "hu"
-                        ? "Szabad kártya — mintelés a @TetraLuxBot-on ($10 in SOL)"
-                        : "Available card — mint via @TetraLuxBot ($10 in SOL)";
+                        ? "Szabad kártya — Azonnal mintelhető ($10 in SOL)"
+                        : "Available card — Ready to mint ($10 in SOL)";
                 }
             }
         }
@@ -1912,9 +1921,7 @@
             calculateDeFiSwap();
             calculateLiquidityShare();
             fetchLiveDexData();
-            const startNftSync = () => { syncOnChainNftSupply(); };
-            if ("requestIdleCallback" in window) requestIdleCallback(startNftSync, { timeout: 2500 });
-            else setTimeout(startNftSync, 1);
+            syncOnChainNftSupply();
             setInterval(() => { if (!document.hidden) fetchLiveDexData(); }, 30000);
         });
     </script>
