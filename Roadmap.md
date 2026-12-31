@@ -21,7 +21,7 @@
 | :--- | :--- | :--- | :--- |
 | **Phase 1–2** | Nov – Dec 2026 | **COMPLETED** | Token launch, Raydium pools, 365d `2M TLX nominal / 1.96M TLX net` StakePoint lock, Portal, NFTs, 109p TetraComics, Bot & trackers |
 | **Phase 3** | Dec 2026 – `2027-04-20` | **ACTIVE (FREEZE)** | Stability freeze (`stability_freeze_until: 2027-04-20`), `#001–#100` NFT minting, `$30K mcap` pool milestone |
-| **Phase 4** | Starting `2027-04-20` | **PLANNED** | Post-freeze window, 90-day NFT yield claim window, `v2027.2` automation queue & FIAT on-ramp |
+| **Phase 4** | Starting `2027-04-20` | **PLANNED** | Post-freeze window, 90-day NFT holding-reward claim window, `v2027.2` automation queue & FIAT on-ramp |
 | **Phase 5** | Q2 – Q4 2027 (`2027-12-20`) | **PLANNED** | TetraLux Holder DAO, TetraComics Season 2 & `2M TLX nominal / 1.96M TLX net` StakePoint lock maturity (`2027-12-20`) |
 
 ---
@@ -54,11 +54,11 @@
 
 ---
 
-### 🚀 Phase 4 (Starting April 20, 2027) — Post-Freeze Window, NFT Yields, `v2027.2` Upgrades & FIAT On-Ramp `[PLANNED]`
+### 🚀 Phase 4 (Starting April 20, 2027) — Post-Freeze Window, NFT Holding Rewards, `v2027.2` Upgrades & FIAT On-Ramp `[PLANNED]`
 
-#### A) Cycle Unlock & 90-Day NFT Yield Claim Window
+#### A) Cycle Unlock & 90-Day NFT Holding-Reward Claim Window
 - **Stability Freeze Completion (`2027-04-20`):** Opens the next public feature development and ecosystem expansion cycle.
-- **90-Day TetraDiamond NFT Yield Claims:** Eligible holders who hold their NFT continuously in the original minting wallet for `90 days` (`7,776,000 s`) without listing or transferring may claim their `+10%` (`$1.00 USD` equivalent in `$TLX`) reward (`claim_90d_tlx_reward`) per each certificate's individual unlock schedule.
+- **90-Day TetraDiamond NFT Holding-Reward Claims:** Eligible holders who hold their NFT continuously in the original minting wallet for `90 days` (`7,776,000 s`) without listing or transferring may claim their `+10%` (`$1.00 USD` equivalent in `$TLX`) reward (`claim_90d_tlx_reward`) per each certificate's individual unlock schedule.
 
 #### B) Queued `v2027.2` Automation & UX Upgrades *(Queued for post-freeze rollout / internal reliability maintenance)*
 1. **Dedicated Solana RPC & Webhook-Driven Instant Minting:**
@@ -95,7 +95,7 @@
 | :--- | :--- | :--- | :--- |
 | **1–2. Fázis** | 2026. nov. – dec. | **TELJESÍTVE** | Token-indulás, Raydium poolok, 365 napos `2M TLX nominal / 1.96M TLX net` lock, Portál, NFT-k, 109 oldalas TetraComics, Bot és trackerek |
 | **3. Fázis** | 2026. dec. – `2027.04.20.` | **AKTÍV (FREEZE)** | Stabilitási rögzítés (`stability_freeze_until: 2027-04-20`), `#001–#100` NFT mintelés, `$30K mcap` pool mérföldkő |
-| **4. Fázis** | `2027.04.20.`-tól | **TERVEZETT** | Freeze utáni fejlesztési ciklus, 90 napos NFT hozam-időablak, `v2027.2` automatizáció és FIAT on-ramp |
+| **4. Fázis** | `2027.04.20.`-tól | **TERVEZETT** | Freeze utáni fejlesztési ciklus, 90 napos NFT tartásijutalom-időablak, `v2027.2` automatizáció és FIAT on-ramp |
 | **5. Fázis** | 2027. Q2 – Q4 (`2027.12.20.`) | **TERVEZETT** | TetraLux Holder DAO, TetraComics 2. Évad és a 365 napos `2M TLX nominal / 1.96M TLX net` StakePoint lock lejárata |
 
 ---

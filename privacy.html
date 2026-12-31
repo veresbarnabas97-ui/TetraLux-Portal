@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hu" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adatvédelmi tájékoztató | TetraLux (TLX)</title>
+    <meta name="description" content="A TetraLux Portal, a TetraComics és a @TetraLuxBot adatkezelési tájékoztatója.">
+    <link rel="canonical" href="https://veresbarnabas97-ui.github.io/TetraLux-Portal/privacy.html">
+    <meta name="robots" content="index,follow">
+    <link rel="icon" type="image/png" sizes="32x32" href="Logo/favicon-32.png">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="fonts/fonts.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background:#030712; color:#e2e8f0; }
+        :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+        main { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+        h1 { font-size: 1.875rem; font-weight: 800; color: #fff; }
+        h2 { font-size: 1.2rem; font-weight: 800; color: #fff; margin-top: 1.75rem; }
+        p, li { line-height: 1.65; color: #cbd5e1; }
+        a { color: #22d3ee; text-decoration: underline; }
+        .note { border: 1px solid #334155; border-radius: 0.75rem; padding: 0.9rem 1rem; margin: 1rem 0; }
+        button { min-height: 44px; }
+    </style>
+</head>
+<body>
+    <main>
+        <p><a href="./">TetraLux Portal</a></p>
+        <button id="langSwitchBtn" type="button" onclick="togglePrivacyLanguage()">English</button>
+        <div id="hu">
+            <h1>Adatvédelmi tájékoztató</h1>
+            <p>Hatály: 2026. december 31. Ez a tájékoztató a TetraLux Portal, a TetraComics olvasó és a @TetraLuxBot adatkezelését írja le. Ahol egy tényt a nyilvános kódból nem lehetett ellenőrizni, azt külön jelöljük.</p>
+
+            <h2>Adatkezelő</h2>
+            <p>Veres Barnabás. Kapcsolat: <a href="mailto:tetra.lux0@gmail.com">tetra.lux0@gmail.com</a>. Ez a cím a projekt nyilvános dokumentumaiban már szerepel kapcsolattartóként.</p>
+
+            <h2>Portal</h2>
+            <p>A Portal statikus oldal a GitHub Pagesen. A böngésző a nyelvválasztást a <code>tlx_portal_lang</code> localStorage kulcsban tárolja. Ez nem süti, és nem követés. A Portal saját kódja nem állít be sütit, és nem küld analitikai adatot.</p>
+            <p>Az oldal betöltésekor a böngésző kapcsolatba lép a GitHub Pageszel, a DexScreenerrel és nyilvános Solana RPC végpontokkal. Tárca csatlakoztatásakor a nyilvános tárcacím a böngészőben jelenik meg, és az RPC felé lekérdezés indul. A Jupiter terminál csak a Jupiter fül megnyitásakor töltődik be. A YouTube lejátszó csak kattintásra töltődik, <code>youtube-nocookie.com</code> címről.</p>
+            <p>Cél: a Portal megjelenítése, az árfolyam és a láncadatok lekérése, a választott nyelv megjegyzése. Jogalap: a szolgáltatás nyújtásához szükséges adatkezelés, GDPR 6. cikk (1) b), illetve a működtetéshez fűződő jogos érdek, 6. cikk (1) f), a tárhelyszolgáltató technikai naplóinál. A GitHub Pages naplóinak megőrzési idejét a repóból nem lehetett ellenőrizni.</p>
+
+            <h2>TetraComics</h2>
+            <p>Kezelt adatok a worker kódja szerint: nyilvános tárcacím, tranzakcióazonosító, NFT-jogosultság, Ed25519 aláírás a belépéshez, és a <code>tc_session</code> HttpOnly munkamenet-süti. A süti 30 napig érvényes. Cél: a feloldott fejezetek elérése és az ismételt beváltás kiszűrése. Jogalap: szerződés teljesítése, GDPR 6. cikk (1) b), az anti-replay és a kéréskorlátozás esetén jogos érdek, 6. cikk (1) f).</p>
+            <p>A worker saját kérésnaplója a kérésazonosítót, a metódust és az útvonalat írja, IP-címet nem. A kéréskorlátozás az IP-címből képzett hash kulcsot használja. A Cloudflare saját platformnaplóinak 7 napos, IP nélküli megőrzését a repóból nem lehetett ellenőrizni.</p>
+
+            <h2>Telegram bot @TetraLuxBot</h2>
+            <p>A bot állapota a kód szerint tárolhatja a Telegram felhasználóazonosítót, a nyelvet, az opcionális tárcacímet, az NFT- és képregényállapotot, a referral adatot, valamint a claim és buy-alert rekordokat. A claim és buy rekordok megőrzése 90 nap. A napi állapotmentésekből legfeljebb 14 marad meg. A <code>/forget_me confirm</code> törli a botprofilt, és anonimizálja a helyi claim felhasználó- és tárcamezőket. A TetraComics anti-replay rekordjai Telegram-kötés nélkül megmaradhatnak.</p>
+            <p>Cél: a bot parancsainak teljesítése. Jogalap: a felhasználó által kért szolgáltatás, GDPR 6. cikk (1) b). A Railway naplómegőrzését a repóból nem lehetett ellenőrizni.</p>
+
+            <h2>Adatfeldolgozók és címzettek</h2>
+            <ul>
+                <li>GitHub Pages: a Portal tárhelye.</li>
+                <li>Cloudflare: a TetraComics worker, a munkamenet és a korlátozott napló.</li>
+                <li>Railway: a Telegram bot futtatása.</li>
+                <li>Telegram: a botüzenetek kézbesítése.</li>
+                <li>Google / YouTube: a lejátszó csak kattintás után, youtube-nocookie címről töltődik.</li>
+            </ul>
+            <p>Ezek a szolgáltatók saját szabályzatuk szerint technikai adatokat, például IP-címet is kezelhetnek. Ennek részleteit a projekt kódja nem írja le teljesen.</p>
+
+            <h2>Továbbítás harmadik országba</h2>
+            <p>A felsorolt szolgáltatók az EU-n kívül is kezelhetnek adatot. A továbbítás jogalapja a szolgáltató adatvédelmi kerete lehet, például megfelelőségi határozat, EU–USA adatvédelmi keretrendszer, vagy általános szerződési feltételek. Azt, hogy az üzemeltető külön SCC-t kötött-e, a repókból nem lehetett ellenőrizni.</p>
+
+            <h2>Érintetti jogok</h2>
+            <p>Kérhető a hozzáférés, a helyesbítés, a törlés, a korlátozás, a tiltakozás és az adathordozhatóság, a GDPR feltételei szerint. A Solana láncon rögzített tranzakció nem törölhető. Kérelem: <a href="mailto:tetra.lux0@gmail.com">tetra.lux0@gmail.com</a>, a botban pedig <code>/forget_me confirm</code>.</p>
+
+            <h2>Panasz</h2>
+            <p>Panasz tehető a Nemzeti Adatvédelmi és Információszabadság Hatóságnál: 1055 Budapest, Falk Miksa utca 9-11., <a href="https://naih.hu/">naih.hu</a>. A címet a Hatóság 2026. októberi elérhetőségi közzététele alapján ellenőriztük.</p>
+        </div>
+
+        <div id="en" hidden>
+            <h1>Privacy notice</h1>
+            <p>Effective date: 31 December 2026. This notice describes processing for the TetraLux Portal, the TetraComics reader, and @TetraLuxBot. Where a fact could not be verified from the public code, it is marked.</p>
+
+            <h2>Controller</h2>
+            <p>Veres Barnabás. Contact: <a href="mailto:tetra.lux0@gmail.com">tetra.lux0@gmail.com</a>. This address is already published as the project contact in the public documentation.</p>
+
+            <h2>Portal</h2>
+            <p>The Portal is a static site on GitHub Pages. The language choice is stored in the <code>tlx_portal_lang</code> localStorage key. This is not a cookie and not tracking. The Portal code sets no cookie and sends no analytics.</p>
+            <p>On load, the browser contacts GitHub Pages, DexScreener, and public Solana RPC endpoints. Connecting a wallet shows the public wallet address in the browser and queries RPC. The Jupiter terminal loads only when the Jupiter tab is opened. The YouTube player loads only after a click, from <code>youtube-nocookie.com</code>.</p>
+            <p>Purpose: show the Portal, fetch price and chain data, and remember the language. Legal basis: processing needed to provide the service, GDPR Article 6(1)(b), and legitimate interest, Article 6(1)(f), for the host’s technical logs. GitHub Pages log retention could not be verified from the repository.</p>
+
+            <h2>TetraComics</h2>
+            <p>According to the worker code, processed data includes the public wallet address, transaction id, NFT entitlement, an Ed25519 signature for login, and the <code>tc_session</code> HttpOnly session cookie. The cookie lasts 30 days. Purpose: access to unlocked chapters and detection of repeat redemption. Legal basis: contract, GDPR Article 6(1)(b); legitimate interest, Article 6(1)(f), for anti-replay and rate limiting.</p>
+            <p>The worker request log records a request id, method, and path, and does not record an IP address. Rate limiting uses a hash derived from the IP address. A 7-day Cloudflare platform-log retention without IP addresses could not be verified from the repository.</p>
+
+            <h2>Telegram bot @TetraLuxBot</h2>
+            <p>According to the code, bot state may store the Telegram user id, language, optional wallet address, NFT and comic status, referral data, and claim and buy-alert records. Claim and buy records are kept for 90 days. At most 14 daily state backups are retained. <code>/forget_me confirm</code> deletes the bot profile and anonymizes local claim user and wallet fields. TetraComics anti-replay records may remain without the Telegram link.</p>
+            <p>Purpose: carry out bot commands. Legal basis: the service requested by the user, GDPR Article 6(1)(b). Railway log retention could not be verified from the repository.</p>
+
+            <h2>Processors and recipients</h2>
+            <ul>
+                <li>GitHub Pages: Portal hosting.</li>
+                <li>Cloudflare: the TetraComics worker, session, and limited logs.</li>
+                <li>Railway: Telegram bot hosting.</li>
+                <li>Telegram: delivery of bot messages.</li>
+                <li>Google / YouTube: the player loads only after a click, from youtube-nocookie.</li>
+            </ul>
+            <p>These providers may process technical data, such as an IP address, under their own policies. The project code does not fully describe those details.</p>
+
+            <h2>Transfers outside the EEA</h2>
+            <p>The providers above may process data outside the EU. A transfer may rely on the provider’s framework, such as an adequacy decision, the EU–US Data Privacy Framework, or standard contractual clauses. Whether the operator signed separate SCCs could not be verified from the repositories.</p>
+
+            <h2>Your rights</h2>
+            <p>You may request access, rectification, erasure, restriction, objection, and portability, under the GDPR conditions. A transaction recorded on Solana cannot be erased. Contact: <a href="mailto:tetra.lux0@gmail.com">tetra.lux0@gmail.com</a>, or <code>/forget_me confirm</code> in the bot.</p>
+
+            <h2>Complaint</h2>
+            <p>You may lodge a complaint with the Hungarian National Authority for Data Protection and Freedom of Information: 1055 Budapest, Falk Miksa utca 9-11., <a href="https://naih.hu/">naih.hu</a>. The address was checked against the authority’s October 2026 contact publication.</p>
+        </div>
+    </main>
+    <script>
+        function applyPrivacyLanguage(lang) {
+            localStorage.setItem("tlx_portal_lang", lang);
+            document.documentElement.lang = lang;
+            document.getElementById("hu").hidden = lang !== "hu";
+            document.getElementById("en").hidden = lang !== "en";
+            document.getElementById("langSwitchBtn").textContent = lang === "hu" ? "English" : "Magyar";
+            document.title = lang === "hu" ? "Adatvédelmi tájékoztató | TetraLux (TLX)" : "Privacy notice | TetraLux (TLX)";
+        }
+        function togglePrivacyLanguage() {
+            applyPrivacyLanguage(document.documentElement.lang === "hu" ? "en" : "hu");
+        }
+        applyPrivacyLanguage(localStorage.getItem("tlx_portal_lang") || "hu");
+    </script>
+</body>
+</html>

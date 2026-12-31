@@ -1,7 +1,7 @@
 # 📄 TetraLux (`$TLX`) — Official Technical Whitepaper (2027 Edition)
 
 > **Document version / Verzió:** `v2027.2` · **Updated / Frissítve:** `2026-12-31` · **Instagram:** [@tetralux1](https://www.instagram.com/tetralux1) · **Address registry / Címregiszter:** [ADDRESS-REGISTRY.md](./ADDRESS-REGISTRY.md)
-### Zero-Inflation Solana DeFi Liquidity Architecture, 90-Day NFT Yield Vault & Token-Gated Web3 Ecosystem
+### Zero-Inflation Solana DeFi Liquidity Architecture, 90-Day NFT Holding Reward & Token-Gated Web3 Ecosystem
 ### Zéró Inflációs Solana DeFi Likviditási Architektúra, 90 Napos NFT Hozam Vault és Web3 Ökoszisztéma
 
 > **🌐 Language / Nyelv:** [🇬🇧 English Version](#english) • [🇭🇺 Magyar Verzió](#magyar)
@@ -57,11 +57,11 @@
 | **Mint Authority** | **Revoked / Disabled (`null`)** | New token minting disabled on-chain |
 | **Active Locked Reserve** | **`2,000,000 TLX nominal / 1,960,000 TLX net locked` (`2.0%` nominal / `1.96%` net of supply)** | StakePoint Locks `#1002` & `#1004` (`Dec 20, 2027`) |
 | **DEX Routing** | Raydium Pools & Jupiter Swap (Ultra Mode) | Direct `WSOL/TLX` & `TLX/USDC` pairs |
-| **Primary Utility** | TetraComics unlock (`$1 each` in `$TLX` + NFT VIP), 90d NFT yield rewards, LP provisioning | Verified on-chain via `@TetraLuxBot` & Web3 Portal |
+| **Primary Utility** | TetraComics unlock (`$1 each` in `$TLX` + NFT VIP), 90-day NFT holding rewards, LP provisioning | Verified on-chain via `@TetraLuxBot` & Web3 Portal |
 
 #### Supply Design Principles
 - **Zero-Inflation Policy:** Because the SPL token's `Mint Authority` is permanently disabled (`null`), dilution from arbitrary new token creation is structurally prevented.
-- **Direct Utility Velocity:** Consumer and DeFi utility—unlocking the full **10-chapter, 109-page `TetraComics`** edition (`$6.00 USD` total across Chapters 5–10 in `$TLX`) and distributing 90-day `TetraDiamond` yield rewards (`$1.00 USD` in `$TLX` per eligible NFT)—generates organic on-chain activity across Raydium and Jupiter routes.
+- **Direct Utility Velocity:** Consumer and DeFi utility—unlocking the full **10-chapter, 109-page `TetraComics`** edition (`$6.00 USD` total across Chapters 5–10 in `$TLX`) and distributing 90-day `TetraDiamond` holding rewards (`$1.00 USD` in `$TLX` per eligible NFT)—generates organic on-chain activity across Raydium and Jupiter routes.
 - **Pre-Funded Liquidity Commitment:** Planned pool top-ups under the `$0.0003` (`$30K mcap`) milestone are pre-funded, with no team token selling required.
 
 ---
@@ -103,9 +103,9 @@ Liquidity expansion during the 2027 cycle is tied to a transparent market-cap tr
 
 ---
 
-### 4. TetraDiamond NFT Protocol & 90-Day Yield Vault
+### 4. TetraDiamond NFT Protocol & 90-Day Holding Reward
 
-The **TetraDiamond NFT Collection (`#001 – #100`, Ticker: `TDMD`)** pairs strictly capped digital collectibles with deterministic on-chain yield mechanics:
+The **TetraDiamond NFT Collection (`#001 – #100`, Ticker: `TDMD`)** pairs strictly capped digital collectibles with contract-defined on-chain holding rewards:
 
 - **Asset Layer (Metaplex Core `mpl-core`):**  
   Collection Mint `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` hosts 100 uniquely numbered digital cards (`001.json` – `100.json`, `5.0%` / `500 bps` creator royalty) with metadata and artwork served via redundant GitHub Pages endpoints.
@@ -189,7 +189,7 @@ The core TetraLux stack operates across four coordinated repositories:
 
 - **Through April 20, 2027 (`Stability Freeze`):** Core smart contracts, tokenomics, and official documentation remain in a stable production state. Focus remains on community transparency, ongoing `#001–#100` NFT minting, and monitoring the **`$0.0003` (`$30K mcap`) → `1M + 1M TLX` pre-funded pool top-up** milestone.
 - **April 20, 2027 (`2027-04-20`) Milestone:**
-  - **90-Day NFT Yield Claims Window:** Eligible `TetraDiamond` holders unlock their `+10%` (`$1.00 USD` in `$TLX`) on-chain rewards per certificate schedule (`mint_timestamp + 7,776,000 s`).
+  - **90-Day NFT Holding-Reward Claims Window:** Eligible `TetraDiamond` holders unlock their `+10%` (`$1.00 USD` in `$TLX`) on-chain rewards per certificate schedule (`mint_timestamp + 7,776,000 s`).
   - **FIAT On-Ramp Integration (Planned):** Planned rollout of card, Apple Pay, and Google Pay purchasing (`EUR`, `USD`, `HUF`) on `TetraLux-Portal` via compatible Web3 fiat gateways (e.g., MoonPay / Ramp / Transak or Helio / Sphere), routing purchases through Raydium liquidity pools.
 - **December 20, 2027 (`2027-12-20`):** Scheduled unlock date of the active 365-day **`2,000,000 $TLX nominal / 1,960,000 $TLX net locked`** StakePoint reserve locks (`#1002` & `#1004`).
 - **Q2–Q4 2027 Expansion:** Planned rollout of **TetraLux Holder DAO Governance** (weighted by `$TLX` balance & `TetraDiamond` NFTs) and **TetraComics Season 2**.
@@ -228,7 +228,7 @@ A **TetraLux (`$TLX`) 2027** egy korai fázisú, fix kínálatú Web3 ökosziszt
 | **Mint Authority** | **Visszavonva / Kikapcsolva (`null`)** | Új token nem verhető on-chain |
 | **Aktív Zárolt Tartalék** | **`2 000 000 TLX nominális / 1 960 000 TLX nettó zárolva` (`2.0%` nominálisan / `1.96%` nettó a kínálatból)** | StakePoint `#1002` & `#1004` (`2027. dec. 20.`) |
 | **DEX Elérhetőség** | Raydium Poolok és Jupiter Swap (Ultra Mode) | Közvetlen `WSOL/TLX` és `TLX/USDC` párok |
-| **Valós Hasznosság** | TetraComics feloldás (`$1 each` TLX-ben + NFT VIP), 90 napos NFT hozam, LP | On-chain ellenőrizve (`@TetraLuxBot` & Portál) |
+| **Valós Hasznosság** | TetraComics feloldás (`$1 each` TLX-ben + NFT VIP), 90 napos NFT tartási jutalom, LP | On-chain ellenőrizve (`@TetraLuxBot` & Portál) |
 
 #### Kínálat-tervezési Alapelvek
 - **Zéró Inflációs Politika:** Mivel az SPL token `Mint Authority` jogosultsága véglegesen kikapcsolt (`null`) állapotban van, az önkényes új tokenkibocsátásból származó hígulás strukturálisan kizárt.
