@@ -6,7 +6,7 @@ jobs:
   cleanup:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Remove unused Logo images
         run: rm -f Logo/Chanel.png Logo/Group.png Logo/TelegramBot.png Logo/Twitter.png Logo/TetraLuxToken.jpg
       - name: Commit and push if changed
