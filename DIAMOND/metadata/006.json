@@ -1,7 +1,7 @@
 {
   "name": "TetraDiamond #006",
   "symbol": "TDMD",
-  "description": "TetraDiamond #006 — Hivatalos limitált (100 db) Solana Web3 NFT a 2027 TetraLux ($TLX) ökoszisztémában. Fix belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázás- és átruházásmentes tartás után szerződés szerinti +10% ($1.00 USD értékű TLX) tartási jutalom igényelhető a DiamondCertificate PDA feltételei szerint, a vault fedezete esetén. A jutalom nem kockázatmentes és nem biztos nyereség.",
+  "description": "TetraDiamond #006 — Hivatalos limitált (100 db) Solana Web3 NFT a 2027 TetraLux ($TLX) ökoszisztémában. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. A jutalom nem befektetés és nem pénzügyi hozam.",
   "seller_fee_basis_points": 500,
   "image": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/006.png",
   "external_url": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/#nft",
@@ -35,8 +35,8 @@
       "value": "90 Days (7,776,000s)"
     },
     {
-      "trait_type": "Holding Reward",
-      "value": "+10% ($1.00 in TLX)"
+      "trait_type": "Community Reward",
+      "value": "Discretionary, not guaranteed"
     },
     {
       "trait_type": "Reward Token CA",
