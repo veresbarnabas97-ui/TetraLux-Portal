@@ -1,0 +1,16 @@
+title = "TetraLux Portal gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public on-chain addresses and identifiers in public docs"
+paths = [
+  '''docs/BRAND-KIT\.md''',
+  '''docs/TetraLux_Whitepaper_v2027\.2\.md''',
+  '''ecosystem\.json''',
+  '''index\.html''',
+]
+regexes = [
+  '''[1-9A-HJ-NP-Za-km-z]{32,44}''',
+]
