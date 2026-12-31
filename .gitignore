@@ -4,3 +4,12 @@ node_modules/
 test-ledger/
 **/*.rs.bk
 .DS_Store
+.env
+.env.*
+!.env.example
+*.log
+logs/
+backups/
+*.bak
+exports/
+.wrangler/
