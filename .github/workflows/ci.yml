@@ -38,6 +38,14 @@ jobs:
           PY
       - name: Consistency check
         run: node scripts/check-consistency.mjs
+      - name: Compiled CSS present
+        run: |
+          test -s css/portal.css
+          grep -q 'css/portal.css' index.html
+          if grep -q '@tailwindcss/browser' index.html; then
+            echo "Tailwind browser runtime should not ship on the portal"
+            exit 1
+          fi
       - name: Secret scan
         run: |
           if grep -RInE --exclude-dir=.git --exclude=.gitleaks.toml -e 'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY' -e '(api[_-]?key|secret|password|private[_-]?key)[[:space:]]*[:=][[:space:]]*.[A-Za-z0-9_./+=-]{16,}' . ; then
