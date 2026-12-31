@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veresbarnabas97-ui.github.io/TetraLux-Portal/sitemap.xml
