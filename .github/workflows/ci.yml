@@ -1,5 +1,6 @@
 name: CI
 on:
+  workflow_dispatch:
   push:
     branches: [main]
   pull_request:
@@ -21,7 +22,7 @@ jobs:
           assert html.lstrip().lower().startswith('<!doctype html'), 'missing doctype'
           for tag in ('html','head','body'):
               assert f'</{tag}>' in html, f'missing </{tag}>'
-          scripts=[s for s in re.findall(r'<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>',html,re.S|re.I) if s.strip()]
+          scripts=[s for s in re.findall(r'<script(?![^>]*\bsrc=)(?![^>]*type=\"application/ld\+json\")[^>]*>(.*?)</script>',html,re.S|re.I) if s.strip()]
           open('/tmp/inline.js','w',encoding='utf-8').write('\n;\n'.join(scripts))
           print(f'inline scripts: {len(scripts)}')
           PY
