@@ -26,15 +26,15 @@
 | **Part 2** | `Pages 12–23` | **Free** | Free | Digital chapter access |
 | **Part 3** | `Pages 24–39` | **Free** | Free | Digital chapter access |
 | **Part 4** | `Pages 40–49` | **Free** | Free | Digital chapter access |
-| **Part 5** | `Pages 50–59` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 6** | `Pages 60–69` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 7** | `Pages 70–79` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 8** | `Pages 80–89` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 9** | `Pages 90–99` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 10** | `Pages 100–109` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Full Series / Total** | **`109 Pages`** | **`$6.00 USD` in `$TLX`** *(Ch. 5–10, unlocked individually)* | **FREE VIP (`$0.00`) for current Chapters 1–10** | HD PDF (`TetraLux_Kepregeny.pdf`) |
+| **Part 5** | `Pages 50–59` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 6** | `Pages 60–69` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 7** | `Pages 70–79` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 8** | `Pages 80–89` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 9** | `Pages 90–99` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 10** | `Pages 100–109` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Full Series / Total** | **`109 Pages`** | **`$6.00 USD` in `$TLX`** *(Ch. 5–10, unlocked individually)* | **No NFT access yet (`$0.00`) for current Chapters 1–10** | HD PDF (`TetraLux_Kepregeny.pdf`) |
 
-- **`TetraDiamond` NFT 90-Day Holding Mechanics:** Holding rewards defined in the `tetradiamond_nft_vault` Anchor contract (`+10%` / `$1.00 USD` equivalent in `$TLX` after `90 consecutive days` / `7,776,000 s` continuously in the original minting wallet without secondary listing or transfer) are governed strictly by smart-contract conditions, available vault balances, and oracle parameters. They are **not** characterized as risk-free deposits or assured investment returns.
+- **`TetraDiamond` NFT 90-Day Holding Mechanics:** Holding rewards defined in the `tetradiamond_nft_vault` Anchor contract (`nem garantált közösségi jutalom` / `$1.00 USD` equivalent in `$TLX` after `90 consecutive days` / `7,776,000 s` continuously in the original minting wallet without secondary listing or transfer) are governed strictly by smart-contract conditions, available vault balances, and oracle parameters. They are **not** characterized as risk-free deposits or assured investment returns.
 
 ---
 
@@ -68,15 +68,15 @@ TetraLux operates on a strict **data minimization** principle:
 | **2. Rész (`Part 2`)** | `12–23. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
 | **3. Rész (`Part 3`)** | `24–39. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
 | **4. Rész (`Part 4`)** | `40–49. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
-| **5. Rész (`Part 5`)** | `50–59. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **6. Rész (`Part 6`)** | `60–69. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **7. Rész (`Part 7`)** | `70–79. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **8. Rész (`Part 8`)** | `80–89. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **9. Rész (`Part 9`)** | `90–99. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **10. Rész (`Part 10`)** | `100–109. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **Teljes Sorozat / Összesen** | **`109 oldal`** | **`$6.00 USD` értékű `$TLX`** *(5–10. rész, részenként feloldható)* | **INGYENES VIP (`$0.00`) a jelenlegi 1–10. fejezetre** | HD PDF (`TetraLux_Kepregeny.pdf`) |
+| **5. Rész (`Part 5`)** | `50–59. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **6. Rész (`Part 6`)** | `60–69. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **7. Rész (`Part 7`)** | `70–79. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **8. Rész (`Part 8`)** | `80–89. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **9. Rész (`Part 9`)** | `90–99. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **10. Rész (`Part 10`)** | `100–109. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **Teljes Sorozat / Összesen** | **`109 oldal`** | **`$6.00 USD` értékű `$TLX`** *(5–10. rész, részenként feloldható)* | **Nincs NFT-hozzáférés (`$0.00`) a jelenlegi 1–10. fejezetre** | HD PDF (`TetraLux_Kepregeny.pdf`) |
 
-- **`TetraDiamond` NFT 90 Napos Tartási Szabályok:** A `tetradiamond_nft_vault` Anchor szerződésben meghatározott tartási jutalom (`+10%` / `$1.00 USD` értékű `$TLX`, `90 egymást követő nap` / `7 776 000 mp` folyamatos, listázás- és átruházásmentes tartás után az eredeti mintelő tárcában) kizárólag az okosszerződés feltételeitől, a vault egyenlegétől és az oracle paraméterektől függ. Ez **nem** minősül kockázatmentes betétnek vagy biztos befektetési hozamnak.
+- **`TetraDiamond` NFT 90 Napos Tartási Szabályok:** A `tetradiamond_nft_vault` Anchor szerződésben meghatározott tartási jutalom (`nem garantált közösségi jutalom` / `$1.00 USD` értékű `$TLX`, `90 egymást követő nap` / `7 776 000 mp` folyamatos, listázás- és átruházásmentes tartás után az eredeti mintelő tárcában) kizárólag az okosszerződés feltételeitől, a vault egyenlegétől és az oracle paraméterektől függ. Ez **nem** minősül kockázatmentes betétnek vagy biztos befektetési hozamnak.
 
 ---
 

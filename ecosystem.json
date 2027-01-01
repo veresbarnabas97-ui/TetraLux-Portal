@@ -121,7 +121,7 @@
     "vault_program_id": "8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB",
     "collection_mint": "4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw",
     "solscan_collection": "https://solscan.io/account/4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw",
-    "reward_terms": "Contract-defined +10% ($1 in TLX) holding reward after 90 days, subject to conditions and vault funding; not risk-free or assured profit.",
+    "reward_terms": "Any NFT community reward is discretionary, decided by the project, not guaranteed, not an investment or financial return.",
     "vault_program_status": "devnet_only_not_deployed_on_mainnet",
     "collection_config_status": "not_initialized_on_mainnet",
     "reward_vault_status": "exists_with_0_tlx_verify_config_before_funding"
@@ -164,8 +164,8 @@
       "diamond_nft_vip_current_chapters": 0
     },
     "reader_url": "https://tetracomics.veres-barnabas97.workers.dev/",
-    "note_hu": "A TetraComics teljes sorozata 10 fejezet és 109 oldal. Az 1–4. fejezet (1–49. oldal) ingyenes, az 5–10. fejezet egyenként $1 értékű TLX-szel oldható fel. TetraDiamond NFT tulajdonosoknak a jelenlegi 1–10. fejezet VIP hozzáféréssel ingyenes.",
-    "note_en": "The complete TetraComics series has 10 chapters and 109 pages. Chapters 1–4 (Pages 1–49) are free, and Chapters 5–10 can be unlocked individually for $1 in TLX. TetraDiamond NFT holders receive free VIP access to the current Chapters 1–10."
+    "note_hu": "A TetraComics teljes sorozata 10 fejezet és 109 oldal. Az 1–4. fejezet (1–49. oldal) ingyenes, az 5–10. fejezet egyenként $1 értékű TLX-szel oldható fel. A TetraDiamond NFT még nincs Solana mainneten, ezért NFT-alapú hozzáférés jelenleg nincs.",
+    "note_en": "The complete TetraComics series has 10 chapters and 109 pages. Chapters 1–4 (Pages 1–49) are free, and Chapters 5–10 can be unlocked individually for $1 in TLX. The TetraDiamond NFT is not on Solana mainnet yet, so NFT-based access is not available."
   },
   "trackers": {
     "dex_screener": "https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz",
