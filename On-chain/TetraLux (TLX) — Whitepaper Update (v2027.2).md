@@ -21,7 +21,8 @@
 | **Blockchain / Standard** | Solana · Native SPL Token Program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`) |
 | **Mint Address** | `5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3` |
 | **Decimals** | `9` |
-| **Current Supply** | `99,999,980.056903617 TLX` (nominal `~100,000,000 TLX`) |
+| **Current Supply** | `99,999,978.824748471 TLX` (`99,999,978.82 TLX` as of 1 Jan 2027; initial `100,000,000 TLX`; 9 decimals) |
+| **Burned** | `21.175251529 TLX` (`21.18 TLX` as of 1 Jan 2027). The project runs no automatic or scheduled burns; holders can burn their own TLX. |
 | **Program Upgradeable** | `No` (Standard non-upgradeable SPL Token Program; no Token-2022 transfer fee) |
 | **Mint Authority** | `Revoked` (`null` / `NO`) |
 | **Freeze Authority** | `Revoked` (`NO`) |
@@ -55,7 +56,9 @@ Based on the full Solscan holder export (`33` unique wallets / `34` token accoun
 | **StakePoint Locks (until Dec 20, 2027)** | `DcsH9a...`, `GPD9Xs...` | 2 / 2 | `1,960,000.00` | `1.96%` |
 | **Active Raydium CPMM Pools** | `GpMZbS...` (WSOL-TLX + TLX-USDC) | 1 / 2 | `1,213,769.44` | `1.21%` |
 | **User Category (≤ 550k TLX)** | 9 labeled + 13 other wallets | 22 / 22 | `1,541,371.62` | `1.54%` |
-| **Total** | **Full Coverage** | **33 / 34** | **`99,999,980.06`** | **`100.00%`** |
+| **Total (Dec 25, 2026 holder export)** | **Full Coverage** | **33 / 34** | **`99,999,980.06`** | **`100.00%`** |
+
+On-chain supply as of 1 Jan 2027 is `99,999,978.82 TLX` (`99,999,978.824748471`); `21.18 TLX` (`21.175251529`) have been burned in total. The allocation rows above remain the Dec 25, 2026 holder export. The project runs no automatic or scheduled burns; holders can burn their own TLX.
 
 ---
 
