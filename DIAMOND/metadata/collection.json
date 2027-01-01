@@ -3,12 +3,12 @@
   "symbol": "TDMD",
   "description": "Tervezett 100 darabos sorszámozott TetraDiamond NFT kollekció (2027 TetraLux $TLX). Még nincs Solana mainneten; 2027. április 20. előtt nincs mint. A tervezett belépési ár $10 USD értékű SOL. A 90 napos listázásmentes tartáshoz kapcsolódó közösségi jutalom a projekt döntésétől függ, nem garantált, nem befektetés és nem pénzügyi hozam. Kockázat: az NFT és a $TLX token piaci értéke változhat, a jutalom elmaradhat, és a digitális eszközök teljes veszteséget is okozhatnak.",
   "seller_fee_basis_points": 500,
-  "image": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png",
-  "external_url": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/#nft",
+  "image": "https://tetralux.xyz/DIAMOND/images/001.png",
+  "external_url": "https://tetralux.xyz/#nft",
   "properties": {
     "files": [
       {
-        "uri": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png",
+        "uri": "https://tetralux.xyz/DIAMOND/images/001.png",
         "type": "image/png"
       }
     ],

@@ -1,7 +1,7 @@
 # TetraLux ($TLX) — Portal
 
 Official Solana Web3 portal for TetraLux, built and maintained by Barnabás.
-Statikus oldal GitHub Pagesen: https://veresbarnabas97-ui.github.io/TetraLux-Portal/
+Statikus oldal GitHub Pagesen: https://tetralux.xyz/
 
 - Token (TLX mint): `5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3`
 - TetraComics: 10 fejezet / 109 oldal, 1–4 ingyenes, 5–10 egyenként $1 TLX-ben

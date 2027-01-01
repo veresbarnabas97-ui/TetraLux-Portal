@@ -95,7 +95,7 @@ On-chain supply as of 1 Jan 2027 is `99,999,978.82 TLX` (`99,999,978.824748471`)
 ## 6. Official Links & Verification Directory
 
 ### Official Ecosystem & Community
-- **Portal:** https://veresbarnabas97-ui.github.io/TetraLux-Portal/
+- **Portal:** https://tetralux.xyz/
 - **X (Twitter):** https://x.com/TetraL4212
 - **Telegram Group:** https://t.me/TetraLuxGroup
 - **TetraLuxBot:** https://t.me/TetraLuxBot

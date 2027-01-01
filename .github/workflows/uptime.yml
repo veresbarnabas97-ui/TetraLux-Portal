@@ -20,7 +20,7 @@ jobs:
             fi
             echo "OK $name"
           }
-          check "Portal" "https://veresbarnabas97-ui.github.io/TetraLux-Portal/" "TetraLux"
+          check "Portal" "https://tetralux.xyz/" "TetraLux"
           check "Reader" "https://tetracomics.veres-barnabas97.workers.dev/" ""
           check "Health" "https://tetracomics.veres-barnabas97.workers.dev/api/health" '"ok":true'
           check "DexScreener" "https://api.dexscreener.com/latest/dex/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3" "pairs"
