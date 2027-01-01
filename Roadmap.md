@@ -6,7 +6,7 @@
 | **Cold Treasury & Liquidity Wallet** | `4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z` |
 | **Anchor Vault Program ID** | `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` |
 | **Metaplex Core Collection Mint** | `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` |
-| **Official Web3 Portal / TetraComics** | [Portal](https://veresbarnabas97-ui.github.io/TetraLux-Portal/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
+| **Official Web3 Portal / TetraComics** | [Portal](https://tetralux.xyz/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
 | **Community & Support** | [Instagram (`@tetralux1`)](https://www.instagram.com/tetralux1) • [X (`@TetraL4212`)](https://x.com/TetraL4212) • [TG Group](https://t.me/TetraLuxGroup) • [TG Channel (`@TetraLux00`)](https://t.me/TetraLux00) • [Bot (`@TetraLuxBot`)](https://t.me/TetraLuxBot) |
 
 ---

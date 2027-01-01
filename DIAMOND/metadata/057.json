@@ -3,8 +3,8 @@
   "symbol": "TDMD",
   "description": "TetraDiamond #057 — Hivatalos limitált (100 db) Solana Web3 NFT a 2027 TetraLux ($TLX) ökoszisztémában. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. A jutalom nem befektetés és nem pénzügyi hozam.",
   "seller_fee_basis_points": 500,
-  "image": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/057.png",
-  "external_url": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/#nft",
+  "image": "https://tetralux.xyz/DIAMOND/images/057.png",
+  "external_url": "https://tetralux.xyz/#nft",
   "attributes": [
     {
       "trait_type": "Serial Number",
@@ -50,7 +50,7 @@
   "properties": {
     "files": [
       {
-        "uri": "https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/057.png",
+        "uri": "https://tetralux.xyz/DIAMOND/images/057.png",
         "type": "image/png"
       },
       {

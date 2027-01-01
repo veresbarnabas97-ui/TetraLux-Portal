@@ -22,7 +22,7 @@
 | **Anchor Vault Program ID** | `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` |
 | **Metaplex Core Collection Mint** | `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` |
 | **Community Bounty Pool** | `50,000 TLX` *(earmarked from existing operational/developer reserves)* |
-| **Official Portal / Reader** | [TetraLux Portal](https://veresbarnabas97-ui.github.io/TetraLux-Portal/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
+| **Official Portal / Reader** | [TetraLux Portal](https://tetralux.xyz/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
 | **Official Socials & Bot** | [Instagram (`@tetralux1`)](https://www.instagram.com/tetralux1) • [X (`@TetraL4212`)](https://x.com/TetraL4212) • [TG Group](https://t.me/TetraLuxGroup) • [TG Channel (`@TetraLux00`)](https://t.me/TetraLux00) • [Bot (`@TetraLuxBot`)](https://t.me/TetraLuxBot) |
 
 ---
@@ -55,7 +55,7 @@ Consistent spelling prevents confusion with imitation tokens or unofficial accou
 When producing threads, articles, videos, or tracker updates (including submissions for the **`50,000 TLX` Community Bounty**), link strictly to these verified endpoints:
 
 #### Core Ecosystem & Community
-- **Web3 Portal:** https://veresbarnabas97-ui.github.io/TetraLux-Portal/
+- **Web3 Portal:** https://tetralux.xyz/
 - **TetraComics Reader:** https://tetracomics.veres-barnabas97.workers.dev/
 - **24/7 Telegram Assistant Bot:** https://t.me/TetraLuxBot (`@TetraLuxBot`)
 - **Official Telegram Channel:** https://t.me/TetraLux00 (`@TetraLux00`)
@@ -79,8 +79,8 @@ Content creators and bounty participants may use official public media from thes
 
 | Asset | Repository Path / Public Endpoint | Usage Notes |
 | :--- | :--- | :--- |
-| **TetraDiamond NFT Cards (`#001 – #100`)** | `https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png` *(through `100.png`)* | High-resolution card artwork for threads, reviews, and thumbnails |
-| **Official Banner Logo (`500×150`)** | `https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/BlockSpot.webp` | Dark-blue `500×150` landscape logo inside `Logo/` (tracker/listing banner format) |
+| **TetraDiamond NFT Cards (`#001 – #100`)** | `https://tetralux.xyz/DIAMOND/images/001.png` *(through `100.png`)* | High-resolution card artwork for threads, reviews, and thumbnails |
+| **Official Banner Logo (`500×150`)** | `https://tetralux.xyz/Logo/BlockSpot.webp` | Dark-blue `500×150` landscape logo inside `Logo/` (tracker/listing banner format) |
 | **TetraComics Free Preview (`Pages 1–49`)** | https://tetracomics.veres-barnabas97.workers.dev/ | Only free preview pages (`1–11`) should be shared publicly; do not redistribute gated Chapters 5–10 or the HD PDF |
 
 ---
@@ -140,7 +140,7 @@ Az egységes írásmód segít kiszűrni a hamis tokeneket és a nem hivatalos f
 Szálak, cikkek, videók és tracker-bejegyzések készítésekor (beleértve az **`50 000 TLX` közösségi bounty** pályamunkákat is) kizárólag ezekre az ellenőrzött végpontokra hivatkozz:
 
 #### Alap Ökoszisztéma és Közösség
-- **Web3 Portál:** https://veresbarnabas97-ui.github.io/TetraLux-Portal/
+- **Web3 Portál:** https://tetralux.xyz/
 - **TetraComics Olvasó:** https://tetracomics.veres-barnabas97.workers.dev/
 - **0–24 Telegram Asszisztens Bot:** https://t.me/TetraLuxBot (`@TetraLuxBot`)
 - **Hivatalos Telegram Csatorna:** https://t.me/TetraLux00 (`@TetraLux00`)
@@ -164,8 +164,8 @@ A tartalomgyártók és bounty résztvevők szabadon felhasználhatják a nyilv�
 
 | Elem | Repository Útvonal / Publikus Link | Használati Megjegyzés |
 | :--- | :--- | :--- |
-| **TetraDiamond NFT Kártyák (`#001 – #100`)** | `https://veresbarnabas97-ui.github.io/TetraLux-Portal/DIAMOND/images/001.png` *(`100.png`-ig)* | Nagy felbontású kártyaképek posztokhoz, bemutatókhoz és borítóképekhez |
-| **Hivatalos Banner Logó (`500×150`)** | `https://veresbarnabas97-ui.github.io/TetraLux-Portal/Logo/BlockSpot.webp` | Sötétkék `500×150` fekvő logó a `Logo/` mappában (tracker / listázási formátum) |
+| **TetraDiamond NFT Kártyák (`#001 – #100`)** | `https://tetralux.xyz/DIAMOND/images/001.png` *(`100.png`-ig)* | Nagy felbontású kártyaképek posztokhoz, bemutatókhoz és borítóképekhez |
+| **Hivatalos Banner Logó (`500×150`)** | `https://tetralux.xyz/Logo/BlockSpot.webp` | Sötétkék `500×150` fekvő logó a `Logo/` mappában (tracker / listázási formátum) |
 | **TetraComics Ingyenes Előnézet (`1–49. oldal`)** | https://tetracomics.veres-barnabas97.workers.dev/ | Kizárólag a nyilvános előnézeti oldalak (`1–49`) oszthatók meg szabadon; a fizetős 5–10. rész és a HD PDF nem terjeszthető |
 
 ---

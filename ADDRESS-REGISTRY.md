@@ -29,7 +29,7 @@ This registry contains public addresses, identifiers and roles only. Private key
 
 ## Official links / Hivatalos linkek
 
-- Portal: https://veresbarnabas97-ui.github.io/TetraLux-Portal/
+- Portal: https://tetralux.xyz/
 - TetraComics: https://tetracomics.veres-barnabas97.workers.dev/
 - Instagram: https://www.instagram.com/tetralux1
 - X: https://x.com/TetraL4212

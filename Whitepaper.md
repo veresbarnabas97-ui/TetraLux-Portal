@@ -23,7 +23,7 @@
 | **Cold Treasury & Liquidity Wallet** | `4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z` |
 | **Anchor Vault Program ID** | `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` |
 | **Metaplex Core Collection Mint** | `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` |
-| **Official Web3 Portal** | https://veresbarnabas97-ui.github.io/TetraLux-Portal/ |
+| **Official Web3 Portal** | https://tetralux.xyz/ |
 | **Official TetraComics Reader** | https://tetracomics.veres-barnabas97.workers.dev/ |
 | **24/7 Web3 Telegram Assistant** | https://t.me/TetraLuxBot (`@TetraLuxBot`) |
 | **Community Group / Csoport** | https://t.me/TetraLuxGroup (`@TetraLuxGroup`) |

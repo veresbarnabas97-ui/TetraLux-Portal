@@ -5,7 +5,7 @@
 | **Anchor Vault Program ID** | `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` |
 | **Metaplex Core Collection Mint** | `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` |
 | **Active 365-Day StakePoint Locks** | [`#1002` (`1.5M TLX nominal / 1.47M TLX net`)](https://stakepoint.app/locks/cmxw5m7930003jy08e9q058m9) • [`#1004` (`500K TLX nominal / 490K TLX net`)](https://stakepoint.app/locks/cmxw66v8s0004ii086kotbukq) *(Total: `2M TLX nominal / 1.96M TLX net locked`; Unlock: `2027-12-20`)* |
-| **Official Interfaces / Felületek** | [TetraLux Portal](https://veresbarnabas97-ui.github.io/TetraLux-Portal/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
+| **Official Interfaces / Felületek** | [TetraLux Portal](https://tetralux.xyz/) • [TetraComics Reader](https://tetracomics.veres-barnabas97.workers.dev/) |
 | **Official Socials & Bot** | [Instagram (`@tetralux1`)](https://www.instagram.com/tetralux1) • [X (`@TetraL4212`)](https://x.com/TetraL4212) • [TG Group](https://t.me/TetraLuxGroup) • [TG Channel (`@TetraLux00`)](https://t.me/TetraLux00) • [Bot (`@TetraLuxBot`)](https://t.me/TetraLuxBot) |
 
 ---

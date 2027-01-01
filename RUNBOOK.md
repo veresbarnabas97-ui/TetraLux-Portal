@@ -6,7 +6,7 @@
 
 | Rendszer | Hol fut | Ellenőrzés |
 |---|---|---|
-| TetraLux Portal | GitHub Pages | https://veresbarnabas97-ui.github.io/TetraLux-Portal/ |
+| TetraLux Portal | GitHub Pages | https://tetralux.xyz/ |
 | TetraComics reader + worker | Cloudflare Workers | https://tetracomics.veres-barnabas97.workers.dev/api/health → `{"ok":true}` |
 | TetraLuxBot | Railway | Telegram válasz, Railway deploy státusz és log |
 | Solana RPC | PublicNode / mainnet-beta | wallet balance, tx lekérdezés |
