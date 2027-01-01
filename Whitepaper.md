@@ -54,6 +54,8 @@
 | **Token Name & Ticker** | TetraLux (`$TLX`) | Solana SPL Token Standard |
 | **Contract Address (CA)** | `5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3` | [Solscan Explorer](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [RugCheck](https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) |
 | **Maximum Total Supply** | `100,000,000 TLX` (Fixed) | Hard-capped on Solana Mainnet |
+| **Current Supply** | `99,999,978.82 TLX` (`99,999,978.824748471`, as of 1 Jan 2027) | 9 decimals; mint and freeze authority revoked |
+| **Burned** | `21.18 TLX` (`21.175251529`, as of 1 Jan 2027) | The project runs no automatic or scheduled burns; holders can burn their own TLX. |
 | **Mint Authority** | **Revoked / Disabled (`null`)** | New token minting disabled on-chain |
 | **Active Locked Reserve** | **`2,000,000 TLX nominal / 1,960,000 TLX net locked` (`2.0%` nominal / `1.96%` net of supply)** | StakePoint Locks `#1002` & `#1004` (`Dec 20, 2027`) |
 | **DEX Routing** | Raydium Pools & Jupiter Swap (Ultra Mode) | Direct `WSOL/TLX` & `TLX/USDC` pairs |
@@ -225,6 +227,8 @@ A **TetraLux (`$TLX`) 2027** egy korai fázisú, fix kínálatú Web3 ökosziszt
 | **Token Név és Ticker** | TetraLux (`$TLX`) | Solana SPL Token Standard |
 | **Szerződéscím (CA)** | `5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3` | [Solscan Explorer](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [RugCheck](https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) |
 | **Maximális Kínálat** | `100 000 000 TLX` (Fix) | Solana Mainneten rögzítve |
+| **Aktuális Kínálat** | `99 999 978,82 TLX` (`99 999 978,824748471`, 2027. jan. 1-i állapot) | 9 tizedesjegy; a mint és a freeze authority vissza van vonva |
+| **Elégetve** | `21,18 TLX` (`21,175251529`, 2027. jan. 1-i állapot) | A projekt nem végez automatikus vagy ütemezett égetést; a tulajdonosok a saját TLX-üket elégethetik. |
 | **Mint Authority** | **Visszavonva / Kikapcsolva (`null`)** | Új token nem verhető on-chain |
 | **Aktív Zárolt Tartalék** | **`2 000 000 TLX nominális / 1 960 000 TLX nettó zárolva` (`2.0%` nominálisan / `1.96%` nettó a kínálatból)** | StakePoint `#1002` & `#1004` (`2027. dec. 20.`) |
 | **DEX Elérhetőség** | Raydium Poolok és Jupiter Swap (Ultra Mode) | Közvetlen `WSOL/TLX` és `TLX/USDC` párok |

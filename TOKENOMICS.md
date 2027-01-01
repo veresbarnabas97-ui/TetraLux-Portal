@@ -3,14 +3,14 @@
 > **Document version / Verzió:** `v2027.2` · **Updated / Frissítve:** `2026-12-31` · **Instagram:** [@tetralux1](https://www.instagram.com/tetralux1) · **Address registry / Címregiszter:** [ADDRESS-REGISTRY.md](./ADDRESS-REGISTRY.md)
 | **Mint Authority** | **Revoked / Disabled (`null`)** — Fixed supply, no further minting |
 | **Maximum Supply / Maximális Kínálat** | `100,000,000.00 TLX` |
-| **Current Supply / Aktuális Kínálat (`2026-12-20`)** | `99,999,980.06 TLX` (`19.94 TLX` burned) |
+| **Current Supply / Aktuális Kínálat (`2027-01-01`)** | `99,999,978.82 TLX` (`21.18 TLX` burned, as of 1 Jan 2027) |
 | **Reference Price / FDV (`2026-12-20` snapshot)** | `$0.0002204` / `$22,040.00` *(indicative tracker snapshot)* |
-| **DEX Liquidity / TVL (`2026-12-20` snapshot)** | `$503.44` (Raydium `WSOL/TLX` + `TLX/USDC`) \vert{} \vert{} **Active Locked Reserve (`365d` StakePoint)** \vert{} **`2,000,000 TLX nominal / 1,960,000 TLX net locked`** (`2.00\%` total supply · Unlock: **`2027-12-20`**) \vert{} \vert{} **Published Treasury / Operations Wallet** \vert{} `4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z` \vert{} \vert{} **Anchor Vault Program ID** \vert{} `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` \vert{} \vert{} **Metaplex Core Collection Mint** \vert{} `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` \vert{} \vert{} **Explorer & Audit Links** \vert{} [Solscan](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [RugCheck](https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [DEX Screener](https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz) \vert{}  ---  <a id="english"></a>  ## 🇬🇧 PART I — TOKENOMICS (ENGLISH)  ### 1. Supply Snapshot & Key On-Chain Metrics (`2026-12-20`)  TetraLux (`$TLX`) is an early-stage, fixed-supply SPL token launched in November 2026 without venture capital allocation or presale funding. Because the token's `Mint Authority` is revoked (`null`), no additional tokens can be minted under the SPL Token program.
+| **DEX Liquidity / TVL (`2026-12-20` snapshot)** | `$503.44` (Raydium `WSOL/TLX` + `TLX/USDC`) \vert{} \vert{} **Active Locked Reserve (`365d` StakePoint)** \vert{} **`2,000,000 TLX nominal / 1,960,000 TLX net locked`** (`2.00\%` total supply · Unlock: **`2027-12-20`**) \vert{} \vert{} **Published Treasury / Operations Wallet** \vert{} `4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z` \vert{} \vert{} **Anchor Vault Program ID** \vert{} `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` \vert{} \vert{} **Metaplex Core Collection Mint** \vert{} `4d7R6FU4E7rrjU8Yfj24ffTNAEBgEVBBCNCdB3BihEKw` \vert{} \vert{} **Explorer & Audit Links** \vert{} [Solscan](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [RugCheck](https://rugcheck.xyz/tokens/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) • [DEX Screener](https://dexscreener.com/solana/frcf71haoizin9dsumzen3uezkmjqb3fcwytkp52hcxz) \vert{}  ---  <a id="english"></a>  ## 🇬🇧 PART I — TOKENOMICS (ENGLISH)  ### 1. Supply Snapshot & Key On-Chain Metrics (supply as of 1 Jan 2027)  TetraLux (`$TLX`) is an early-stage, fixed-supply SPL token launched in November 2026 without venture capital allocation or presale funding. Because the token's `Mint Authority` is revoked (`null`), no additional tokens can be minted under the SPL Token program.
 
-| Metric | Snapshot Value (`2026-12-20`) | Notes |
+| Metric | Snapshot Value | Notes |
 | :--- | :--- | :--- |
 | **Maximum Supply** | `100,000,000.00 TLX` | Hard-capped SPL configuration |
-| **Current Total Supply** | `99,999,980.06 TLX` | `19.94 TLX` permanently burned |
+| **Current Total Supply** | `99,999,978.82 TLX` | `21.18 TLX` permanently burned as of 1 Jan 2027. The project runs no automatic or scheduled burns; holders can burn their own TLX. |
 | **Reference Price / FDV** | `$0.0002204` / `$22,040.00` | Variable live market data; snapshot as of `2026-12-20` |
 | **DEX Liquidity (TVL)** | `$503.44` | Combined Raydium `WSOL/TLX` & `TLX/USDC` pools |
 | **Active Layer (Outside `88M` Reserve)** | `11,998,588.39 TLX` (`12.00%`) | `~$2,644.49` at snapshot price |
@@ -23,7 +23,7 @@
 
 ### 2. Full On-Chain Supply Distribution (`2026-12-20` Snapshot)
 
-Every circulating and reserved `$TLX` token fits into three mutually exclusive tiers totaling the current supply of **`99,999,980.06 TLX`** *(note: summed table components equal `99,999,980.07 TLX` due to `0.01 TLX` rounding across fractional wallet decimals)*.  \vert{} Tier / Sub-Allocation \vert{} Token Amount (`$TLX`) | Share of Max Supply | Description |
+Every circulating and reserved `$TLX` token fits into three mutually exclusive tiers from the `2026-12-20` holder snapshot. Current on-chain supply as of 1 Jan 2027 is **`99,999,978.82 TLX`** after **`21.18 TLX`** burned *(the earlier table components summed to `99,999,980.07 TLX` because of `0.01 TLX` rounding)*.  \vert{} Tier / Sub-Allocation \vert{} Token Amount (`$TLX`) | Share of Max Supply | Description |
 | :--- | :--- | :--- | :--- |
 | **1. Untouched Reserves (Subtotal)** | **`88,001,391.67 TLX`** | **`88.00%`** | **Long-term reserve holdings** |
 | ↳ Ledger Cold Storage | `50,001,245.00 TLX` | `50.00%` | Hardware cold-storage strategic reserve |
@@ -38,8 +38,8 @@ Every circulating and reserved `$TLX` token fits into three mutually exclusive t
 | ↳ Raydium DEX Pools (2 pools) | `1,139,775.38 TLX` | `1.14%` | `WSOL/TLX` & `TLX/USDC` pool token balances |
 | ↳ External Investor (`#8`) | `1,000,000.00 TLX` | `1.00%` | Single external investor holding |
 | ↳ Other Public Wallets (13 wallets) | `120,982.92 TLX` | `0.12%` | Smaller retail & ecosystem accounts |
-| **Burned Supply** | **`19.94 TLX`** | **`<0.01%`** | Removed from `100,000,000.00 TLX` max supply |
-| **Current Total Supply (`2026-12-20`)** | **`99,999,980.06 TLX`** | **`100.00%`** | Verified on [Solscan](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) *(excl. `0.01 TLX` rounding)* |
+| **Burned Supply** | **`21.18 TLX`** | **`<0.01%`** | Removed from `100,000,000.00 TLX` max supply as of 1 Jan 2027 |
+| **Current Total Supply (as of 1 Jan 2027)** | **`99,999,978.82 TLX`** | **`100.00%`** | Verified on [Solscan](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) *(exact `99,999,978.824748471`)* |
 
 ---
 
@@ -106,14 +106,14 @@ A sub-allocation of **`50,000 TLX` (`0.05%` of max supply)** is earmarked from t
 
 ## 🇭🇺 II. RÉSZ — TOKENOMIKA (MAGYAR)
 
-### 1. Kínálati Pillanatkép és Kulcsmutatók (`2026.12.20.`)
+### 1. Kínálati Pillanatkép és Kulcsmutatók (kínálat: 2027. jan. 1-i állapot)
 
 A **TetraLux (`$TLX`)** egy 2026. novemberében indult, korai fázisú, fix kínálatú Solana SPL token, kockázati tőke (VC) és előértékesítés (presale) nélkül. Mivel a `Mint Authority` vissza lett vonva (`null`), az SPL Token program szintjén nem hozható létre új token.
 
-| Mutató | Pillanatkép Érték (`2026.12.20.`) | Megjegyzés |
+| Mutató | Pillanatkép Érték | Megjegyzés |
 | :--- | :--- | :--- |
 | **Maximális Kínálat** | `100 000 000,00 TLX` | Fix SPL konfiguráció |
-| **Aktuális Teljes Kínálat** | `99 999 980,06 TLX` | `19,94 TLX` elégetve |
+| **Aktuális Teljes Kínálat** | `99 999 978,82 TLX` | `21,18 TLX` elégetve, 2027. jan. 1-i állapot. A projekt nem végez automatikus vagy ütemezett égetést; a tulajdonosok a saját TLX-üket elégethetik. |
 | **Árfolyam / FDV** | `$0.0002204` / `$22 040,00` | Élőben változó piaci adat; `2026.12.20.` pillanatkép |
 | **DEX Likviditás (TVL)** | `$503,44` | Raydium `WSOL/TLX` + `TLX/USDC` poolok összesen |
 | **Aktív Réteg (`88M` tartalékon kívül)** | `11 998 588,39 TLX` (`12,00%`) | `~$2 644,49` a pillanatkép árfolyamán |
@@ -126,7 +126,7 @@ A **TetraLux (`$TLX`)** egy 2026. novemberében indult, korai fázisú, fix kín
 
 ### 2. Teljes On-Chain Kínálati Elosztás (`2026.12.20.` pillanatkép)
 
-A teljes aktuális kínálat (**`99 999 980,06 TLX`**) három, egymással nem átfedő rétegre oszlik *(megjegyzés: a táblázat részösszegei `99 999 980,07 TLX` értéket adnak ki a tizedesjegyek `0,01 TLX` kerekítési eltérése miatt)*.
+A `2026.12.20.` holder-pillanatkép három, egymással nem átfedő rétegre oszlik. Az aktuális on-chain kínálat 2027. jan. 1-i állapot szerint **`99 999 978,82 TLX`**, összesen **`21,18 TLX`** elégetése után *(a korábbi táblázat részösszegei `99 999 980,07 TLX` értéket adtak ki a `0,01 TLX` kerekítés miatt)*.
 
 | Réteg / Alallokáció | Token Mennyiség (`$TLX`) | Arány (Max. Kínálat) | Leírás |
 | :--- | :--- | :--- | :--- |
@@ -143,8 +143,8 @@ A teljes aktuális kínálat (**`99 999 980,06 TLX`**) három, egymással nem á
 | ↳ Raydium DEX Poolok (2 db) | `1 139 775,38 TLX` | `1,14%` | `WSOL/TLX` és `TLX/USDC` pool egyenlegek |
 | ↳ Külső Befektető (`#8`) | `1 000 000,00 TLX` | `1,00%` | Egyedi külső befektetői pozíció |
 | ↳ Egyéb Publikus Tárcák (13 db) | `120 982,92 TLX` | `0,12%` | Kisebb lakossági és ökoszisztéma-fiókok |
-| **Elégetett Mennyiség** | **`19,94 TLX`** | **`<0,01%`** | Levonva a `100 000 000,00 TLX` max. kínálatból |
-| **Aktuális Teljes Kínálat (`2026.12.20.`)** | **`99 999 980,06 TLX`** | **`100,00%`** | Ellenőrizhető a [Solscanen](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) *(`0,01 TLX` kerekítés)* |
+| **Elégetett Mennyiség** | **`21,18 TLX`** | **`<0,01%`** | Levonva a `100 000 000,00 TLX` max. kínálatból, 2027. jan. 1-i állapot |
+| **Aktuális Teljes Kínálat (2027. jan. 1-i állapot)** | **`99 999 978,82 TLX`** | **`100,00%`** | Ellenőrizhető a [Solscanen](https://solscan.io/token/5vxfqnLVETP6xqZAjebckEbRCkwyzHFoDUoBjXhxEqA3) *(pontos érték: `99 999 978,824748471`)* |
 
 ---
 
