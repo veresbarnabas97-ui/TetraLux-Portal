@@ -37,7 +37,7 @@ Please do not publish exploit code, unpatched vulnerabilities, or sensitive user
 #### ✅ In-Scope Assets
 - **Anchor Smart Contract (`tetradiamond_nft_vault`):** Program ID `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` (`anchor-lang 0.30.1` — `initialize_collection`, `set_collection_active`, `update_oracle_rates`, `mint_diamond_nft`, `claim_90d_tlx_reward`).
 - **TetraLux Web3 Portal (`TetraLux-Portal`):** `https://veresbarnabas97-ui.github.io/TetraLux-Portal/` (frontend UI, wallet-connect flows, `ecosystem.json` sync, and calculator logic).
-- **TetraComics Token-Gated Reader (`TetraComics`):** `https://tetracomics.veres-barnabas97.workers.dev/` (`worker.js` SPL verification, KV anti-replay logic, Ed25519 wallet authentication, `tc_session` HttpOnly cookie handling, and `TetraDiamond NFT` VIP gating across Chapters 1–10 / 109 pages).
+- **TetraComics Token-Gated Reader (`TetraComics`):** `https://tetracomics.veres-barnabas97.workers.dev/` (`worker.js` SPL verification, KV anti-replay logic, Ed25519 wallet authentication, `tc_session` HttpOnly cookie handling, and `TetraDiamond NFT` NFT gating across Chapters 1–10 / 109 pages).
 - **Telegram Verification & Auto-Mint Worker (`TetraLux-Telegram`):** `@TetraLuxBot` (`bot.py` & `auto_mint.mjs` transaction verification and delivery workflows).
 
 #### ❌ Out-of-Scope & Prohibited Actions
@@ -85,7 +85,7 @@ Kérjük, hogy a kivizsgálás ideje alatt ne tegyél közzé nyilvánosan explo
 #### ✅ Vizsgálható Komponensek (In-Scope)
 - **Anchor Okosszerződés (`tetradiamond_nft_vault`):** Program ID `8t4FXwfejW9wypeyUEtTYwq6dqCnk5oEVNcss9cWrtAB` (`anchor-lang 0.30.1` — `initialize_collection`, `set_collection_active`, `update_oracle_rates`, `mint_diamond_nft`, `claim_90d_tlx_reward`).
 - **TetraLux Web3 Portál (`TetraLux-Portal`):** `https://veresbarnabas97-ui.github.io/TetraLux-Portal/` (frontend felület, tárcacsatlakozási folyamatok, `ecosystem.json` szinkron és kalkulátorok).
-- **TetraComics Token-Gated Olvasó (`TetraComics`):** `https://tetracomics.veres-barnabas97.workers.dev/` (`worker.js` SPL ellenőrzés, KV anti-replay védelem, Ed25519 tárca-hitelesítés, `tc_session` HttpOnly munkamenet-süti és `TetraDiamond NFT` VIP kapu az 1–10. fejezeteknél / 109 oldal).
+- **TetraComics Token-Gated Olvasó (`TetraComics`):** `https://tetracomics.veres-barnabas97.workers.dev/` (`worker.js` SPL ellenőrzés, KV anti-replay védelem, Ed25519 tárca-hitelesítés, `tc_session` HttpOnly munkamenet-süti és `TetraDiamond NFT` NFT kapu az 1–10. fejezeteknél / 109 oldal).
 - **Telegram Ellenőrző és Auto-Mint Worker (`TetraLux-Telegram`):** `@TetraLuxBot` (`bot.py` és `auto_mint.mjs` tranzakció-ellenőrzési és kézbesítési folyamatok).
 
 #### ❌ Tiltott Tevékenységek és Kizárt Rendszerek (Out-of-Scope)

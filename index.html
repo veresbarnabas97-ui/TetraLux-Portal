@@ -732,8 +732,8 @@
                                 <svg aria-hidden="true" class="icon" focusable="false"><use href="#i-gem"></use></svg>
                                 <span data-i18n="nft_badge">Limitált Web3 Kollekció • 100 db Sorszámozott NFT (#001 – #100)</span>
                             </div>
-                            <span id="nftLiveSupplyPill" class="px-3 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 font-mono-code text-xs font-extrabold">
-                                On-Chain: 2 / 100 Minted
+                            <span id="nftLiveSupplyPill" data-i18n="nft_supply" class="px-3 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-xs font-extrabold">
+                                Tervezett: 100 számozott kártya (#001–#100). Még nincs Solana mainneten; 2027. április 20. előtt nincs mint.
                             </span>
                         </div>
 
@@ -742,7 +742,7 @@
                         </h2>
 
                         <p data-i18n="nft_desc" class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                            A <strong>TetraDiamond NFT (#001 – #100)</strong> kollekció 100 egyedi, sorszámozott kártyából áll. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. A jutalom nem befektetés és nem pénzügyi hozam. A tartás a TetraComics jelenlegi 1–10. fejezetéhez VIP hozzáférést is adhat.
+                            A <strong>TetraDiamond NFT (#001 – #100)</strong> kollekció 100 egyedi, sorszámozott kártyából áll. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. Az NFT közösségi jutalma a projekt döntésétől függ, nem garantált, nem befektetés és nem pénzügyi hozam.
                         </p>
 
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -776,7 +776,7 @@
 
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                                 <button onclick="mintSelectedDiamondNft()" class="py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 font-extrabold text-xs sm:text-sm text-center shadow-lg transition-all cursor-pointer">
-                                    <svg aria-hidden="true" class="icon mr-1.5" focusable="false"><use href="#i-gem"></use></svg> Mint @TetraLuxBot ($10)
+                                    <svg aria-hidden="true" class="icon mr-1.5" focusable="false"><use href="#i-gem"></use></svg> <span data-i18n="nft_mint_closed">Mint 2027. április 20. előtt nincs</span>
                                 </button>
                                 <button id="directClaimBtn" onclick="claim90dNftReward()" class="py-3.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-emerald-500/40 text-emerald-300 font-bold text-xs sm:text-sm text-center transition-all cursor-pointer">
                                     <svg aria-hidden="true" class="icon mr-1.5" focusable="false"><use href="#i-unlock-keyhole"></use></svg> <span data-i18n="nft_claim">90 Napos Jutalom Claim</span>
@@ -807,7 +807,7 @@
                             Hivatalos 10 Részes <span class="text-amber-400">TetraLux Képregény</span> (109 Oldal)
                         </h2>
                         <p id="comicDynamicNote" data-i18n="com_desc" class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                            A 10 részes, <strong>109 oldalas</strong> <strong>TetraComics — A TetraLux ($TLX) Krónikák</strong> sorozat ÉLES! Olvasd el az <strong>1–4. részt (49 oldal) ingyen</strong>, az <strong>5–10. részt</strong> (50–109. oldal) pedig egyenként <strong>$1 USD</strong> értékű $TLX tokennel oldhatod fel ($6 összesen). <strong>TetraDiamond NFT</strong> tulajdonosoknak a jelenlegi 1–10. fejezet <strong>ingyenes VIP</strong> hozzáféréssel érhető el.
+                            A 10 részes, <strong>109 oldalas</strong> <strong>TetraComics — A TetraLux ($TLX) Krónikák</strong> sorozat ÉLES! Olvasd el az <strong>1–4. részt (49 oldal) ingyen</strong>, az <strong>5–10. részt</strong> (50–109. oldal) pedig egyenként <strong>$1 USD</strong> értékű $TLX tokennel oldhatod fel ($6 összesen). A TetraDiamond NFT még nincs Solana mainneten, ezért NFT-alapú hozzáférés jelenleg nincs.
                         </p>
 
                         <div class="space-y-1.5">
@@ -843,7 +843,7 @@
                     <div class="lg:col-span-5 bg-slate-950/90 border border-slate-800 rounded-2xl p-6 space-y-4">
                         <div class="flex items-center justify-between border-b border-slate-800 pb-3">
                             <span class="text-sm font-extrabold text-white" data-i18n="com_pkg">Képregény (109 oldal)</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 font-mono-code text-xs font-extrabold">NFT VIP: FREE</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 font-mono-code text-xs font-extrabold" data-i18n="com_nft_access">NFT: nincs mainneten</span>
                         </div>
                         <div class="space-y-2 text-xs">
                             <div class="flex justify-between py-1.5 border-b border-slate-900">
@@ -855,7 +855,7 @@
                                 <span class="text-emerald-400 font-bold" data-i18n="com_wip">ÉLES (1–4. rész ingyenes)</span>
                             </div>
                             <div class="flex justify-between py-1.5">
-                                <span class="text-slate-400">Védelem & VIP:</span>
+                                <span class="text-slate-400" data-i18n="com_gate">Védelem:</span>
                                 <span class="font-mono-code text-purple-400">Cloudflare Edge + NFT Gate</span>
                             </div>
                         </div>
@@ -1167,7 +1167,7 @@
         let connectedProvider = null;
         let jupiterInitialized = false;
         let currentNftSerial = "001";
-        let mintedSerialsSet = new Set([1, 24]);
+        let mintedSerialsSet = new Set();
         let certAccountsMap = {};
         let currentPortalLang = localStorage.getItem("tlx_portal_lang") || "hu";
         let syncedEcosystem = null;
@@ -1206,12 +1206,13 @@
                 nft_sel: "Sorszám kiválasztása:", nft_next_free: "🎲 Szabad #",
                 nft_badge: "Limitált Web3 Kollekció • 100 db Sorszámozott NFT (#001 – #100)",
                 nft_title: 'TetraDiamond NFT — <span class="text-emerald-400">90 napos tartás és közösségi jutalom</span>',
-                nft_desc: 'A <strong>TetraDiamond NFT (#001 – #100)</strong> kollekció 100 egyedi, sorszámozott kártyából áll. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. A jutalom nem befektetés és nem pénzügyi hozam. A tartás a TetraComics jelenlegi 1–10. fejezetéhez VIP hozzáférést is adhat.',
+                nft_desc: 'A <strong>TetraDiamond NFT (#001 – #100)</strong> kollekció 100 egyedi, sorszámozott kártyából áll. Belépési ár: $10 USD értékű SOL. 90 nap (7,776,000 mp) listázásmentes tartás után a projekt döntésétől függő, nem garantált közösségi jutalom válhat elérhetővé. Az NFT közösségi jutalma a projekt döntésétől függ, nem garantált, nem befektetés és nem pénzügyi hozam.',
+                nft_supply: "Tervezett: 100 számozott kártya (#001–#100). Még nincs Solana mainneten; 2027. április 20. előtt nincs mint.", nft_mint_closed: "Mint 2027. április 20. előtt nincs", com_nft_access: "NFT: nincs mainneten", com_gate: "Védelem:",
                 nft_p1: "Belépési Ár ($10 USD)", nft_p2: "On-Chain Időzítő", nft_p3: "Közösségi jutalom", nft_reward_state: "Nem garantált", nft_reward_note: "A projekt döntésétől függ",
                 nft_chosen: "Kiválasztott Kártya:", nft_sync: "Vault program mainnet aktiválása folyamatban • @TetraLuxBot nyilvántartás", nft_claim: "90 Napos Jutalom Claim",
                 com_badge: "ÉLES (100%) • 10 Rész / 109 Oldal",
                 com_title: 'Hivatalos 10 Részes <span class="text-amber-400">TetraLux Képregény</span> (109 Oldal)',
-                com_desc: 'A 10 részes, <strong>109 oldalas</strong> <strong>TetraComics — A TetraLux ($TLX) Krónikák</strong> sorozat ÉLES! Olvasd el az <strong>1–4. részt (49 oldal) ingyen</strong>, az <strong>5–10. részt</strong> (50–109. oldal) pedig egyenként <strong>$1 USD</strong> értékű $TLX tokennel oldhatod fel ($6 összesen). <strong>TetraDiamond NFT</strong> tulajdonosoknak a jelenlegi 1–10. fejezet <strong>ingyenes VIP</strong> hozzáféréssel érhető el.',
+                com_desc: 'A 10 részes, <strong>109 oldalas</strong> <strong>TetraComics — A TetraLux ($TLX) Krónikák</strong> sorozat ÉLES! Olvasd el az <strong>1–4. részt (49 oldal) ingyen</strong>, az <strong>5–10. részt</strong> (50–109. oldal) pedig egyenként <strong>$1 USD</strong> értékű $TLX tokennel oldhatod fel ($6 összesen). A TetraDiamond NFT még nincs Solana mainneten, ezért NFT-alapú hozzáférés jelenleg nincs.',
                 com_prog_lbl: "Kiadási állapot (1–10. Rész • 109 Oldal):",
                 com_c1_t: "1–3. Rész (FREE)", com_c1_s: "1–39. oldal",
                 com_c2_t: "4. Rész (FREE)", com_c2_s: "40–49. oldal",
@@ -1255,12 +1256,13 @@
                 nft_sel: "Select Serial Number:", nft_next_free: "🎲 Free #",
                 nft_badge: "Limited Web3 Collection • 100 Serialized NFTs (#001 – #100)",
                 nft_title: 'TetraDiamond NFT — <span class="text-emerald-400">90-day hold and community reward</span>',
-                nft_desc: 'The <strong>TetraDiamond NFT (#001 – #100)</strong> collection consists of 100 unique serialized cards. Entry price: SOL worth $10 USD. After 90 days (7,776,000 s) of holding without listing, a discretionary community reward that is not guaranteed may become available. The reward is not an investment and not a financial yield. Holding may also grant VIP access to the current TetraComics chapters 1–10.',
+                nft_desc: 'The <strong>TetraDiamond NFT (#001 – #100)</strong> collection consists of 100 unique serialized cards. Entry price: SOL worth $10 USD. After 90 days (7,776,000 s) of holding without listing, a discretionary community reward that is not guaranteed may become available. The reward is not an investment and not a financial yield. Any NFT community reward is discretionary, decided by the project, not guaranteed, not an investment or financial return.',
+                nft_supply: "Planned: 100 numbered cards (#001–#100). Not on Solana mainnet yet; no mint before 20 April 2027.", nft_mint_closed: "No mint before 20 April 2027", com_nft_access: "NFT: not on mainnet", com_gate: "Protection:",
                 nft_p1: "Mint Price ($10 USD)", nft_p2: "On-Chain Timer", nft_p3: "Community reward", nft_reward_state: "Not guaranteed", nft_reward_note: "Depends on the project decision",
                 nft_chosen: "Selected Card:", nft_sync: "Vault program mainnet activation in progress • @TetraLuxBot records", nft_claim: "Claim 90-Day Reward",
                 com_badge: "LIVE (100%) • 10 Parts / 109 Pages",
                 com_title: 'Official 10-Part <span class="text-amber-400">TetraLux Comic</span> (109 Pages)',
-                com_desc: 'The 10-part, <strong>109-page</strong> <strong>TetraComics — The TetraLux ($TLX) Chronicles</strong> series is LIVE! Read <strong>Parts 1–4 (49 pages) for free</strong>, and unlock <strong>Parts 5–10</strong> (Pages 50–109) individually for <strong>$1 USD</strong> in $TLX ($6 total). <strong>TetraDiamond NFT</strong> holders get <strong>free VIP access</strong> to the current Chapters 1–10.',
+                com_desc: 'The 10-part, <strong>109-page</strong> <strong>TetraComics — The TetraLux ($TLX) Chronicles</strong> series is LIVE! Read <strong>Parts 1–4 (49 pages) for free</strong>, and unlock <strong>Parts 5–10</strong> (Pages 50–109) individually for <strong>$1 USD</strong> in $TLX ($6 total). The TetraDiamond NFT is not on Solana mainnet yet, so NFT-based access is not available.',
                 com_prog_lbl: "Release Status (Parts 1–10 • 109 Pages):",
                 com_c1_t: "Parts 1–3 (FREE)", com_c1_s: "Pages 1–39",
                 com_c2_t: "Part 4 (FREE)", com_c2_s: "Pages 40–49",
@@ -1633,7 +1635,9 @@
 
             const count = mintedSerialsSet.size;
             const supplyPill = document.getElementById("nftLiveSupplyPill");
-            if (supplyPill) supplyPill.innerText = `On-Chain: ${count} / 100 Minted`;
+            if (supplyPill) supplyPill.innerText = currentPortalLang === "hu"
+                ? "Tervezett: 100 számozott kártya (#001–#100). Még nincs Solana mainneten; 2027. április 20. előtt nincs mint."
+                : "Planned: 100 numbered cards (#001–#100). Not on Solana mainnet yet; no mint before 20 April 2027.";
             updateNftSerialStatusUI();
         }
 
@@ -1646,7 +1650,7 @@
 
             if (isMinted) {
                 statusPill.className = "px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold";
-                statusPill.innerText = currentPortalLang === "hu" ? "🔒 MINTELVE" : "🔒 MINTED";
+                statusPill.innerText = currentPortalLang === "hu" ? "TERVEZETT" : "PLANNED";
                 if (cert && chainInfo) {
                     const unlockDate = new Date(cert.unlockTs * 1000).toLocaleDateString();
                     const shortOwner = `${cert.initialHolder.slice(0, 4)}...${cert.initialHolder.slice(-4)}`;
@@ -1656,11 +1660,11 @@
                 }
             } else {
                 statusPill.className = "px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold";
-                statusPill.innerText = currentPortalLang === "hu" ? "🟢 SZABAD" : "🟢 AVAILABLE";
+                statusPill.innerText = currentPortalLang === "hu" ? "TERVEZETT" : "PLANNED";
                 if (chainInfo) {
                     chainInfo.innerText = currentPortalLang === "hu"
-                        ? "Szabad kártya — Azonnal mintelhető ($10 in SOL)"
-                        : "Available card — Ready to mint ($10 in SOL)";
+                        ? "Tervezett kártya. Még nincs Solana mainneten; 2027. április 20. előtt nincs mint."
+                        : "Planned card. Not on Solana mainnet yet; no mint before 20 April 2027.";
                 }
             }
         }

@@ -42,8 +42,8 @@
 
 1. **Immutable Fixed Supply (`100,000,000 TLX`):** Deployed as a standard Solana SPL Token with its `Mint Authority` permanently revoked (`null`) on-chain—disabling further token minting under the SPL Token program (`0%` inflation).
 2. **Dual-Pool Raydium Liquidity & Active 365-Day StakePoint Lock:** Active `WSOL/TLX` and `TLX/USDC` automated market maker (AMM) pools paired with **`2,000,000 $TLX nominal / 1,960,000 $TLX net locked` (`2%` nominal / `1.96%` net of max supply) currently locked on StakePoint for 365 days** (`Lock #1002` + `Lock #1004`, unlocking **December 20, 2027**), plus a pre-funded `$0.0003` (`$30K mcap`) pool top-up milestone.
-3. **100× TetraDiamond NFTs (`#001 – #100`) & 90-Day Anchor Vault:** A strictly capped 100-piece Metaplex Core collection paired with a custom Rust Anchor smart contract (`tetradiamond_nft_vault`) offering a deterministic `+10%` (`$1.00 USD` in `$TLX`) holding reward after 90 consecutive days (`7,776,000` seconds) without secondary listing or transfer.
-4. **Live Token-Gated Digital Lore (`TetraComics`):** A complete **10-chapter, 109-page** sci-fi comic series (with a downloadable HD PDF) deployed on Cloudflare Workers. Chapters 1–4 (`Pages 1–49`) are freely readable, Parts 5–10 unlock individually via on-chain `$TLX` verification (`$1.00 USD each` in `$TLX`), and `TetraDiamond NFT` holders receive automatic **free VIP access** to the current Chapters 1–10 and the PDF.
+3. **100× TetraDiamond NFTs (`#001 – #100`) & 90-Day Anchor Vault:** A strictly capped 100-piece Metaplex Core collection paired with a custom Rust Anchor smart contract (`tetradiamond_nft_vault`) offering a deterministic `nem garantált közösségi jutalom` (`$1.00 USD` in `$TLX`) holding reward after 90 consecutive days (`7,776,000` seconds) without secondary listing or transfer.
+4. **Live Token-Gated Digital Lore (`TetraComics`):** A complete **10-chapter, 109-page** sci-fi comic series (with a downloadable HD PDF) deployed on Cloudflare Workers. Chapters 1–4 (`Pages 1–49`) are freely readable, Parts 5–10 unlock individually via on-chain `$TLX` verification (`$1.00 USD each` in `$TLX`), and `TetraDiamond NFT` holders receive automatic **no NFT-based access yet** to the current Chapters 1–10 and the PDF.
 
 ---
 
@@ -57,7 +57,7 @@
 | **Mint Authority** | **Revoked / Disabled (`null`)** | New token minting disabled on-chain |
 | **Active Locked Reserve** | **`2,000,000 TLX nominal / 1,960,000 TLX net locked` (`2.0%` nominal / `1.96%` net of supply)** | StakePoint Locks `#1002` & `#1004` (`Dec 20, 2027`) |
 | **DEX Routing** | Raydium Pools & Jupiter Swap (Ultra Mode) | Direct `WSOL/TLX` & `TLX/USDC` pairs |
-| **Primary Utility** | TetraComics unlock (`$1 each` in `$TLX` + NFT VIP), 90-day NFT holding rewards, LP provisioning | Verified on-chain via `@TetraLuxBot` & Web3 Portal |
+| **Primary Utility** | TetraComics unlock (`$1 each` in `$TLX` + NFT), 90-day NFT holding rewards, LP provisioning | Verified on-chain via `@TetraLuxBot` & Web3 Portal |
 
 #### Supply Design Principles
 - **Zero-Inflation Policy:** Because the SPL token's `Mint Authority` is permanently disabled (`null`), dilution from arbitrary new token creation is structurally prevented.
@@ -116,7 +116,7 @@ The **TetraDiamond NFT Collection (`#001 – #100`, Ticker: `TDMD`)** pairs stri
 1. **Entry Cost:** Fixed at `$10.00 USD` payable in `SOL` (dynamically converted at mint time using live DEX oracle rates).
 2. **Certificate Initialization (`mint_diamond_nft`):** Minting serial `#001–#100` creates a `DiamondCertificate` PDA recording `serial_number` (`1..100`), `nft_mint` (Metaplex Core Asset Pubkey), `initial_holder` (buyer's Solana wallet), `mint_timestamp` ($t_0$), and `unlock_timestamp` ($t_0 + 7,776,000\text{ s}$).
 3. **Holding Requirement (`90 Days`):** The NFT must remain continuously in the original minting wallet without secondary listing or transfer for `90 consecutive days` (`7,776,000` seconds).
-4. **Reward Claim (`claim_90d_tlx_reward`):** Once `clock.unix_timestamp >= unlock_timestamp`, the smart contract verifies Metaplex Core ownership directly from raw account bytes (`MPL_CORE_PROGRAM_ID`) and transfers `+10%` (`$1.00 USD` equivalent in `$TLX`) from the `reward_vault` SPL token account to the eligible holder.
+4. **Reward Claim (`claim_90d_tlx_reward`):** Once `clock.unix_timestamp >= unlock_timestamp`, the smart contract verifies Metaplex Core ownership directly from raw account bytes (`MPL_CORE_PROGRAM_ID`) and transfers `nem garantált közösségi jutalom` (`$1.00 USD` equivalent in `$TLX`) from the `reward_vault` SPL token account to the eligible holder.
 
 ---
 
@@ -125,7 +125,7 @@ The **TetraDiamond NFT Collection (`#001 – #100`, Ticker: `TDMD`)** pairs stri
 **TetraComics** (`https://tetracomics.veres-barnabas97.workers.dev/`) demonstrates live consumer Web3 utility for `$TLX` and `TetraDiamond` NFTs:
 
 - **Complete 10-Chapter Edition (`109 Pages`):** Full-color sci-fi comic series (`page-001` – `page-109`) with synchronized Hungarian and English narration (`story.json`), and a downloadable HD PDF edition (`TetraLux_Kepregeny.pdf`).
-- **Verification & Access:** Token-gated chapters unlock via `$TLX` transfer to the Cold Treasury wallet (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) verified on-chain through Cloudflare Workers (`tc_session` HttpOnly session cookie) or `@TetraLuxBot`. Verified **`TetraDiamond NFT` holders receive automatic FREE VIP access** to the current Chapters 1–10, the downloadable PDF.
+- **Verification & Access:** Token-gated chapters unlock via `$TLX` transfer to the Cold Treasury wallet (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) verified on-chain through Cloudflare Workers (`tc_session` HttpOnly session cookie) or `@TetraLuxBot`. Verified **`TetraDiamond NFT` holders receive automatic No NFT access yet access** to the current Chapters 1–10, the downloadable PDF.
 
 | Chapter | Page Range | `$TLX` Unlock Price | NFT Holder Access | Notable Extras |
 | :--- | :--- | :--- | :--- | :--- |
@@ -133,13 +133,13 @@ The **TetraDiamond NFT Collection (`#001 – #100`, Ticker: `TDMD`)** pairs stri
 | **Part 2** | `Pages 12–23` | **Free** | Free | Digital chapter access |
 | **Part 3** | `Pages 24–39` | **Free** | Free | Digital chapter access |
 | **Part 4** | `Pages 40–49` | **Free** | Free | Digital chapter access |
-| **Part 5** | `Pages 50–59` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 6** | `Pages 60–69` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 7** | `Pages 70–79` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 8** | `Pages 80–89` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 9** | `Pages 90–99` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Part 10** | `Pages 100–109` | `$1.00 USD` in `$TLX` | **FREE VIP** | Digital chapter access |
-| **Full Series / Total** | **`109 Pages`** | **`$6.00 USD` in `$TLX`** *(Ch. 5–10, unlocked individually)* | **FREE VIP (`$0.00`) for current Chapters 1–10** | HD PDF (`TetraLux_Kepregeny.pdf`) |
+| **Part 5** | `Pages 50–59` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 6** | `Pages 60–69` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 7** | `Pages 70–79` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 8** | `Pages 80–89` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 9** | `Pages 90–99` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Part 10** | `Pages 100–109` | `$1.00 USD` in `$TLX` | **No NFT access yet** | Digital chapter access |
+| **Full Series / Total** | **`109 Pages`** | **`$6.00 USD` in `$TLX`** *(Ch. 5–10, unlocked individually)* | **No NFT access yet (`$0.00`) for current Chapters 1–10** | HD PDF (`TetraLux_Kepregeny.pdf`) |
 
 ---
 
@@ -150,7 +150,7 @@ The core TetraLux stack operates across four coordinated repositories:
 - **`TetraLux-Portal` (Public · GitHub Pages):** Official frontend Web3 portal featuring Phantom/Solflare wallet connection, live RPC balance queries, Raydium Swap & Liquidity calculators, embedded Jupiter Terminal v3, and `#001–#100` NFT previewer (`ecosystem.json` single source of truth).
 - **`TetraDiamond-NFT` (Anchor & Metaplex Core):** Rust smart contract (`anchor-lang 0.30.1`), PDA vault initialization scripts, metadata/artwork assets, and Umi minting tooling.
 - **`TetraLux-Telegram` (Railway Worker):** Automated microservice (`bot.py` + `auto_mint.mjs`) performing real-time Solana RPC transaction parsing (`getTransaction`), automated Metaplex Core NFT minting/delivery, persistent `/data` state tracking, and 6-hour scheduled market reports to `@TetraLux00`.
-- **`TetraComics` (Cloudflare Workers):** Edge-cached comic reader (`worker.js` + `wrangler.toml`) providing server-side Solana SPL token transfer verification, KV anti-replay protection, Ed25519 wallet authentication, and automatic `TetraDiamond NFT` VIP gating.
+- **`TetraComics` (Cloudflare Workers):** Edge-cached comic reader (`worker.js` + `wrangler.toml`) providing server-side Solana SPL token transfer verification, KV anti-replay protection, Ed25519 wallet authentication, and automatic `TetraDiamond NFT` NFT gating.
 
 #### Operational Security Model
 - **Cold-Treasury & Hot-Wallet Separation:** Incoming `$10.00 USD` (`SOL`) NFT payments and `$TLX` comic unlock fees settle directly into the **Cold Treasury** (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`). Automated on-chain NFT minting runs through an isolated **Minter Hot-Wallet** funded only with minimal network gas (`~0.15–0.20 SOL`).
@@ -189,7 +189,7 @@ The core TetraLux stack operates across four coordinated repositories:
 
 - **Through April 20, 2027 (`Stability Freeze`):** Core smart contracts, tokenomics, and official documentation remain in a stable production state. Focus remains on community transparency, ongoing `#001–#100` NFT minting, and monitoring the **`$0.0003` (`$30K mcap`) → `1M + 1M TLX` pre-funded pool top-up** milestone.
 - **April 20, 2027 (`2027-04-20`) Milestone:**
-  - **90-Day NFT Holding-Reward Claims Window:** Eligible `TetraDiamond` holders unlock their `+10%` (`$1.00 USD` in `$TLX`) on-chain rewards per certificate schedule (`mint_timestamp + 7,776,000 s`).
+  - **90-Day NFT Holding-Reward Claims Window:** Eligible `TetraDiamond` holders unlock their `nem garantált közösségi jutalom` (`$1.00 USD` in `$TLX`) on-chain rewards per certificate schedule (`mint_timestamp + 7,776,000 s`).
   - **FIAT On-Ramp Integration (Planned):** Planned rollout of card, Apple Pay, and Google Pay purchasing (`EUR`, `USD`, `HUF`) on `TetraLux-Portal` via compatible Web3 fiat gateways (e.g., MoonPay / Ramp / Transak or Helio / Sphere), routing purchases through Raydium liquidity pools.
 - **December 20, 2027 (`2027-12-20`):** Scheduled unlock date of the active 365-day **`2,000,000 $TLX nominal / 1,960,000 $TLX net locked`** StakePoint reserve locks (`#1002` & `#1004`).
 - **Q2–Q4 2027 Expansion:** Planned rollout of **TetraLux Holder DAO Governance** (weighted by `$TLX` balance & `TetraDiamond` NFTs) and **TetraComics Season 2**.
@@ -213,8 +213,8 @@ A **TetraLux (`$TLX`) 2027** egy korai fázisú, fix kínálatú Web3 ökosziszt
 
 1. **Változtathatatlan Fix Kínálat (`100 000 000 TLX`):** Standard Solana SPL token, amelynek `Mint Authority` jogosultsága véglegesen vissza lett vonva (`null`) — így az SPL Token program szintjén további tokenkibocsátás nem lehetséges (`0%` infláció).
 2. **Kettős Raydium Likviditás és Aktív 365 Napos StakePoint Zárolás:** Élő `WSOL/TLX` és `TLX/USDC` likviditási poolok, mellettük jelenleg **`2 000 000 $TLX nominális / 1 960 000 $TLX nettó zárolva` (a teljes kínálat `2%`-a nominálisan / `1,96%`-a nettó) aktívan zárolva 365 napra a StakePointon** (`#1002` és `#1004` lock, feloldás: **2027. december 20.**), valamint előre finanszírozott **`$0.0003` (`$30K mcap`)** poolbővítési mérföldkő.
-3. **100 db TetraDiamond NFT (`#001 – #100`) és 90 Napos Anchor Vault:** Szigorúan 100 darabra limitált Metaplex Core kollekció egyedi Rust Anchor okosszerződéssel (`tetradiamond_nft_vault`), amely 90 egymást követő nap (`7 776 000` mp) listázás- és átruházásmentes tartás után **+10% (`$1.00 USD` értékű `$TLX`)** jutalmat biztosít.
-4. **Élő Token-Gated Digitális Képregény (`TetraComics`):** Teljes **10 fejezetes, 109 oldalas** sci-fi képregény-sorozat (letölthető HD PDF-fel) a Cloudflare Workers hálózaton. Az 1–4. rész (`1–49. oldal`) ingyenesen olvasható, az 5–10. rész egyenként `$1.00 USD` értékű `$TLX` tokennel oldható fel, a `TetraDiamond NFT` tulajdonosok számára pedig a jelenlegi 1–10. fejezet és a PDF **ingyenes VIP** hozzáféréssel érhető el.
+3. **100 db TetraDiamond NFT (`#001 – #100`) és 90 Napos Anchor Vault:** Szigorúan 100 darabra limitált Metaplex Core kollekció egyedi Rust Anchor okosszerződéssel (`tetradiamond_nft_vault`), amely 90 egymást követő nap (`7 776 000` mp) listázás- és átruházásmentes tartás után **nem garantált közösségi jutalom (`$1.00 USD` értékű `$TLX`)** jutalmat biztosít.
+4. **Élő Token-Gated Digitális Képregény (`TetraComics`):** Teljes **10 fejezetes, 109 oldalas** sci-fi képregény-sorozat (letölthető HD PDF-fel) a Cloudflare Workers hálózaton. Az 1–4. rész (`1–49. oldal`) ingyenesen olvasható, az 5–10. rész egyenként `$1.00 USD` értékű `$TLX` tokennel oldható fel, a `TetraDiamond NFT` tulajdonosok számára pedig a jelenlegi 1–10. fejezet és a PDF **nincs NFT-hozzáférés** hozzáféréssel érhető el.
 
 ---
 
@@ -228,7 +228,7 @@ A **TetraLux (`$TLX`) 2027** egy korai fázisú, fix kínálatú Web3 ökosziszt
 | **Mint Authority** | **Visszavonva / Kikapcsolva (`null`)** | Új token nem verhető on-chain |
 | **Aktív Zárolt Tartalék** | **`2 000 000 TLX nominális / 1 960 000 TLX nettó zárolva` (`2.0%` nominálisan / `1.96%` nettó a kínálatból)** | StakePoint `#1002` & `#1004` (`2027. dec. 20.`) |
 | **DEX Elérhetőség** | Raydium Poolok és Jupiter Swap (Ultra Mode) | Közvetlen `WSOL/TLX` és `TLX/USDC` párok |
-| **Valós Hasznosság** | TetraComics feloldás (`$1 each` TLX-ben + NFT VIP), 90 napos NFT tartási jutalom, LP | On-chain ellenőrizve (`@TetraLuxBot` & Portál) |
+| **Valós Hasznosság** | TetraComics feloldás (`$1 each` TLX-ben + NFT), 90 napos NFT tartási jutalom, LP | On-chain ellenőrizve (`@TetraLuxBot` & Portál) |
 
 #### Kínálat-tervezési Alapelvek
 - **Zéró Inflációs Politika:** Mivel az SPL token `Mint Authority` jogosultsága véglegesen kikapcsolt (`null`) állapotban van, az önkényes új tokenkibocsátásból származó hígulás strukturálisan kizárt.
@@ -285,7 +285,7 @@ A **TetraDiamond NFT Kollekció (`#001 – #100`, Ticker: `TDMD`)** a Metaplex C
 1. **Belépési Ár:** Fix `$10.00 USD` értékű `SOL` (valós idejű DEX árfolyammal számítva a minteléskor).
 2. **Tanúsítvány Inicializálása (`mint_diamond_nft`):** `#001–#100` minteléskor létrejön a `DiamondCertificate` PDA (`serial_number`, `nft_mint`, `initial_holder`, `mint_timestamp` $t_0$ és `unlock_timestamp` $t_0 + 7\,776\,000\text{ mp}$).
 3. **Tartási Feltétel (`90 Nap`):** Folyamatos tartás az eredeti mintelő tárcában, másodpiaci listázás és átruházás nélkül `90 egymást követő napon` (`7 776 000` mp) keresztül.
-4. **Hozam Lehívása (`claim_90d_tlx_reward`):** A `clock.unix_timestamp >= unlock_timestamp` teljesülése után a szerződés közvetlenül a `MPL_CORE_PROGRAM_ID` bájtjaiból ellenőrzi a tulajdonjogot, majd kiutalja a **+10% (`$1.00 USD` értékű `$TLX`)** jutalmat a `reward_vault` számláról.
+4. **Hozam Lehívása (`claim_90d_tlx_reward`):** A `clock.unix_timestamp >= unlock_timestamp` teljesülése után a szerződés közvetlenül a `MPL_CORE_PROGRAM_ID` bájtjaiból ellenőrzi a tulajdonjogot, majd kiutalja a **nem garantált közösségi jutalom (`$1.00 USD` értékű `$TLX`)** jutalmat a `reward_vault` számláról.
 
 ---
 
@@ -294,7 +294,7 @@ A **TetraDiamond NFT Kollekció (`#001 – #100`, Ticker: `TDMD`)** a Metaplex C
 A **TetraComics** (`https://tetracomics.veres-barnabas97.workers.dev/`) a `$TLX` és a `TetraDiamond` NFT gyakorlati hasznosságát mutatja be:
 
 - **Teljes 10 Fejezetes Kiadás (`109 oldal`):** Színes, illusztrált sci-fi képregény (`page-001` – `page-109`) szinkronizált magyar és angol szövegezéssel (`story.json`) és letölthető HD PDF kiadással (`TetraLux_Kepregeny.pdf`).
-- **Ellenőrzés és Hozzáférés:** A fizetős fejezetek a Cold Treasury tárcára (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) küldött `$TLX` utalás Cloudflare Workers alapú on-chain ellenőrzésével (`tc_session` HttpOnly munkamenet-süti) vagy a `@TetraLuxBot` segítségével oldhatók fel. Az igazolt **`TetraDiamond NFT` tulajdonosok automatikusan ingyenes VIP hozzáférést** kapnak a jelenlegi 1–10. fejezethez, a letölthető PDF-hez.
+- **Ellenőrzés és Hozzáférés:** A fizetős fejezetek a Cold Treasury tárcára (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) küldött `$TLX` utalás Cloudflare Workers alapú on-chain ellenőrzésével (`tc_session` HttpOnly munkamenet-süti) vagy a `@TetraLuxBot` segítségével oldhatók fel. Az igazolt **`TetraDiamond NFT` tulajdonosok automatikusan nincs NFT-hozzáférés hozzáférést** kapnak a jelenlegi 1–10. fejezethez, a letölthető PDF-hez.
 
 | Fejezet | Oldalszám | `$TLX` Feloldási Díj | NFT Tulajdonosok | Kiemelt Extrák |
 | :--- | :--- | :--- | :--- | :--- |
@@ -302,13 +302,13 @@ A **TetraComics** (`https://tetracomics.veres-barnabas97.workers.dev/`) a `$TLX`
 | **2. Rész (`Part 2`)** | `12–23. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
 | **3. Rész (`Part 3`)** | `24–39. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
 | **4. Rész (`Part 4`)** | `40–49. oldal` | **Ingyenes** | Ingyenes | Digitális fejezet-hozzáférés |
-| **5. Rész (`Part 5`)** | `50–59. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **6. Rész (`Part 6`)** | `60–69. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **7. Rész (`Part 7`)** | `70–79. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **8. Rész (`Part 8`)** | `80–89. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **9. Rész (`Part 9`)** | `90–99. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **10. Rész (`Part 10`)** | `100–109. oldal` | `$1.00 USD` értékű `$TLX` | **INGYENES VIP** | Digitális fejezet-hozzáférés |
-| **Teljes Sorozat / Összesen** | **`109 oldal`** | **`$6.00 USD` értékű `$TLX`** *(5–10. rész, részenként feloldható)* | **INGYENES VIP (`$0.00`) a jelenlegi 1–10. fejezetre** | HD PDF (`TetraLux_Kepregeny.pdf`) |
+| **5. Rész (`Part 5`)** | `50–59. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **6. Rész (`Part 6`)** | `60–69. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **7. Rész (`Part 7`)** | `70–79. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **8. Rész (`Part 8`)** | `80–89. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **9. Rész (`Part 9`)** | `90–99. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **10. Rész (`Part 10`)** | `100–109. oldal` | `$1.00 USD` értékű `$TLX` | **Nincs NFT-hozzáférés** | Digitális fejezet-hozzáférés |
+| **Teljes Sorozat / Összesen** | **`109 oldal`** | **`$6.00 USD` értékű `$TLX`** *(5–10. rész, részenként feloldható)* | **Nincs NFT-hozzáférés (`$0.00`) a jelenlegi 1–10. fejezetre** | HD PDF (`TetraLux_Kepregeny.pdf`) |
 
 ---
 
@@ -319,7 +319,7 @@ A TetraLux magrendszere négy összehangolt repositoryban működik:
 - **`TetraLux-Portal` (Nyilvános · GitHub Pages):** Központi Web3 portál Phantom/Solflare tárcacsatlakozással, élő RPC lekérdezésekkel, Raydium Swap és Likviditás kalkulátorral, beágyazott Jupiter v3 Terminállal és `#001–#100` NFT előnézettel (`ecosystem.json` központi konfigurációval).
 - **`TetraDiamond-NFT` (Anchor & Metaplex Core):** Rust okosszerződés (`anchor-lang 0.30.1`), PDA vault inicializáló scriptek, metaadat-/képfájlok és Umi mintelő eszközök.
 - **`TetraLux-Telegram` (Railway Worker):** Automatizált mikroszolgáltatás (`bot.py` + `auto_mint.mjs`) valós idejű Solana RPC tranzakció-elemzéshez (`getTransaction`), automatikus Metaplex Core NFT kézbesítéshez, `/data` állapotmentéshez és 6 órás ütemezett piaci jelentésekhez (`@TetraLux00`).
-- **`TetraComics` (Cloudflare Workers):** Edge-gyorsítótárazott képregényolvasó (`worker.js` + `wrangler.toml`) szerveroldali SPL ellenőrzéssel, KV anti-replay védelemmel, Ed25519 tárca-hitelesítéssel és automatikus `TetraDiamond NFT` VIP kapuval.
+- **`TetraComics` (Cloudflare Workers):** Edge-gyorsítótárazott képregényolvasó (`worker.js` + `wrangler.toml`) szerveroldali SPL ellenőrzéssel, KV anti-replay védelemmel, Ed25519 tárca-hitelesítéssel és automatikus `TetraDiamond NFT` NFT kapuval.
 
 #### Üzemeltetési Biztonsági Modell
 - **Cold-Treasury és Hot-Wallet Szétválasztás:** A `$10.00 USD` (`SOL`) NFT befizetések és a `$TLX` képregény-feloldási bevételek közvetlenül a **Cold Treasury** tárcába (`4iubzdpP14Mo32iRseD7nZEhP1RVLWjjwbsh228uBk3z`) érkeznek; az automatikus NFT mintelés egy elkülönített, csak minimális gas-szel (`~0.15–0.20 SOL`) töltött **Minter Hot-Wallet** fiókról fut.
@@ -358,7 +358,7 @@ A TetraLux magrendszere négy összehangolt repositoryban működik:
 
 - **2027. április 20-ig (`Stabilitási Rögzítés`):** Az okosszerződések, a tokenomika és a hivatalos dokumentáció stabil, törésmentes állapotban marad. A fókusz a transzparens tájékoztatáson, a `#001–#100` NFT mintelésen és a **`$0.0003` (`$30K mcap`) → `1M + 1M TLX` előre finanszírozott poolbővítési** mérföldkövön van.
 - **2027. április 20. (`2027-04-20`) Mérföldkő:**
-  - **90 Napos NFT Hozamkifizetések Időablaka:** A jogosult `TetraDiamond` tulajdonosok a tanúsítványonkénti ütemterv (`mint_timestamp + 7 776 000 mp`) szerint lehívhatják a **+10% (`$1.00 USD` értékű `$TLX`)** jutalmat.
+  - **90 Napos NFT Hozamkifizetések Időablaka:** A jogosult `TetraDiamond` tulajdonosok a tanúsítványonkénti ütemterv (`mint_timestamp + 7 776 000 mp`) szerint lehívhatják a **nem garantált közösségi jutalom (`$1.00 USD` értékű `$TLX`)** jutalmat.
   - **FIAT On-Ramp Integráció (Tervezett):** Bankkártyás, Apple Pay és Google Pay vásárlási modul (`EUR`, `USD`, `HUF`) tervezett indulása a `TetraLux-Portal` felületén kompatibilis Web3 szolgáltatón keresztül (pl. MoonPay / Ramp / Transak vagy Helio / Sphere), Raydium likviditási útvonalon.
 - **2027. december 20. (`2027-12-20`):** Az aktív 365 napos **`2 000 000 $TLX nominális / 1 960 000 $TLX nettó zárolva`** StakePoint tartalék zárolások (`#1002` és `#1004`) tervezett feloldási dátuma.
 - **2027. Q2–Q4 Bővítés:** **TetraLux Holder DAO Governance** (`$TLX` és `TetraDiamond` NFT súlyozott szavazás) és **TetraComics 2. Évad** tervezett elindítása.
